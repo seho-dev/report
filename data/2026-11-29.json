@@ -1,0 +1,267 @@
+{
+  "date": "2026-11-29",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "elementalsouls/Claude-BugHunter",
+      "title_zh": "Claude 漏洞猎手技能包",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "summary": "一套为 Claude Code 设计的技能合集，用于漏洞挖掘与外部红队演练。",
+      "content": "A Claude Code skill bundle for bug hunting and external red-team work.",
+      "stars": 27319
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "obra/superpowers",
+      "title_zh": "Superpowers 智能体技能框架",
+      "url": "https://github.com/obra/superpowers",
+      "summary": "一套智能体技能框架与软件开发方法论，帮助构建更强大的编码代理。",
+      "content": "An agentic skills framework and software development methodology that works with coding agents.",
+      "stars": 329128
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "HKUDS/CLI-Anything",
+      "title_zh": "CLI-Anything 命令行智能体化工具",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "summary": "让所有软件都具备智能体原生能力，通过 CLI-Hub 将命令行工具接入 AI 代理。",
+      "content": "Making ALL software agent-native via a CLI hub and agent-ready command line tools.",
+      "stars": 67534
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "jingyaogong/minimind",
+      "title_zh": "MiniMind 轻量大模型",
+      "url": "https://github.com/jingyaogong/minimind",
+      "summary": "两小时从零训练出 64M 参数的小大模型，适合学习与快速实验。",
+      "content": "Train your own 64M-parameter LLM from scratch in two hours.",
+      "stars": 72569
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "cursor/plugins",
+      "title_zh": "Cursor 插件规范与官方插件",
+      "url": "https://github.com/cursor/plugins",
+      "summary": "Cursor 编辑器插件规范说明及官方维护的插件集合。",
+      "content": "Cursor plugin specification and the official maintained plugin collection.",
+      "stars": 20193
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "firecrawl/firecrawl",
+      "title_zh": "Firecrawl 网络数据抓取工具",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "summary": "为智能体提供搜索、抓取与结构化数据能力的信息基础设施。",
+      "content": "Knowledge infrastructure to make your agents smarter with search, scrape and structured data.",
+      "stars": 212305
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "nginx/nginx",
+      "title_zh": "NGINX 开源服务器",
+      "url": "https://github.com/nginx/nginx",
+      "summary": "NGINX 官方开源仓库，高性能 Web 服务器与反向代理。",
+      "content": "The official NGINX Open Source repository, a high-performance web server and reverse proxy.",
+      "stars": 33758
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "openvinotoolkit/openvino",
+      "title_zh": "OpenVINO 推理优化工具套件",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "summary": "用于优化和部署 AI 推理的开源工具包，支持多种硬件加速。",
+      "content": "An open source toolkit for optimizing and deploying AI inference across hardware.",
+      "stars": 13037
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "cathrynlavery/diagram-design",
+      "title_zh": "Diagram Design 图表设计技能",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "summary": "面向 Claude Code、Codex、GitHub Copilot 等的编辑级图表设计技能。",
+      "content": "Editorial diagram design skills for Claude Code, Codex, GitHub Copilot and Cursor.",
+      "stars": 74933
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "mvanhorn/last30days-skill",
+      "title_zh": "Last30Days 主题调研技能",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "summary": "跨 Reddit、X、YouTube、Hacker News 等平台调研任意主题近 30 天动态的智能体技能。",
+      "content": "An AI agent skill that researches any topic across Reddit, X, YouTube and Hacker News.",
+      "stars": 76855
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "Audible removes download option for purchased audiobooks",
+      "title_zh": "Audible 取消已购有声书的下载选项",
+      "url": "https://news.ycombinator.com/item?id=50676723",
+      "summary": "Audible 宣布移除已购买有声书的下载功能，引发用户对数字版权与所有权的讨论。",
+      "content": "HN Score: 1006, Comments: 406"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "Farewell",
+      "title_zh": "告别",
+      "url": "https://news.ycombinator.com/item?id=50676672",
+      "summary": "一篇引发热议的「告别」主题文章，HN 社区讨论热烈。",
+      "content": "HN Score: 994, Comments: 404"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "Moratorium",
+      "title_zh": "暂停（Moratorium）",
+      "url": "https://news.ycombinator.com/item?id=50674452",
+      "summary": "一篇关于暂停某项技术或政策的高热度讨论文章。",
+      "content": "HN Score: 546, Comments: 365"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "Loom seamlessly combines weaving, knitting and braiding",
+      "title_zh": "Loom 融合编织、针织与编结",
+      "url": "https://news.ycombinator.com/item?id=50632052",
+      "summary": "一种将编织、针织和编结工艺融合在一起的新方法与相关讨论。",
+      "content": "HN Score: 270, Comments: 40"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "Diablo II",
+      "title_zh": "暗黑破坏神 II",
+      "url": "https://news.ycombinator.com/item?id=50676199",
+      "summary": "经典游戏《暗黑破坏神 II》相关的高热度讨论。",
+      "content": "HN Score: 237, Comments: 90"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "title_zh": "Show HN：我做了个旧金山机场的实时迷你复刻",
+      "url": "https://news.ycombinator.com/item?id=50681616",
+      "summary": "开发者分享了自己制作的旧金山国际机场实时流量迷你复刻网页。",
+      "content": "HN Score: 219, Comments: 90"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "title_zh": "Gmail「Send as」功能将于 2027 年 1 月终止",
+      "url": "https://news.ycombinator.com/item?id=50681509",
+      "summary": "Gmail 宣布其「以其他身份发送」功能将在 2027 年 1 月停止服务。",
+      "content": "HN Score: 215, Comments: 154"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "Computer Disease (2020)",
+      "title_zh": "计算机疾病（2020）",
+      "url": "https://news.ycombinator.com/item?id=50679708",
+      "summary": "一篇 2020 年关于「计算机疾病」的经典文章重新登上 HN 热议。",
+      "content": "HN Score: 181, Comments: 68"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
+      "title_zh": "IBM MVS 3.8j 社区版（52 年前的老系统）",
+      "url": "https://news.ycombinator.com/item?id=50677302",
+      "summary": "IBM 上世纪 70 年代大型机操作系统 MVS 3.8j 的社区维护版本，可在现代机器上运行。",
+      "content": "HN Score: 40, Comments: 19"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "title_zh": "新研究质疑 AI 公司如何测试安全护栏",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "summary": "一项新研究对 AI 公司评估其安全防护系统的方式提出质疑，认为现有测试方法存在漏洞。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+      "title_zh": "陶哲轩认为 AI 将开启「大数学」时代，但称科技巨头的证明「空洞」",
+      "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+      "summary": "数学家陶哲轩表示 AI 正推动「大数学」发展，同时批评大型科技公司的AI数学证明缺乏实质。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+      "title_zh": "英国议会要求公开未删节的 METR 安全报告，此前 Anthropic 大幅删减内容",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "summary": "英国议会要求披露完整的 METR 安全评估报告，此前 Anthropic 对其中的大部分内容做了删节处理。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+      "title_zh": "谷歌 DeepMind「人类首测」显示顶尖 AI 模型仍会在简单任务上失手",
+      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+      "summary": "谷歌 DeepMind 推出「人类首测」基准，结果显示当前最先进的 AI 模型在简单题目上仍会失败。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+      "title_zh": "机器人初创公司 Embo 获 1.1 亿美元种子轮融资，研发世界模型 AI",
+      "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+      "summary": "机器人初创企业 Embo 完成 1.1 亿美元种子轮融资，用于构建基于世界模型的 AI 机器人。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
+      "title_zh": "OpenAI 反诉 Apple 窃取商业机密并胁迫共享员工",
+      "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
+      "summary": "OpenAI 对 Apple 提起反诉，指控其窃取商业机密并不当胁迫共享员工。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
+      "title_zh": "Meta 与 AMI Labs 三项研究为杨立昆的 JEPA 世界模型路线背书",
+      "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
+      "summary": "来自 Meta 和 AMI Labs 的三项研究支持杨立昆对 JEPA 世界模型技术路线的押注。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
+      "title_zh": "OpenAI 构建「Athena」数据平台以减少 AI 智能体的臆测",
+      "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
+      "summary": "OpenAI 正在打造名为「Athena」的数据平台，目的是降低 AI 智能体凭空猜测的情况。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+      "title_zh": "42 位州检察长试图阻止 Character.AI 出售用户聊天记录",
+      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+      "summary": "美国 42 个州的检察长联合行动，试图阻止 Character.AI 向第三方出售用户的聊天数据。",
+      "content": ""
+    }
+  ]
+}
