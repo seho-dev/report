@@ -1,0 +1,267 @@
+{
+  "date": "2026-11-30",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "elementalsouls/Claude-BugHunter",
+      "title_zh": "Claude-BugHunter：Claude Code 漏洞猎手技能包",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "summary": "一套用于 Claude Code 的漏洞挖掘与外部红队测试技能集合，内置 85 项专业技能。",
+      "content": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. Trending open-source repository with 28553 stars.",
+      "stars": 28553
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "obra/superpowers",
+      "title_zh": "Superpowers：智能体技能框架",
+      "url": "https://github.com/obra/superpowers",
+      "summary": "一套真正可用的智能体技能框架与软件开发方法论，让 AI 编码助手按规范流程协作。",
+      "content": "An agentic skills framework & software development methodology that works. Trending open-source repository with 329874 stars.",
+      "stars": 329874
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "HKUDS/CLI-Anything",
+      "title_zh": "CLI-Anything：让所有软件原生支持智能体",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "summary": "港大团队开源的 CLI-Hub 项目，通过命令行接口把各类软件改造成智能体可直接调用的工具。",
+      "content": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ Trending open-source repository with 68155 stars.",
+      "stars": 68155
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "jingyaogong/minimind",
+      "title_zh": "MiniMind：两小时从零训练 64M 大模型",
+      "url": "https://github.com/jingyaogong/minimind",
+      "summary": "开源项目，教你在两小时内从零开始训练一个 6400 万参数的小型语言模型，非常适合入门学习。",
+      "content": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. Trending open-source repository with 72962 stars.",
+      "stars": 72962
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "cursor/plugins",
+      "title_zh": "Cursor 插件规范与官方插件集",
+      "url": "https://github.com/cursor/plugins",
+      "summary": "Cursor 编辑器的插件开发规范文档以及官方维护的插件集合。",
+      "content": "Cursor plugin specification and official plugins Trending open-source repository with 20378 stars.",
+      "stars": 20378
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "firecrawl/firecrawl",
+      "title_zh": "Firecrawl：为智能体打造的知识基础设施",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "summary": "提供搜索、抓取与网页内容访问能力的开源工具，让 AI 智能体更高效地获取网络知识。",
+      "content": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. Trending open-source repository with 212950 stars.",
+      "stars": 212950
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "nginx/nginx",
+      "title_zh": "NGINX 官方开源仓库",
+      "url": "https://github.com/nginx/nginx",
+      "summary": "NGINX 开源版本的官方代码仓库，是高性能 Web 服务器与反向代理的事实标准。",
+      "content": "The official NGINX Open Source repository. Trending open-source repository with 33869 stars.",
+      "stars": 33869
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "openvinotoolkit/openvino",
+      "title_zh": "OpenVINO：AI 推理优化与部署工具套件",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "summary": "英特尔开源的工具包，用于优化和部署深度学习推理，支持多种硬件平台。",
+      "content": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference Trending open-source repository with 13160 stars.",
+      "stars": 13160
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "cathrynlavery/diagram-design",
+      "title_zh": "Diagram Design：面向编码智能体的编辑级图表设计",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "summary": "为 Claude Code、Codex、GitHub Copilot、Cursor 等编码智能体提供专业编辑级图表设计能力的技能库。",
+      "content": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. Trending open-source repository with 75470 stars.",
+      "stars": 75470
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "mvanhorn/last30days-skill",
+      "title_zh": "Last30Days Skill：跨平台近 30 天热点调研技能",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "summary": "一款 AI 智能体技能，可跨 Reddit、X、YouTube、Hacker News、Polymarket 等平台调研任意话题近 30 天的动态。",
+      "content": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary Trending open-source repository with 77464 stars.",
+      "stars": 77464
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "Audible removes download option for purchased audiobooks",
+      "title_zh": "Audible 取消已购有声书的下载选项",
+      "url": "https://news.ycombinator.com/item?id=50676723",
+      "summary": "亚马逊旗下 Audible 移除了已购买有声书的下载功能，引发用户对数字版权与离线收听体验的担忧。",
+      "content": "HN Score: 1465, Comments: 554"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "Why I can't sell you a €1 email inbox",
+      "title_zh": "为什么我没法卖给你一个 1 欧元的邮箱",
+      "url": "https://news.ycombinator.com/item?id=50690685",
+      "summary": "作者剖析自建邮件服务的成本与现实困境，解释为何低价邮箱在反垃圾邮件与运维现实下难以成立。",
+      "content": "HN Score: 608, Comments: 296"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "Your family should have a shared two-factor authentication code",
+      "title_zh": "你的家庭应该共用一个双因素认证码",
+      "url": "https://news.ycombinator.com/item?id=50687538",
+      "summary": "文章建议家庭使用共享的双因素验证码方案，以便紧急情况下家人也能安全访问重要账户。",
+      "content": "HN Score: 334, Comments: 117"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "title_zh": "作者指控英伟达用盗版书籍训练模型并与 Adobe 共享",
+      "url": "https://news.ycombinator.com/item?id=50689389",
+      "summary": "多位作者指控英伟达使用盗版书籍数据训练 AI 模型并与 Adobe 分享，引发版权争议。",
+      "content": "HN Score: 288, Comments: 76"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "The Math Behind Counter-Strike Surfing",
+      "title_zh": "《反恐精英》滑坡玩法背后的数学原理",
+      "url": "https://news.ycombinator.com/item?id=50665337",
+      "summary": "深入解析 CS 滑坡（surfing）机制背后的物理与数学原理，解释速度保持与加速的计算方式。",
+      "content": "HN Score: 271, Comments: 43"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "If you want failover to work well, use it often",
+      "title_zh": "想让故障切换真正可靠，就要经常使用它",
+      "url": "https://news.ycombinator.com/item?id=50689816",
+      "summary": "强调故障转移（failover）机制必须常态化演练和启用，否则关键时刻往往失效。",
+      "content": "HN Score: 266, Comments: 68"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "title_zh": "四起联邦案件追踪到价值 9.74 亿美元流向中国的英伟达芯片与服务器",
+      "url": "https://news.ycombinator.com/item?id=50690625",
+      "summary": "美国四起联邦案件显示，约 9.74 亿美元的英伟达芯片和服务器被转运至中国，涉及出口管制问题。",
+      "content": "HN Score: 189, Comments: 81"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "title_zh": "用 Borland 自身二进制文件重建其 DOS 编译器",
+      "url": "https://news.ycombinator.com/item?id=50687448",
+      "summary": "开发者通过反编译 Borland 原始的 DOS 二进制文件，成功重建了当年的编译器，是一次精彩的软件考古实践。",
+      "content": "HN Score: 189, Comments: 75"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "title_zh": "近 20 亿条凭据暴露在公开可访问的数据库中",
+      "url": "https://news.ycombinator.com/item?id=50690043",
+      "summary": "安全研究人员发现一个可公开访问的数据库，内含近 20 亿条泄露的登录凭据，规模惊人。",
+      "content": "HN Score: 175, Comments: 86"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "title_zh": "黄仁勋本周将在美国国会作证",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "summary": "英伟达 CEO 黄仁勋计划本周出席美国国会听证并作证，预计将涉及芯片出口与 AI 产业政策等议题。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+      "title_zh": "美国 42 个州总检察长试图阻止 Character.AI 出售用户聊天记录",
+      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+      "summary": "来自 42 个州的总检察长联合行动，试图阻止 Character.AI 出售用户的聊天数据，凸显 AI 聊天隐私争议。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
+      "title_zh": "FCC 批准 SpaceX 部署多达 100 万颗数据中心卫星的计划",
+      "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+      "summary": "美国联邦通信委员会批准 SpaceX 的提议，允许其在轨道上部署最多 100 万颗用于数据中心用途的卫星。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "title_zh": "密码学专家小组正准备声明：AI 攻破密码学的迹象日益增多",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+      "summary": "由 21 位专家组成的密码学委员会正起草声明，回应越来越多关于 AI 正在突破现有密码体系的证据。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+      "title_zh": "哲学家托马斯·内格尔称 AI 拥有意识的说法「十分荒谬」",
+      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+      "summary": "著名哲学家托马斯·内格尔公开表示，认为人工智能具备意识的观点荒谬可笑，为 AI 意识之争再添争议。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+      "title_zh": "部分购物者让 AI 智能体在黑色星期五花费超过 1 万美元",
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "summary": "有消费者在黑五期间授权 AI 智能体自主购物，个别花费超过 1 万美元，展示代理式购物的潜力与风险。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+      "title_zh": "业余天文学家借助 OpenAI Codex 发现潜在新系外行星",
+      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+      "summary": "业余天文爱好者利用 OpenAI Codex 分析观测数据，识别出可能的新系外行星候选体。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "title_zh": "新研究质疑 AI 公司如何测试用于约束模型的安全系统",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "summary": "一项新研究对 AI 公司测试安全护栏的方法提出质疑，认为现有评估方式可能无法真实反映模型的危险性。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+      "title_zh": "谷歌 DeepMind 的「人类首考」显示顶级 AI 模型仍表现不佳",
+      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+      "summary": "谷歌 DeepMind 推出名为「人类首考」的评测，结果显示即便最先进的 AI 模型在许多题目上仍然失利。",
+      "content": ""
+    }
+  ]
+}
