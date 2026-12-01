@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-01",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "elementalsouls/Claude-BugHunter",
+      "title_zh": "Claude-BugHunter：Claude代码漏洞猎手技能包",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "summary": "一套用于漏洞挖掘与外部红队工作的Claude Code技能集合",
+      "content": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "stars": "30143"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "obra/superpowers",
+      "title_zh": "Superpowers：智能体技能框架与软件开发方法论",
+      "url": "https://github.com/obra/superpowers",
+      "summary": "一个智能体技能框架及配套的软件开发方法论",
+      "content": "An agentic skills framework & software development methodology that works.",
+      "stars": "330780"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "HKUDS/CLI-Anything",
+      "title_zh": "CLI-Anything：让所有软件原生支持智能体",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "summary": "通过CLI-Hub让所有软件都能被AI智能体原生调用的项目",
+      "content": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "stars": "68807"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "jingyaogong/minimind",
+      "title_zh": "MiniMind：两小时从零训练64M大模型",
+      "url": "https://github.com/jingyaogong/minimind",
+      "summary": "两小时内从零开始训练出64M参数大语言模型的开源项目",
+      "content": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "stars": "73665"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "cursor/plugins",
+      "title_zh": "Cursor官方插件：插件规范与官方插件集",
+      "url": "https://github.com/cursor/plugins",
+      "summary": "Cursor编辑器的插件规范及官方维护的插件集合",
+      "content": "Cursor plugin specification and official plugins",
+      "stars": "20620"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "firecrawl/firecrawl",
+      "title_zh": "Firecrawl：让智能体更聪明的知识基础设施",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "summary": "为AI智能体提供网页抓取与知识处理的基础设施",
+      "content": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": "213750"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "nginx/nginx",
+      "title_zh": "NGINX官方开源仓库",
+      "url": "https://github.com/nginx/nginx",
+      "summary": "NGINX开源Web服务器的官方源代码仓库",
+      "content": "The official NGINX Open Source repository.",
+      "stars": "34013"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "openvinotoolkit/openvino",
+      "title_zh": "OpenVINO：AI推理优化与部署工具包",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "summary": "用于优化和部署AI推理的开源工具包",
+      "content": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "stars": "13304"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "cathrynlavery/diagram-design",
+      "title_zh": "Diagram Design：智能体编辑级图表设计技能",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "summary": "为Claude Code、Codex、Copilot、Cursor打造的编辑级图表设计技能",
+      "content": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "stars": "76195"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "mvanhorn/last30days-skill",
+      "title_zh": "Last30Days技能：跨平台主题调研智能体技能",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "summary": "能跨Reddit、X、YouTube、HN等平台调研任意主题的AI智能体技能",
+      "content": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "stars": "78210"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "title_zh": "Nvdriver：面向英伟达GPU的开源Rust Linux内核驱动",
+      "url": "https://news.ycombinator.com/item?id=50698903",
+      "summary": "一个采用干净室方式实现的开源Rust Linux内核驱动，用于支持英伟达GPU",
+      "content": "HN Score: 767, Comments: 383"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "Sudoku's Hidden Rule",
+      "title_zh": "数独的隐藏规则",
+      "url": "https://news.ycombinator.com/item?id=50695539",
+      "summary": "关于数独谜题中隐藏规则的数学探讨",
+      "content": "HN Score: 458, Comments: 208"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "Roc version 0.1.0, eight years in the making",
+      "title_zh": "Roc 0.1.0发布：历时八年打造",
+      "url": "https://news.ycombinator.com/item?id=50698834",
+      "summary": "函数式编程语言Roc历经八年开发后发布0.1.0版本",
+      "content": "HN Score: 427, Comments: 112"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+      "title_zh": "Heretic开发者Philip Emanuel Weidmann被发现身亡",
+      "url": "https://news.ycombinator.com/item?id=50704546",
+      "summary": "开源项目Heretic的开发者被发现死亡，社区为之震动",
+      "content": "HN Score: 348, Comments: 104"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "A 5090 has more transistors than existed on the planet in 1972",
+      "title_zh": "一张5090显卡的晶体管数超过1972年地球总量",
+      "url": "https://news.ycombinator.com/item?id=50703799",
+      "summary": "英伟达5090显卡的晶体管数量比1972年地球上存在的晶体管总数还多",
+      "content": "HN Score: 301, Comments: 138"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "title_zh": "揭示Linux内核中隐藏的TCP限速机制",
+      "url": "https://news.ycombinator.com/item?id=50699391",
+      "summary": "研究发现Linux内核中存在隐藏的TCP限速行为",
+      "content": "HN Score: 297, Comments: 34"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+      "title_zh": "Waffle House用新型盐基空调降低40%制冷能耗",
+      "url": "https://news.ycombinator.com/item?id=50701050",
+      "summary": "一家佐治亚州Waffle House采用盐基空调系统，将制冷能耗降低40%",
+      "content": "HN Score: 259, Comments: 149"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "title_zh": "2026年Rust内存分配器现状：趋于稳定",
+      "url": "https://news.ycombinator.com/item?id=50676130",
+      "summary": "综述Rust内存分配器生态在2026年的稳定化进展",
+      "content": "HN Score: 206, Comments: 85"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "Behringer shuts down its German development center after 37 Years",
+      "title_zh": "Behringer运营37年后关闭德国研发中心",
+      "url": "https://news.ycombinator.com/item?id=50705876",
+      "summary": "音频设备厂商Behringer在成立37年后关闭了位于德国的研发中心",
+      "content": "HN Score: 200, Comments: 111"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "title_zh": "OpenAI反诉苹果涉嫌窃取商业秘密",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "summary": "OpenAI对苹果提起反诉，指控其窃取商业秘密",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "title_zh": "OpenAI响应Anthropic放缓AI的呼吁但缺乏细节",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "summary": "OpenAI呼应Anthropic关于放缓AI发展的号召，却未给出具体细节",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "title_zh": "AI驱动的化学新发现为外星科学指明方向",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "summary": "一项由AI驱动的化学发现为探索外星科学提供了新思路",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "Google backtracks on controversial AI training policy",
+      "title_zh": "谷歌撤回有争议的AI训练政策",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "summary": "谷歌在争议中撤回其有争议的AI训练政策",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "title_zh": "Anthropic推迟下一代AI模型，Amodei呼吁立法放缓前沿发展",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "summary": "Anthropic推迟发布下一代AI模型，其CEO呼吁通过立法放缓AI前沿发展",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+      "title_zh": "SpaceXSI将Cursor并入Grok Build并退役600亿美元收购的品牌",
+      "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+      "summary": "SpaceXSI把Cursor整合进Grok Build，并退役这个曾以600亿美元收购的品牌",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+      "title_zh": "亚马逊计划向外部数据中心直接销售Trainium AI芯片",
+      "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+      "summary": "亚马逊计划开始向外部数据中心直接出售自研Trainium AI芯片",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+      "title_zh": "Stripe数据：部分购物者让AI智能体在黑五花费超1万美元",
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "summary": "Stripe数据显示，一些购物者在黑色星期五让AI智能体消费超过1万美元",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "title_zh": "下一代CPU初创公司Nuvacore估值达22亿美元",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "summary": "下一代CPU初创企业Nuvacore估值达到22亿美元",
+      "content": ""
+    }
+  ]
+}
