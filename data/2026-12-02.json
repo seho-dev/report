@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-02",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "elementalsouls/Claude-BugHunter",
+      "title_zh": "Claude-BugHunter 漏洞挖掘技能包",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "summary": "一套用于漏洞挖掘和外部红队工作的 Claude Code 技能集合",
+      "content": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "stars": "31709"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "obra/superpowers",
+      "title_zh": "Superpowers 智能体技能框架",
+      "url": "https://github.com/obra/superpowers",
+      "summary": "一个智能体技能框架与软件开发方法论，帮助 AI 编码助手更系统地完成开发任务",
+      "content": "An agentic skills framework & software development methodology that works.",
+      "stars": "330560"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "HKUDS/CLI-Anything",
+      "title_zh": "CLI-Anything 让所有软件原生支持智能体",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "summary": "香港大学团队开源的项目，通过 CLI-Hub 让所有软件都能被 AI 智能体原生调用",
+      "content": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "stars": "69413"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "jingyaogong/minimind",
+      "title_zh": "miniMind 两小时从零训练大模型",
+      "url": "https://github.com/jingyaogong/minimind",
+      "summary": "开源项目，教你两小时内从零开始训练一个 6400 万参数的大语言模型",
+      "content": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "stars": "74275"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "cursor/plugins",
+      "title_zh": "Cursor 官方插件仓库",
+      "url": "https://github.com/cursor/plugins",
+      "summary": "Cursor 编辑器的插件规范说明与官方插件集合",
+      "content": "Cursor plugin specification and official plugins",
+      "stars": "20845"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "firecrawl/firecrawl",
+      "title_zh": "Firecrawl 智能体知识基础设施",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "summary": "为 AI 智能体提供网页抓取与知识处理能力的基础设施，让智能体获取信息更聪明",
+      "content": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": "214510"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "nginx/nginx",
+      "title_zh": "NGINX 官方开源仓库",
+      "url": "https://github.com/nginx/nginx",
+      "summary": "NGINX 开源版的官方代码仓库，高性能 Web 服务器与反向代理软件",
+      "content": "The official NGINX Open Source repository.",
+      "stars": "34142"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "openvinotoolkit/openvino",
+      "title_zh": "OpenVINO AI 推理优化部署工具包",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "summary": "英特尔开源的工具包，用于优化和部署 AI 推理，支持跨硬件加速",
+      "content": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "stars": "13469"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "cathrynlavery/diagram-design",
+      "title_zh": "Diagram Design 图表设计技能",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "summary": "为 Claude Code、Codex、GitHub Copilot、Cursor 等编码助手提供编辑器级图表设计能力",
+      "content": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "stars": "77149"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "mvanhorn/last30days-skill",
+      "title_zh": "Last30Days Skill 近30天研究技能",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "summary": "一个 AI 智能体技能，可跨 Reddit、X、YouTube、Hacker News 等平台研究任意主题",
+      "content": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "stars": "78919"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "Warren Buffett has died",
+      "title_zh": "沃伦·巴菲特去世",
+      "url": "https://news.ycombinator.com/item?id=50722317",
+      "summary": "投资界传奇、伯克希尔·哈撒韦CEO沃伦·巴菲特去世引发的讨论",
+      "content": "HN Score: 418, Comments: 163"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "Cryptopocalypse",
+      "title_zh": "密码学末日 Cryptopocalypse",
+      "url": "https://news.ycombinator.com/item?id=50716305",
+      "summary": "关于现有密码体系在量子计算等威胁下可能失效的深度讨论",
+      "content": "HN Score: 442, Comments: 250"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "Advent of Code 2026",
+      "title_zh": "Advent of Code 2026 编程挑战",
+      "url": "https://news.ycombinator.com/item?id=50698717",
+      "summary": "年度编程 advent 日历挑战 2026 版正式启动",
+      "content": "HN Score: 317, Comments: 490"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "C++ needs to catch up",
+      "title_zh": "C++ 需要迎头赶上",
+      "url": "https://news.ycombinator.com/item?id=50712143",
+      "summary": "关于 C++ 语言现代化、追赶现代开发需求与技术债的讨论",
+      "content": "HN Score: 302, Comments: 323"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "Goals don't work. Rely on your values",
+      "title_zh": "目标不管用，要依靠价值观",
+      "url": "https://news.ycombinator.com/item?id=50713342",
+      "summary": "一篇探讨为何应依靠价值观而非设定目标来驱动行为文章的讨论",
+      "content": "HN Score: 394, Comments: 155"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "Michael Caine has died",
+      "title_zh": "迈克尔·凯恩去世",
+      "url": "https://news.ycombinator.com/item?id=50717648",
+      "summary": "英国传奇演员迈克尔·凯恩去世引发的讨论",
+      "content": "HN Score: 456, Comments: 158"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+      "title_zh": "假冒 Meta 广告管理应用通过苹果审核",
+      "url": "https://news.ycombinator.com/item?id=50714812",
+      "summary": "安全研究发现假冒 Meta 广告管理器的应用通过 App Store 审核，其中两个一度登上榜单前列",
+      "content": "HN Score: 399, Comments: 170"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "title_zh": "微死亡单位：可视化日常活动的死亡概率",
+      "url": "https://news.ycombinator.com/item?id=50715275",
+      "summary": "用微死亡单位 micromort 直观展示日常活动死亡风险的交互式网站",
+      "content": "HN Score: 291, Comments: 157"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+      "title_zh": "导致航班停飞的 FAA 系统故障原因查明",
+      "url": "https://news.ycombinator.com/item?id=50710127",
+      "summary": "L3Harris 称已查明导致美国航班大面积停飞的 FAA 系统故障根因",
+      "content": "HN Score: 189, Comments: 173"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "title_zh": "谷歌允许用户退出 AI 训练而不丢失搜索历史",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "summary": "谷歌宣布用户可选择不参与 AI 训练，同时不会因此丢失个人搜索历史记录",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "title_zh": "谷歌据报计划用 AI 根本性改造搜索",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "summary": "据报道谷歌计划借助 AI 对搜索引擎进行根本性调整与重构",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "title_zh": "黄仁勋国会开场发言：我犯了严重错误",
+      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "summary": "英伟达CEO黄仁勋在国会听证开场发言中承认自己犯了严重错误",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "title_zh": "Anthropic 称其 AI 尚未攻破现有加密标准",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "summary": "Anthropic 表示其 AI 模型并未突破当前加密标准的安全防线",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "title_zh": "OpenAI 反诉苹果涉嫌窃取商业机密",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "summary": "OpenAI 对苹果提起反诉，指控其窃取商业机密",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+      "title_zh": "Mistral 发布首个开放多模态嵌入模型",
+      "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+      "summary": "Mistral 发布首个开源多模态嵌入模型，性能可对标顶级闭源系统",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+      "title_zh": "英国 AI 安全研究所警告模型开发快于安全防护",
+      "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+      "summary": "英国 AI 安全研究所警告，AI 驱动的模型开发速度正超过安全保障措施的跟进",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+      "title_zh": "OpenAI 200亿美元融资遇阻",
+      "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+      "summary": "由于投资者对估值存疑，OpenAI 难以完成规模达 200 亿美元的融资轮",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+      "title_zh": "Codex 获得浏览器与桌面控制能力",
+      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+      "summary": "OpenAI Codex 新增浏览器与桌面控制能力，可自动构建并测试 Web 应用",
+      "content": ""
+    }
+  ]
+}
