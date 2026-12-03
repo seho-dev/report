@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-03",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "elementalsouls/Claude-BugHunter",
+      "title_zh": "Claude-BugHunter 漏洞猎手技能包",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "summary": "一套用于漏洞挖掘与外部红队工作的 Claude Code 技能合集，包含 85 项技能、16 个斜杠命令，以及覆盖 24 类核心漏洞的 681 种已披露报告模式，并附带企业身份与基础设施攻击矩阵。",
+      "content": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "stars": "33126"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "obra/superpowers",
+      "title_zh": "Superpowers 智能体技能框架",
+      "url": "https://github.com/obra/superpowers",
+      "summary": "一套行之有效的智能体技能框架与软件开发方法论。",
+      "content": "An agentic skills framework & software development methodology that works.",
+      "stars": "331417"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "HKUDS/CLI-Anything",
+      "title_zh": "CLI-Anything 让所有软件原生支持智能体",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "summary": "CLI-Anything 项目提出让所有软件都具备智能体原生能力，并配套 CLI-Hub 中心。",
+      "content": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "stars": "69951"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "jingyaogong/minimind",
+      "title_zh": "MiniMind 两小时从零训练 64M 大模型",
+      "url": "https://github.com/jingyaogong/minimind",
+      "summary": "两小时从零训练出 64M 参数大语言模型，附完整教程与代码。",
+      "content": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "stars": "74792"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "cursor/plugins",
+      "title_zh": "Cursor 官方插件集",
+      "url": "https://github.com/cursor/plugins",
+      "summary": "Cursor 编辑器的插件规范及官方插件集合。",
+      "content": "Cursor plugin specification and official plugins",
+      "stars": "21081"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "firecrawl/firecrawl",
+      "title_zh": "Firecrawl 智能体知识基础设施",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "summary": "Firecrawl 是让智能体更聪明的知识基础设施，将智能体连接至网页及 Alexandria 资料库。",
+      "content": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": "215387"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "nginx/nginx",
+      "title_zh": "NGINX 开源官方仓库",
+      "url": "https://github.com/nginx/nginx",
+      "summary": "NGINX 开源项目的官方代码仓库。",
+      "content": "The official NGINX Open Source repository.",
+      "stars": "34249"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "openvinotoolkit/openvino",
+      "title_zh": "OpenVINO AI 推理优化工具套件",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "summary": "OpenVINO 是用于优化和部署 AI 推理的开源工具套件。",
+      "content": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "stars": "13607"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "cathrynlavery/diagram-design",
+      "title_zh": "Diagram Design 图表设计技能",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "summary": "面向 Claude Code、Codex、GitHub Copilot、Cursor 等工具的编辑级图表设计技能，支持 54 种图表类型，生成自包含的 HTML 与 SVG，无阴影、无 Mermaid 样式。",
+      "content": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "stars": "77875"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "mvanhorn/last30days-skill",
+      "title_zh": "Last30Days 智能体社交搜索技能",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "summary": "排名第一的智能体社交搜索引擎，可跨 Reddit、X、YouTube、TikTok、Hacker News、Polymarket 等 15 个以上来源调研任意主题。",
+      "content": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "stars": "79562"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "title_zh": "美国国家安全局建议立即迁移至后量子密码学",
+      "url": "https://news.ycombinator.com/item?id=50730738",
+      "summary": "NSA 发布紧急建议，呼吁立即向抗量子加密算法过渡，以保护国家信息安全。",
+      "content": "HN Score: 1496, Comments: 837"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "Don't Trust People Who Talk Like This",
+      "title_zh": "别信说话方式这样的人",
+      "url": "https://news.ycombinator.com/item?id=50728302",
+      "summary": "一篇剖析语言模式与可信度关系的文章，提醒读者警惕某些特定说话风格背后隐藏的问题。",
+      "content": "HN Score: 883, Comments: 401"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "What to Make of the NSA Advisory",
+      "title_zh": "如何看待 NSA 的这份建议",
+      "url": "https://news.ycombinator.com/item?id=50734452",
+      "summary": "安全研究员对 NSA 后量子密码迁移建议的深度解读与技术分析。",
+      "content": "HN Score: 448, Comments: 140"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "Fortnite is now available on Linux through Proton",
+      "title_zh": "Fortnite 现已通过 Proton 在 Linux 上运行",
+      "url": "https://news.ycombinator.com/item?id=50732593",
+      "summary": "热门游戏 Fortnite 现已可通过 Proton 兼容层在 Linux 平台上游玩。",
+      "content": "HN Score: 178, Comments: 108"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "OpenSSH Post-Quantum Cryptography",
+      "title_zh": "OpenSSH 后量子密码学",
+      "url": "https://news.ycombinator.com/item?id=50734745",
+      "summary": "OpenSSH 官方介绍其后量子密码学支持与实现进展。",
+      "content": "HN Score: 162, Comments: 14"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "title_zh": "Amber Eye：逼近顶尖水平的杀戮尖塔引擎",
+      "url": "https://news.ycombinator.com/item?id=50733552",
+      "summary": "一个名为 Amber Eye 的开源项目，构建了接近顶级水平的《杀戮尖塔》游戏 AI 引擎。",
+      "content": "HN Score: 156, Comments: 80"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Zig gets improved float parser/formatter",
+      "title_zh": "Zig 改进浮点解析与格式化",
+      "url": "https://news.ycombinator.com/item?id=50733624",
+      "summary": "Zig 语言获得改进的浮点数解析器与格式化器，提升数值处理的准确性。",
+      "content": "HN Score: 148, Comments: 33"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "Laravel Go",
+      "title_zh": "Laravel Go 语言开源项目",
+      "url": "https://news.ycombinator.com/item?id=50733083",
+      "summary": "Laravel 社区推出的 Go 语言相关项目，展示框架生态向 Go 语言的新探索。",
+      "content": "HN Score: 127, Comments: 108"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "title_zh": "不列颠哥伦比亚省一住宅涉嫌窝藏朝鲜笔记本农场遭皇家骑警突袭",
+      "url": "https://news.ycombinator.com/item?id=50731512",
+      "summary": "加拿大皇家骑警突袭一处住宅，怀疑其窝藏朝鲜远程工作者使用的笔记本农场。",
+      "content": "HN Score: 123, Comments: 137"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "title_zh": "伯尼·桑德斯宣布 AI 为国家紧急状态，呼吁国会防止人类灾难",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "summary": "这位参议员在英伟达首席执行官黄仁勋向议员作证之际发出警告，指出 AI 已成为美国国会关注的焦点。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "title_zh": "Perplexity 捕获试图窃取令牌的自主 AI 黑客",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "summary": "针对 Perplexity 的网络攻击使用名为 Cairn 的开源工具实施，类似于广泛使用的 Artex 黑客工具。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "title_zh": "OpenAI 向 ChatGPT Plus 用户推出 Dots 智能体",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "summary": "OpenAI 推出 Dots 智能体，并同步更新 ChatGPT 移动应用设计，新增 Dots 标签页。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "title_zh": "AWS 首次让 Anthropic Claude 支持本地部署",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "summary": "通过成为 AWS 全托管 AI Factories 基础设施的一个选项，Anthropic 首次将 Claude 部署进客户数据中心。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "title_zh": "现在可通过 Apple Watch 与 Claude 对话",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "summary": "全新的 Apple Watch 版 Claude 应用让用户通过简单的语音指令与聊天机器人交互。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "title_zh": "亚马逊发布首个开放权重模型 Ergo，保护企业独占隐私",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "summary": "AWS 首个自研开放权重 AI 模型定位为美国本土模型，旨在防止企业共享专有数据。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+      "title_zh": "谷歌推出实时音频模型 Gemini 4 Live 与 Gemini 4 Live Translate",
+      "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+      "summary": "谷歌发布两款全新实时音频模型 Gemini 4 Live 和 Gemini 4 Live Translate，前者最快 0.3 秒即可开始响应。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+      "title_zh": "谷歌 DeepMind 新 AI 绘制活跃人类基因图谱，预测药物与免疫信号如何改变细胞行为",
+      "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+      "summary": "谷歌 DeepMind 发布 Cellgemma 开源 AI 模型，无需实体实验即可预测人类细胞对特定药物的反应。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+      "title_zh": "Mistral 发布首个开源多模态嵌入模型，性能比肩六倍规模的系统",
+      "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+      "summary": "法国 AI 公司 Mistral 推出开源多模态嵌入模型 Mistral Multimodal Embed（内部代号 Clipstral），可将图像、视频和文本映射至统一向量空间。",
+      "content": ""
+    }
+  ]
+}
