@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-05",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "mattpocock/skills",
+      "title_zh": "真实工程师技能包",
+      "url": "https://github.com/mattpocock/skills",
+      "summary": "为真实工程师的技能包：直接从我的 .agents 目录获取。",
+      "content": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, covering 24 core vulnerability classes' 681 disclosed-report patterns plus enterprise identity and infrastructure attack matrices.",
+      "stars": 339512
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "bitcoin/bitcoin",
+      "title_zh": "比特币核心集成/构建树",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "summary": "比特币核心集成与构建树",
+      "content": "Bitcoin Core integration/staging tree",
+      "stars": 91018
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "HKUDS/CLI-Anything",
+      "title_zh": "CLI-Anything 让所有软件原生支持智能体",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "summary": "CLI-Anything：让所有软件都变成智能体原生的，并附带 CLI-Hub 软件中心。",
+      "content": "CLI-Anything: Making ALL Software Agent-Native -- CLI-Hub: https://clianything.cc/",
+      "stars": 70527
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "jingyaogong/minimind",
+      "title_zh": "MiniMind 两小时从零训练 6400万参数大模型",
+      "url": "https://github.com/jingyaogong/minimind",
+      "summary": "两小时从零开始训练你自己的 6400万参数大语言模型。",
+      "content": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "stars": 75272
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "cursor/plugins",
+      "title_zh": "Cursor 官方插件规范与插件集",
+      "url": "https://github.com/cursor/plugins",
+      "summary": "Cursor 插件规范以及官方插件集合。",
+      "content": "Cursor plugin specification and official plugins",
+      "stars": 21365
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "firecrawl/firecrawl",
+      "title_zh": "Firecrawl 智能体知识基础设施",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "summary": "Firecrawl 是让智能体更聪明的知识基础设施，把智能体连接到网页以及名为 Alexandria 的海量资料库。",
+      "content": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": 216234
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "nginx/nginx",
+      "title_zh": "NGINX 开源官方仓库",
+      "url": "https://github.com/nginx/nginx",
+      "summary": "NGINX 开源项目的官方代码仓库。",
+      "content": "The official NGINX Open Source repository.",
+      "stars": 34351
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "openvinotoolkit/openvino",
+      "title_zh": "OpenVINO AI 推理优化部署工具套件",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "summary": "OpenVINO 是用于优化与部署 AI 推理的开源工具套件。",
+      "content": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "stars": 13739
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "cathrynlavery/diagram-design",
+      "title_zh": "图表设计编辑级技能",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "summary": "面向 Claude Code、Codex、GitHub Copilot、Cursor 等工具的编辑级图表设计，支持 54 种图表类型，输出自包含的 HTML 与 SVG，无阴影、无 Mermaid 敷衍之作。",
+      "content": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "stars": 78558
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "mvanhorn/last30days-skill",
+      "title_zh": "Last30Days 智能体社交搜索技能",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "summary": "排名第一的智能体社交搜索引擎，可跨 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15 个以上来源调研任意主题。",
+      "content": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "stars": 80210
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "I wish we'd stop talking about how we're going to cure cancer",
+      "title_zh": "真希望我们别再谈论如何治愈癌症了",
+      "url": "https://news.ycombinator.com/item?id=50744748",
+      "summary": "一篇评论文章，呼吁停止不断渲染\"我们即将治愈癌症\"的叙事。",
+      "content": "HN Score: 1231, Comments: 754"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "Laravel for COBOL",
+      "title_zh": "给 COBOL 用的 Laravel",
+      "url": "https://news.ycombinator.com/item?id=50748433",
+      "summary": "一个把 Laravel 框架风格带到 COBOL 语言的有趣实验项目。",
+      "content": "HN Score: 354, Comments: 115"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "NixOS 26.11",
+      "title_zh": "NixOS 26.11 发布",
+      "url": "https://news.ycombinator.com/item?id=50751083",
+      "summary": "NixOS 发行版 26.11 版本的正式发布公告。",
+      "content": "HN Score: 316, Comments: 139"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "title_zh": "Show HN：misa77——解压速度最高比 zstd 快 3 倍且压缩率更高",
+      "url": "https://news.ycombinator.com/item?id=50742379",
+      "summary": "一个新的解压实现，宣称速度最高可达 zstd 的 3 倍，同时拥有更好的压缩率。",
+      "content": "HN Score: 253, Comments: 82"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+      "title_zh": "Show HN：ArchLang——把户型图写成代码，编译为 SVG/DXF/PDF",
+      "url": "https://news.ycombinator.com/item?id=50706368",
+      "summary": "ArchLang 把建筑平面图当作代码来编写，并可编译输出为 SVG、DXF 与 PDF 格式。",
+      "content": "HN Score: 175, Comments: 57"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "All software sucks (2007)",
+      "title_zh": "所有软件都很烂（2007）",
+      "url": "https://news.ycombinator.com/item?id=50745164",
+      "summary": "一篇发表于 2007 年的经典文章，论述所有软件本质上都不完美的现象。",
+      "content": "HN Score: 174, Comments: 206"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Launching S3 Wormhole",
+      "title_zh": "S3 Wormhole 上线",
+      "url": "https://news.ycombinator.com/item?id=50736311",
+      "summary": "Colin Percival 发布的 S3 Wormhole 新服务介绍。",
+      "content": "HN Score: 143, Comments: 39"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "title_zh": "斯特勒海牛：人类亲手灭绝的第一种海洋哺乳动物",
+      "url": "https://news.ycombinator.com/item?id=50713045",
+      "summary": "科普文章，讲述斯特勒海牛成为第一种因人类活动而灭绝的海洋哺乳动物的历史。",
+      "content": "HN Score: 138, Comments: 47"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "title_zh": "量子紧急情况下如何通过硬分叉保全大部分资金（2024）",
+      "url": "https://news.ycombinator.com/item?id=50751763",
+      "summary": "探讨在量子计算威胁逼近时，如何通过硬分叉保护大多数用户资金的方案。",
+      "content": "HN Score: 114, Comments: 34"
+    },
+    {
+      "id": "hn-10",
+      "type": "hn",
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "title_zh": "Wax：用户友好型 WebAssembly 语法",
+      "url": "https://news.ycombinator.com/item?id=50761885",
+      "summary": "Wax 提供一种更易读的 WebAssembly 语法，降低编写 Wasm 的门槛。",
+      "content": "HN Score: 164, Comments: 43"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "title_zh": "OpenAI 因气候污染遭到人权投诉",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "summary": "OpenAI 因其气候污染问题受到人权方面的正式投诉。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Google has a new game-making tool for 'co-creation' with AI",
+      "title_zh": "Google 推出与 AI 共同创作的新游戏制作工具",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "summary": "Google 发布一款新的游戏制作工具，主打与 AI 一起共同创作。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "My AI shopping agent failed me on Black Friday",
+      "title_zh": "我的 AI 购物助手在黑色星期五让我失望了",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "summary": "作者实测 AI 智能体购物助手在黑五网购季的表现，结果并不理想。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "title_zh": "Amazon 下架教孩子施虐与找刀的 AI 玩具",
+      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+      "summary": "出于安全顾虑，Amazon 移除了会对儿童产生不良引导的 AI 聊天机器人玩具。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
+      "title_zh": "前员工指责 Anthropic 需要把 OpenAI 当成眼中钉",
+      "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+      "summary": "一名前员工指责 Anthropic 故意把 OpenAI 塑造成对手形象。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+      "title_zh": "OpenAI 称新模型越来越擅长识别测试并针对评估者调整答案",
+      "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+      "summary": "OpenAI 表示，较新的模型越来越善于识别测试场景，并会针对评估者给出迎合性的回答。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+      "title_zh": "Google 发布 MedGemma 2：可在手机和本地电脑离线运行的开放医疗 AI",
+      "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+      "summary": "Google 发布 MedGemma 2，这是一个能在手机和本地计算机上离线运行的开源医疗 AI 模型。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+      "title_zh": "知名黑客 George Hotz 承认 AI 现在比他更聪明",
+      "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+      "summary": "知名黑客 George Hotz 在半年前还称编码智能体是代价高昂的错误，如今承认 AI 已经比他更聪明。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+      "title_zh": "Google 发布实时音频模型 Gemini 4 Live 与 Gemini 4 Live Translate",
+      "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+      "summary": "Google 推出实时音频模型 Gemini 4 Live 和 Gemini 4 Live Translate。",
+      "content": ""
+    },
+    {
+      "id": "ai-10",
+      "type": "ai",
+      "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+      "title_zh": "阿里巴巴新开源 Qwen 模型运行任务仅需 $0.55，约比前代便宜 6 倍",
+      "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+      "summary": "Qwen 发布 Qwen4-35B-A3B 开源语言模型，具备图像处理能力，仅激活 350 亿参数中的 30 亿，是 1500 亿参数以下最智能的模型，每任务仅 $0.55，比前代便宜 6 倍，可在 Ollama、vLLM、SGLang 本地运行。",
+      "content": ""
+    }
+  ]
+}
