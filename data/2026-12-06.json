@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-06",
+  "reports": [
+    {
+      "id": "infisical",
+      "type": "github",
+      "title": "Infisical",
+      "title_zh": "Infisical: 保护秘密、证书、访问权限和 AI 代理的开源平台",
+      "url": "https://github.com/Infisical/infisical",
+      "summary": "Infisical 是用于安全管理秘密、证书、访问权限和 AI 代理的开源平台。",
+      "content": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars": "31952"
+    },
+    {
+      "id": "jundot",
+      "type": "github",
+      "title": "jundot/omlx",
+      "title_zh": "jundot/omlx: LLM 推理服务器，支持连续批处理和 SSD 缓存",
+      "url": "https://github.com/jundot/omlx",
+      "summary": "支持连续批处理和 SSD 缓存的 LLM 推理服务器，可通过 macOS 菜单栏管理。",
+      "content": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "stars": "24472"
+    },
+    {
+      "id": "unslothai",
+      "type": "github",
+      "title": "unslothai/unsloth",
+      "title_zh": "unslothai/unsloth: 本地运行和训练 LLMs 和扩散模型",
+      "url": "https://github.com/unslothai/unsloth",
+      "summary": "支持 GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX 等模型。",
+      "content": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "stars": "81195"
+    },
+    {
+      "id": "mattpocock",
+      "type": "github",
+      "title": "skills",
+      "title_zh": "mattpocock/skills: 面向真实工程师的技能指南",
+      "url": "https://github.com/mattpocock/skills",
+      "summary": "技能指南，直接来自 .agents 目录。",
+      "content": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": "340459"
+    },
+    {
+      "id": "bitcoin",
+      "type": "github",
+      "title": "bitcoin",
+      "title_zh": "bitcoin: Bitcoin Core 集成/开发树",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "summary": "Bitcoin Core 的集成/开发树。",
+      "content": "Bitcoin Core integration/staging tree",
+      "stars": "91302"
+    },
+    {
+      "id": "Niko1221",
+      "type": "github",
+      "title": "Strata",
+      "title_zh": "Niko1221/Strata: 在任何硬件上运行大型 AI 模型",
+      "url": "https://github.com/Niko1221/Strata",
+      "summary": "大型 AI 模型在任何硬件上一键安装，支持 Intel, AMD, Nvidia, Apple 硬件。",
+      "content": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "stars": "51971"
+    },
+    {
+      "id": "ggml-org",
+      "type": "github",
+      "title": "llama.cpp",
+      "title_zh": "ggml-org/llama.cpp: 用 C/C++ 进行 LLM 推理",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "summary": "用 C/C++ 进行 LLM 推理的高效实现。",
+      "content": "LLM inference in C/C++",
+      "stars": "137624"
+    },
+    {
+      "id": "cursor",
+      "type": "github",
+      "title": "plugins",
+      "title_zh": "cursor/plugins: Cursor 插件规范和官方插件",
+      "url": "https://github.com/cursor/plugins",
+      "summary": "Cursor 插件规范和官方插件。",
+      "content": "Cursor plugin specification and official plugins",
+      "stars": "21891"
+    },
+    {
+      "id": "50779363",
+      "type": "hn",
+      "title": "A Thought Is a Wave Function",
+      "title_zh": "“A Thought Is a Wave Function”：思维是波函数",
+      "url": "https://olshansky.info/tix/2026-12-05-a-thought-is-a-wave-function",
+      "summary": "思维可被视为波函数，具有量子特性。",
+      "content": "A Thought Is a Wave Function\nhttps://olshansky.info/tix/2026-12-05-a-thought-is-a-wave-function",
+      "points": 1,
+      "comments": 0
+    },
+    {
+      "id": "50779357",
+      "type": "hn",
+      "title": "Encode files and directories into a video, then mount the video under FUSE",
+      "title_zh": "将文件和目录编码为视频并通过 FUSE 挂载",
+      "url": "https://github.com/fangfufu/VHSFS",
+      "summary": "将文件和目录编码为视频，并通过 FUSE 挂载。",
+      "content": "Encode files and directories into a video, then mount the video under FUSE",
+      "points": 1,
+      "comments": 0
+    },
+    {
+      "id": "50779346",
+      "type": "hn",
+      "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
+      "title_zh": "利用暗光纤进行城市野生动物的高分辨率监测",
+      "url": "https://www.nature.com/articles/s43247-025-02904-y",
+      "summary": "利用现有的暗光纤进行城市野生动物的高分辨率监测。",
+      "content": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
+      "points": 1,
+      "comments": 0
+    },
+    {
+      "id": "50779325",
+      "type": "hn",
+      "title": "RAMTorrent: RAM-only BitTorrent downloader with a VPS",
+      "title_zh": "RAMTorrent: 纯内存 BitTorrent 下载器，带 VPS 支持",
+      "url": "https://gitlab.com/danbarry16/ramtorrent",
+      "summary": "纯内存 BitTorrent 下载器，可通过 VPS 运行。",
+      "content": "RAMTorrent: RAM-only BitTorrent downloader with a VPS",
+      "points": 1,
+      "comments": 1
+    },
+    {
+      "id": "50779290",
+      "type": "hn",
+      "title": "What one pharmacy owner taught me that 2,400 cold emails couldn't",
+      "title_zh": "一位药店老板教会我的 2,400 封冷邮件所学不到的东西",
+      "url": "https://markuprx.com/blog/markuprx-postmortem",
+      "summary": "一位药店老板分享的 2,400 封冷邮件教训。",
+      "content": "What one pharmacy owner taught me that 2,400 cold emails couldn't",
+      "points": 1,
+      "comments": 0
+    },
+    {
+      "id": "50779276",
+      "type": "hn",
+      "title": "AWS-LC is a general-purpose cryptographic library",
+      "title_zh": "AWS-LC 是通用的加密库",
+      "url": "https://github.com/aws/aws-lc",
+      "summary": "AWS-LC 是一个通用的加密库。",
+      "content": "AWS-LC is a general-purpose cryptographic library",
+      "points": 1,
+      "comments": 0
+    },
+    {
+      "id": "50779188",
+      "type": "hn",
+      "title": "Doctors struggle to save babies after parents refuse Vitamin K",
+      "title_zh": "医生在父母拒绝维生素 K 时仍在努力拯救婴儿",
+      "url": "https://ktla.com/news/doctors-struggle-to-save-babies-after-parents-refuse-vitamin-k/",
+      "summary": "医生在父母拒绝维生素 K 时仍在努力拯救婴儿。",
+      "content": "Doctors struggle to save babies after parents refuse Vitamin K",
+      "points": 1,
+      "comments": 0
+    },
+    {
+      "id": "50779180",
+      "type": "hn",
+      "title": "Show HN: Steal My Bitcoin (Again)",
+      "title_zh": "展示 HN: 我又偷了比特币 (再次)",
+      "url": "https://stealmybitcoin.com/index.html",
+      "summary": "比特币盗窃再次发生。",
+      "content": "Show HN: Steal My Bitcoin (Again)",
+      "points": 6,
+      "comments": 0
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+      "title_zh": "Anthropic 暂停发布高级 AI 模型以提升安全性",
+      "url": "https://edition.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+      "summary": "Anthropic 暂停发布高级 AI 模型，以确保安全性与发展速度同步。",
+      "content": "Anthropic has paused the general release of new advanced artificial intelligence models to ensure safety and security measures keep up with the pace of development.",
+      "points": 1,
+      "comments": 0
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Anthropic’s AI finds theoretical ways to attack data-protecting encryption",
+      "title_zh": "Anthropic 的 AI 发现理论性攻击数据保护加密的方法",
+      "url": "https://edition.cnn.com/2026/11/30/tech/anthropic-ai-internet-cybersecurity",
+      "summary": "Anthropic 的 AI 理论性地发现了攻击数据保护加密的方法。",
+      "content": "Anthropic announced Monday that it had achieved a mathematical breakthrough with potentially important implications for the future of cybersecurity — but experts say that future is still a way’s off.",
+      "points": 1,
+      "comments": 0
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "Amazon shifts AI strategy with new open-weights Ergo model and faster Trainium3SR system",
+      "title_zh": "Amazon 将 AI 策略转向新开源权重 Ergo 模型和更快的 Trainium3SR 系统",
+      "url": "https://geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system",
+      "summary": "Amazon 推出新的开源权重 Ergo 模型和更快的 Trainium3SR 系统，旨在加速 AI 推理速度。",
+      "content": "Amazon is running a new AI playbook: give away the model and sell the speed.",
+      "points": 1,
+      "comments": 0
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "Chinese giants reveal best open-weight model they've made with only local hardware",
+      "title_zh": "中国巨头揭示仅用本地硬件就能制作的最佳开源权重模型",
+      "url": "https://theregister.com/ai-and-ml/2026/11/30/chinese_giants_use_only_local_tech_on_best_open_weight_model-to-date/5313239",
+      "summary": "中国巨头 Xingchen AGI 发布了 2850 亿参数、仅用本地硬件即可训练的 Xing4.1 Preview 模型。",
+      "content": "China Mobile has revealed the most capable open weight model created entirely with Chinese hardware.",
+      "points": 1,
+      "comments": 0
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "OpenAI to bring its AI models to Google's cloud, in further expansion beyond Microsoft",
+      "title_zh": "OpenAI 将其 AI 模型扩展至 Google 云，进一步超越 Microsoft",
+      "url": "https://cnbc.com/2026/10/21/openai-bring-its-ai-models-to-googles-cloud-expands-beyond-microsoft.html",
+      "summary": "OpenAI 将其 AI 模型扩展至 Google 云，继续扩大在主要云提供商中的分发。",
+      "content": "OpenAI said its models will be available for developers through Google's cloud, following years of competition between the two companies.",
+      "points": 1,
+      "comments": 0
+    }
+  ]
+}
