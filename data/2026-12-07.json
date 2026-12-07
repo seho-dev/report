@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-07",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "Niko1221/Strata",
+      "title_zh": "Strata：消费级硬件大模型推理引擎",
+      "url": "https://github.com/Niko1221/Strata",
+      "summary": "把大模型跑在任何消费级硬件上，Windows / Linux / macOS 一键安装，推理引擎兼容 Intel、AMD、Nvidia 与 Apple 全系芯片。",
+      "content": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "stars": "53771"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "bitcoin/bitcoin",
+      "title_zh": "比特币核心 Bitcoin Core",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "summary": "比特币官方客户端与集成/暂存代码库，负责全节点、钱包与共识实现的开发维护。",
+      "content": "Bitcoin Core integration/staging tree",
+      "stars": "91683"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "andrewyng/openworker",
+      "title_zh": "OpenWorker 开源智能体工作流",
+      "url": "https://github.com/andrewyng/openworker",
+      "summary": "吴恩达团队开源的 Python 智能体项目，面向可复用的开放工作任务自动化流程。",
+      "content": "",
+      "stars": "21343"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "jundot/omlx",
+      "title_zh": "omlx：Apple Silicon 本地推理服务",
+      "url": "https://github.com/jundot/omlx",
+      "summary": "为 Apple Silicon 打造的 LLM 推理服务器，支持连续批处理与 SSD 缓存，可直接从 macOS 菜单栏管理。",
+      "content": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "stars": "24749"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "jesdga95/basalt",
+      "title_zh": "basalt：NVIDIA Blackwell 本地推理引擎",
+      "url": "https://github.com/jesdga95/basalt",
+      "summary": "针对 NVIDIA Blackwell 架构深度优化的本地推理引擎，主打新显卡上的吞吐与显存效率。",
+      "content": "Local inference engine optimized for NVIDIA Blackwell",
+      "stars": "3392"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "Infisical/infisical",
+      "title_zh": "Infisical 开源密钥管理平台",
+      "url": "https://github.com/Infisical/infisical",
+      "summary": "开源平台，统一保管密钥、证书、访问权限以及 AI Agent 凭证，可自托管部署。",
+      "content": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars": "32568"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "title_zh": "Chrome DevTools 编码代理桥接",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "summary": "把 Chrome 开发者工具接入编码 Agent，让 AI 能直接检查页面、抓网络请求并调试前端问题。",
+      "content": "Chrome DevTools for coding agents",
+      "stars": "61328"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "RinDig/icm-architect",
+      "title_zh": "ICM Architect 目录即架构的 Agent 技能",
+      "url": "https://github.com/RinDig/icm-architect",
+      "summary": "一个 Agent 技能：把任意流程、想法或问题设计成 ICM 工作区，用目录结构充当 Agent 架构，也能重构已有目录。",
+      "content": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "stars": "7263"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "unslothai/unsloth",
+      "title_zh": "Unsloth 本地训练与推理 UI",
+      "url": "https://github.com/unslothai/unsloth",
+      "summary": "在本地运行和训练 LLM 及扩散模型的图形界面，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+      "content": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "stars": "81649"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "thesysdev/openui",
+      "title_zh": "OpenUI 生成式界面开放标准",
+      "url": "https://github.com/thesysdev/openui",
+      "summary": "面向生成式 UI 的开放标准，用统一协议描述由模型动态生成的界面。",
+      "content": "The Open Standard for Generative UI",
+      "stars": "19258"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "title_zh": "让开源模型成为数学家的可靠研究助手",
+      "url": "https://news.ycombinator.com/item?id=50784883",
+      "summary": "腾讯混元团队分享 HyMath 研究：如何把开源大模型训练成数学家可信赖的研究助手，覆盖推理严谨性与可验证性。",
+      "content": "HN Score: 734, Comments: 280"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "LLM UI smells and how to avoid them",
+      "title_zh": "LLM 界面里的坏味道以及如何避开",
+      "url": "https://news.ycombinator.com/item?id=50783703",
+      "summary": "作者总结大模型产品界面常见的“代码坏味道”：假流式、无意义的骨架屏、滥用打字机效果等，并给出更克制的替代做法。",
+      "content": "HN Score: 636, Comments: 270"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "The bitter lesson for agent memory",
+      "title_zh": "Agent 记忆的苦涩教训",
+      "url": "https://news.ycombinator.com/item?id=50779419",
+      "summary": "借用 Sutton 的“苦涩教训”，探讨 AI Agent 的记忆系统不该靠手工设计规则，而应让模型用更通用的方法自行学习。",
+      "content": "HN Score: 553, Comments: 172"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "Local models are good enough now",
+      "title_zh": "本地模型现在够用了",
+      "url": "https://news.ycombinator.com/item?id=50783316",
+      "summary": "作者实测后认为本地开源模型已能胜任日常编码与写作，围绕延迟、隐私和成本给出何时该切回云端的判断标准。",
+      "content": "HN Score: 492, Comments: 401"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "title_zh": "OpenSSH 新增复合 ML-DSA-87 / ECDSA P-384 支持",
+      "url": "https://news.ycombinator.com/item?id=50781297",
+      "summary": "OpenSSH 合并抗量子签名支持：把 ML-DSA-87 与 ECDSA P-384 组合使用，为后量子迁移铺路。",
+      "content": "HN Score: 404, Comments: 156"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "title_zh": "破解苏黎世律所窗上的密文",
+      "url": "https://news.ycombinator.com/item?id=50785014",
+      "summary": "作者散步时看到一家律所橱窗上的神秘字符，一路追查并破解了这个刻意设下的密码谜题。",
+      "content": "HN Score: 385, Comments: 67"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "title_zh": "英特尔确认多款 CPU 存在超线程缺陷",
+      "url": "https://news.ycombinator.com/item?id=50781892",
+      "summary": "英特尔承认部分处理器超线程实现存在无法通过微码彻底修复的安全缺陷，需靠关闭超线程或调度规避。",
+      "content": "HN Score: 300, Comments: 141"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "title_zh": "12 年过去，Mt. Gox 仍未完成债权人赔付",
+      "url": "https://news.ycombinator.com/item?id=50784058",
+      "summary": "门头沟交易所倒闭十二年后，赔付流程仍在缓慢推进，文章梳理时间线与剩余债权人的处境。",
+      "content": "HN Score: 232, Comments: 165"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "I randomly started caring about coconut water",
+      "title_zh": "我莫名其妙开始研究椰子水",
+      "url": "https://news.ycombinator.com/item?id=50716851",
+      "summary": "一篇轻松的长文：从偶然买一瓶椰子水开始，作者一路研究产地、加工工艺和口味差异，最后成了半个专家。",
+      "content": "HN Score: 271, Comments: 184"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "Apple could build an App Store for AI agents",
+      "title_zh": "苹果或为 AI 智能体另建一个应用商店",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "summary": "据彭博社 Mark Gurman 消息，苹果不仅要把 Siri 变成完整的智能体式聊天机器人，还可能把第三方 AI 能力整合成 App Store 里的独立分区，甚至自建 AI 智能体商店。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "title_zh": "OpenAI 与 Anthropic 称发现互联网加密体系弱点",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "summary": "两家公司发表联合声明，称各自独立发现支撑互联网安全的密码学存在数学层面的弱点，并已第一时间向美国政府披露。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "title_zh": "对话 Odyssey CEO：如何训练你的机器人",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "summary": "在 AWS re:Invent 现场录制的访谈，Odyssey 掌门人 Oliver Cameron 聊世界模型如何驱动机器人与现实世界设备，以及他多年自动驾驶研发的经验教训。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "title_zh": "估值 1 亿美元的 vibe-coding 创业公司 Anything 关停应用构建器",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "summary": "Anything 在达到 1 亿美元估值一年后关闭了其 AI 应用生成产品，并建议客户迁移到竞争对手 Replit。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "title_zh": "OpenAI 年化营收据称徘徊在 500 亿美元",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary": "据报道 OpenAI 本季度营收基本停滞，两款新前沿模型还出现计费问题，不过广告收入可能在改善。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "title_zh": "台积电再砸 1000 亿美元扩建亚利桑那工厂",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "算力需求火爆，台积电宣布向亚利桑那新厂追加 1000 亿美元投资，继续扩大美国本土先进制程产能。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+      "title_zh": "克雷数学研究所称黎曼猜想证明“具有巨大历史意义”，但要等人看懂才发奖",
+      "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+      "summary": "Anthropic 研究员 Levent Alpöge 形式化验证的黎曼猜想证明被克雷研究所称为历史性突破，但百万美元奖金暂不发放——数学家必须先理解并接受这份证明，评审流程将“不紧不慢”。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+      "title_zh": "花不到 20 美元搭的迷你假互联网，训出的 AI 研究工具反而更强",
+      "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+      "summary": "Ai2 用仅 17.52 美元搭建的搜索环境训练出 DR Tulu 2 研究智能体，只有 40 亿参数，却在 10 项测试中的 9 项击败更大的开源对手，仅落后于百倍体量的 Qwen3.5-397B。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "title_zh": "Anthropic 与 OpenAI 收紧防线后，中国开发者转向蒸馏 Gemini 4",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "summary": "据 The Information 报道，在 OpenAI 与 Anthropic 加强自家最新模型防护后，中国 AI 开发者越来越多地把 Gemini 4 Carbon 与 Gemini 4 Neon 当作蒸馏目标。",
+      "content": ""
+    }
+  ]
+}
