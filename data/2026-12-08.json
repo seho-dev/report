@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-08",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "RinDig/icm-architect",
+      "title_zh": "ICM 架构师：把流程结构化成 Agent 工作区",
+      "url": "https://github.com/RinDig/icm-architect",
+      "summary": "一个 Agent 技能：把任意流程、想法或问题设计成 ICM 工作区（用文件夹结构当 Agent 架构），也能把现有文件夹重构成这种结构。",
+      "content": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "stars": "8743"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "Niko1221/Strata",
+      "title_zh": "Strata：消费级硬件跑大模型",
+      "url": "https://github.com/Niko1221/Strata",
+      "summary": "让大模型跑在任何消费级硬件上：Windows / Linux / Mac 一键安装，推理引擎支持 Intel、AMD、Nvidia 与 Apple 全系硬件。",
+      "content": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "stars": "56166"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "bitcoin/bitcoin",
+      "title_zh": "比特币核心 Bitcoin Core",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "summary": "比特币的集成与预发布代码仓库，比特币网络全节点实现的主线代码库。",
+      "content": "Bitcoin Core integration/staging tree",
+      "stars": "92054"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "thesysdev/openui",
+      "title_zh": "OpenUI：生成式 UI 开放标准",
+      "url": "https://github.com/thesysdev/openui",
+      "summary": "面向生成式界面的开放标准，让大模型按统一规范输出可渲染的用户界面。",
+      "content": "The Open Standard for Generative UI",
+      "stars": "20552"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "Infisical/infisical",
+      "title_zh": "Infisical：开源机密管理平台",
+      "url": "https://github.com/Infisical/infisical",
+      "summary": "开源平台，用统一方式管理密钥、证书、访问权限与 AI Agent 的身份凭证。",
+      "content": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars": "33061"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "jesdga95/basalt",
+      "title_zh": "Basalt：面向 Blackwell 的本地推理引擎",
+      "url": "https://github.com/jesdga95/basalt",
+      "summary": "针对 NVIDIA Blackwell 架构优化的本地大模型推理引擎。",
+      "content": "Local inference engine optimized for NVIDIA Blackwell",
+      "stars": "4004"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "magnitudedev/magnitude",
+      "title_zh": "Magnitude：跨 GPU/内存/SSD 的推理引擎",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "summary": "开源推理引擎，把模型拆到 GPU、内存和 SSD 上运行，让普通 Mac 和 PC 也能跑得动，支持 Apple Silicon、NVIDIA、AMD、Intel 甚至纯 CPU。",
+      "content": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "stars": "11716"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "unslothai/unsloth",
+      "title_zh": "Unsloth：本地运行与训练 LLM 的界面",
+      "url": "https://github.com/unslothai/unsloth",
+      "summary": "在本地运行和训练大语言模型与扩散模型的图形界面，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等格式与模型。",
+      "content": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "stars": "82110"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "jundot/omlx",
+      "title_zh": "oMLX：Apple Silicon 上的 LLM 推理服务",
+      "url": "https://github.com/jundot/omlx",
+      "summary": "面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理与 SSD 缓存，可直接从 macOS 菜单栏管理。",
+      "content": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "stars": "25008"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "lukasz-madon/awesome-remote-job",
+      "title_zh": "远程工作资源大全",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "summary": "精选的远程工作岗位与资源清单，灵感来自 awesome-python 项目。",
+      "content": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "stars": "54215"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "title_zh": "Linux 内核 4.11 以来普通用户可劫持 TCP 端口",
+      "url": "https://news.ycombinator.com/item?id=50800677",
+      "summary": "oss-security 披露：自 4.11 起 Linux 内核存在缺陷，非特权用户可劫持同一主机上的 TCP 端口，实现连接劫持或拒绝服务。",
+      "content": "HN Score: 315, Comments: 63"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "title_zh": "谢谢 HN：六年的数学之路",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "summary": "作者在 Hacker News 社区陪伴下坚持学习数学六年的回顾长文，讲述自学路径、工具与收获，引发大量共鸣。",
+      "content": "HN Score: 558, Comments: 75"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "title_zh": "TeamViewer 客户端存在严重漏洞链",
+      "url": "https://news.ycombinator.com/item?id=50793983",
+      "summary": "TeamViewer 安全公告披露客户端中一条关键漏洞链，攻击者可组合利用，官方已发布修复版本，建议尽快升级。",
+      "content": "HN Score: 515, Comments: 140"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "title_zh": "P-256 曲线寿终正寝，享年 29 岁",
+      "url": "https://news.ycombinator.com/item?id=50794739",
+      "summary": "一篇以讣告形式写成的技术文章，回顾 NIST P-256 椭圆曲线的诞生、广泛应用以及如今面临的后量子与信任危机。",
+      "content": "HN Score: 333, Comments: 123"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "title_zh": "没有网络也没问题：给高山小屋搭 LoRa 网络",
+      "url": "https://news.ycombinator.com/item?id=50793627",
+      "summary": "实践记录：在没有网络覆盖的阿尔卑斯山小屋用 LoRa 搭建低功耗远距离通信网络，涉及硬件选型、供电与链路预算。",
+      "content": "HN Score: 488, Comments: 165"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "So all software is free as in money now?",
+      "title_zh": "所以现在所有软件都免费（指钱）了？",
+      "url": "https://news.ycombinator.com/item?id=50792816",
+      "summary": "HN 热议：AI 生成代码让软件边际成本趋近于零，讨论这对开发者定价、开源生态和软件商业模式的冲击。",
+      "content": "HN Score: 476, Comments: 391"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "title_zh": "Materia-UI：最终幻想 VII 风格 UI 组件库",
+      "url": "https://news.ycombinator.com/item?id=50795676",
+      "summary": "把《最终幻想 VII》的经典界面元素做成可复用的前端 UI 组件库，附带演示站点，视觉细节还原度很高。",
+      "content": "HN Score: 693, Comments: 143"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "title_zh": "Android 17 编译成 WebAssembly 在浏览器标签页里跑",
+      "url": "https://news.ycombinator.com/item?id=50792971",
+      "summary": "unkernel 项目把完整 Android 17 编译为 WebAssembly，直接在 Linux 上的浏览器标签页中启动，展示浏览器内运行操作系统的可能性。",
+      "content": "HN Score: 298, Comments: 61"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "title_zh": "奇点消解定理的匿名 Lean 证明",
+      "url": "https://news.ycombinator.com/item?id=50790089",
+      "summary": "一篇匿名发布的 Lean 形式化证明宣称解决了代数几何中的奇点消解问题，社区正在验证其正确性与完整性。",
+      "content": "HN Score: 485, Comments: 338"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "title_zh": "英伟达、微软、OpenAI 联手打通 AI Agent 互联",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "summary": "三家巨头合作推动 AI Agent 之间的互操作标准，让不同厂商的智能体能互相调用与协作，被视为要抢占 Agent 时代的基础协议层。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Apple could build an App Store for AI agents",
+      "title_zh": "苹果可能要为 AI Agent 建一个应用商店",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "summary": "报道称苹果正在评估类似 App Store 的 AI Agent 分发体系，若成真，Agent 将获得与 App 同等的审核、分成和生态地位。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "YouTube is demonetizing AI music",
+      "title_zh": "YouTube 开始取消 AI 生成音乐的收益",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "summary": "YouTube 调整订阅分成规则，把完全由 AI 生成的曲目排除在音乐版税分成之外，AI 音乐与版权方的博弈进一步升级。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "title_zh": "英伟达与北京监管机构的秘密交易帮中国 AI 实验室追了上来",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "summary": "调查报道称英伟达与中方监管达成默契安排，使得合规版芯片持续流入，客观上帮助中国 AI 实验室缩小了算力差距。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "title_zh": "法官拒绝封存 ChatGPT 对话，OpenAI 请求驳回校园枪击诉讼",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "summary": "法院裁定不封存相关 ChatGPT 会话记录后，OpenAI 转而请求驳回诉讼，这场案件将检验模型提供方对用户滥用行为的责任边界。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "title_zh": "Vibe-coding 创业公司 Anything 关停 AI 应用构建器",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "summary": "曾估值 1 亿美元的 Anything 宣布停止 AI 应用生成产品，距离巅峰仅一年，反映出「一句话生成 App」赛道的商业化困境。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "title_zh": "消息称 OpenAI 年化收入约 500 亿美元",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary": "据报道 OpenAI 的年化收入达到约 500 亿美元规模，主要由企业订阅与 API 驱动，但算力成本仍是最大压力。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+      "title_zh": "「Sans AI」字体把网页文字变成 AI 爬虫看不懂的乱码",
+      "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+      "summary": "一款新字体利用字形映射打乱文本，人类阅读依旧正常，但抓取到的纯文本会变成乱码，为内容方提供了一种低成本的反 AI 抓取手段。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+      "title_zh": "Anthropic CEO Amodei 称有投资人用「黑手党式威胁」阻挠州级安全立法",
+      "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+      "summary": "Dario Amodei 爆料称，在推动各州 AI 安全监管时遭遇投资人以黑手党式手段施压，折射出 AI 监管立法背后的利益角力。",
+      "content": ""
+    }
+  ]
+}
