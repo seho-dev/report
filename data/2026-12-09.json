@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-09",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "chrome-devtools-mcp",
+      "title_zh": "Chrome DevTools MCP 服务器：让编码智能体操控浏览器",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "summary": "Chrome DevTools 官方推出的 MCP 服务器，让编码智能体（Claude Code、Cursor 等）直接调用浏览器调试协议，检查网络请求、抓取截图、执行脚本。",
+      "content": "Chrome DevTools for coding agents",
+      "stars": "62219"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "helm",
+      "title_zh": "Helm：Kubernetes 包管理器",
+      "url": "https://github.com/helm/helm",
+      "summary": "Kubernetes 生态最主流的包管理工具，用 Chart 模板化定义、安装和升级集群内的应用。",
+      "content": "The Kubernetes Package Manager",
+      "stars": "30719"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "icm-architect",
+      "title_zh": "ICM Architect：把任意流程设计成智能体工作区的技能",
+      "url": "https://github.com/RinDig/icm-architect",
+      "summary": "一个 Agent 技能，可把任意流程、想法或问题拆解设计成 ICM 工作区，以文件夹结构作为智能体可用的素材。",
+      "content": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "stars": "10009"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "ruflo",
+      "title_zh": "Ruflo：经典的多智能体编排底座",
+      "url": "https://github.com/ruvnet/ruflo",
+      "summary": "老牌 agent 编排框架，可部署多人协作的智能体集群，协调自主工作流并分发任务。",
+      "content": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "stars": "83388"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "prettier",
+      "title_zh": "Prettier：有主见的代码格式化工具",
+      "url": "https://github.com/prettier/prettier",
+      "summary": "前端圈最常用的代码格式化器，支持 JS/TS/CSS/JSON/Markdown 等多种语言，近乎零配置即可统一代码风格。",
+      "content": "Prettier is an opinionated code formatter.",
+      "stars": "52655"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "flux2",
+      "title_zh": "Flux2：基于 GitOps 的 Kubernetes 持续交付方案",
+      "url": "https://github.com/fluxcd/flux2",
+      "summary": "开放且可扩展的 Kubernetes 持续交付工具，以 Git 仓库为唯一事实来源，自动把集群状态对齐到声明配置。",
+      "content": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "stars": "8687"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "ai-engineering-from-scratch",
+      "title_zh": "从零开始学 AI 工程",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "summary": "面向工程实践者的 AI 工程学习路线仓库，强调亲手实现并交付给别人用的 AI 产品。",
+      "content": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "stars": "82367"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "openui",
+      "title_zh": "OpenUI：生成式 UI 的开放标准",
+      "url": "https://github.com/thesysdev/openui",
+      "summary": "为生成式 UI 定义开放标准的项目，让大模型可以直接输出可交互的界面描述。",
+      "content": "The Open Standard for Generative UI",
+      "stars": "21519"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "elasticsearch",
+      "title_zh": "Elasticsearch：分布式 RESTful 搜索引擎",
+      "url": "https://github.com/elastic/elasticsearch",
+      "summary": "免费开源的分布式搜索与分析引擎，基于 Lucene，提供 RESTful 接口，广泛用于日志检索与全文搜索。",
+      "content": "Free and Open Source, Distributed, RESTful Search Engine",
+      "stars": "79085"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "node",
+      "title_zh": "Node.js：JavaScript 运行时",
+      "url": "https://github.com/nodejs/node",
+      "summary": "服务端 JavaScript 运行时，基于 V8 引擎与 libuv，事件驱动、非阻塞 I/O，是当代前端工具链的基石。",
+      "content": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "stars": "123739"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "Tell HN: Ten years ago I asked HN for help",
+      "title_zh": "Tell HN：十年前我在 Hacker News 求助",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "summary": "一位用户回顾十年前在 HN 发帖求助的经历，讲述这个社区如何改变了他的人生轨迹。",
+      "content": "HN Score: 1401, Comments: 236"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "Ask HN: I'm burned out",
+      "title_zh": "Ask HN：我彻底倦怠了",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "summary": "一位开发者发帖倾诉职业倦怠，社区分享了关于休息、换工作和重建生活节奏的经验。",
+      "content": "HN Score: 581, Comments: 310"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "title_zh": "HashiCorp 发布 CI 系统安全更新",
+      "url": "https://news.ycombinator.com/item?id=50807594",
+      "summary": "HashiCorp 披露其持续集成系统遭到入侵的安全事件，并说明受影响的凭据与应对建议。",
+      "content": "HN Score: 745, Comments: 324"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "title_zh": "Alpöge 宣称证明 ABC、Vojta 等重大数论猜想",
+      "url": "https://news.ycombinator.com/item?id=50802204",
+      "summary": "数学家 Levent Alpöge 宣称给出 ABC 猜想、Vojta 猜想等多个重量级数论猜想的证明，学界正在审阅。",
+      "content": "HN Score: 736, Comments: 702"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "The EU is sneaking Chat Control through the backdoor",
+      "title_zh": "欧盟被指试图绕过程序强推聊天监控",
+      "url": "https://news.ycombinator.com/item?id=50810882",
+      "summary": "批评者指出欧盟正以变通方式推进 Chat Control 计划，即强制扫描私人通讯内容，引发隐私争议。",
+      "content": "HN Score: 600, Comments: 262"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "title_zh": "在 Zoom 自研视频编解码器中发现零日 RCE 漏洞",
+      "url": "https://news.ycombinator.com/item?id=50803168",
+      "summary": "安全研究员复盘如何在 Zoom 自研视频编解码器中挖掘出可远程执行代码的零日漏洞。",
+      "content": "HN Score: 315, Comments: 57"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Frank Miller has died",
+      "title_zh": "漫画大师弗兰克·米勒去世",
+      "url": "https://news.ycombinator.com/item?id=50811152",
+      "summary": "《罪恶之城》《蝙蝠侠：黑暗骑士归来》作者弗兰克·米勒逝世，业界纷纷悼念。",
+      "content": "HN Score: 222, Comments: 87"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "Updates to R2 Pricing in 2027",
+      "title_zh": "Cloudflare R2 公布 2027 年定价调整",
+      "url": "https://news.ycombinator.com/item?id=50809372",
+      "summary": "Cloudflare 宣布对象存储 R2 将于 2027 年调整价格结构，涉及存储与流量计费。",
+      "content": "HN Score: 193, Comments: 97"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "Australia Post hacked, data of 5M customers accessed",
+      "title_zh": "澳大利亚邮政遭入侵，500 万客户数据被访问",
+      "url": "https://news.ycombinator.com/item?id=50809429",
+      "summary": "澳大利亚邮政确认遭遇网络攻击，约 500 万客户个人信息被访问，公司已启动调查与通知。",
+      "content": "HN Score: 151, Comments: 75"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "title_zh": "微软称人类已对 AI 失去控制，呼吁立即行动",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "summary": "微软在最新表态中警告人类已失去对 AI 的控制权，主张尽快建立监管与安全机制。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "title_zh": "Canva 新 AI 智能体可跨全平台自动设计",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "summary": "Canva 推出贯穿整套产品体系的 AI 智能体，从海报到演示文稿都能自动生成与改写。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "title_zh": "《纽约时报》起诉 SpaceX 涉 Grok 版权侵权",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "summary": "《纽约时报》就 xAI 的 Grok 抓取并复现其新闻内容起诉 SpaceX，版权纠纷进一步升级。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "title_zh": "英伟达、微软与 OpenAI 联手打通 AI 智能体互操作",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "summary": "三家巨头合作推进 AI 智能体互联标准，让不同平台的 agent 能互相调用与协作。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+      "title_zh": "Anthropic 建议企业先确认简单代码够用，再上 AI 智能体",
+      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+      "summary": "Anthropic 在指南中提醒企业：很多时候一段普通代码就能解决问题，不必一上来就构建 AI 智能体。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "AI systems raise more money and collect more signatures than seasoned pros",
+      "title_zh": "研究显示 AI 系统募资与拉签名能力超过资深从业者",
+      "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
+      "summary": "实验表明 AI 系统在政治募款与联署签名上表现优于资深人类从业者，引发对 AI 参与公共动员的担忧。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+      "title_zh": "Sans AI 字体：让被爬取的网页文本对 AI 变成乱码",
+      "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+      "summary": "一款名为 Sans AI 的字体利用字形混淆，让网页文字对人类保持可读、对 AI 爬虫却变成乱码。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+      "title_zh": "更多美国公司将裁员归因于 AI，但经济环境仍是主因",
+      "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+      "summary": "越来越多美国企业在裁员说明中提到 AI，不过调查显示宏观经济状况仍是裁员的头号驱动因素。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+      "title_zh": "Cohere Transcribe 2 登顶开源语音识别榜单",
+      "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+      "summary": "Cohere 发布 Transcribe 2，在多项开源语音识别基准上取得领先成绩。",
+      "content": ""
+    }
+  ]
+}
