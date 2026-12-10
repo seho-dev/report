@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-10",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "magnitudedev/magnitude",
+      "title_zh": "Magnitude 本地推理引擎",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "summary": "开源推理引擎，把模型拆分到 GPU、内存和 SSD 上，让普通 Mac 和 PC 也能跑大模型，支持苹果芯片、NVIDIA、AMD、Intel 或纯 CPU。",
+      "content": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. (+1,598 stars today) Language: Rust.",
+      "stars": "14762"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "BitterSecurity/Decepticon",
+      "title_zh": "Decepticon 红队自主黑客智能体",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "summary": "面向红队场景的自主黑客智能体，用 AI 自动完成渗透测试与攻击链编排，上线一天便冲上趋势榜。",
+      "content": "Autonomous Hacking Agent for Red Team (+601 stars today) Language: Python.",
+      "stars": "9924"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "unslothai/unsloth",
+      "title_zh": "Unsloth 本地大模型训练界面",
+      "url": "https://github.com/unslothai/unsloth",
+      "summary": "本地 UI 即可运行和训练大模型与扩散模型，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+      "content": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. (+344 stars today) Language: Python.",
+      "stars": "82856"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "hindsightai/hindsight",
+      "title_zh": "Hindsight 会学习的智能体记忆",
+      "url": "https://github.com/hindsightai/hindsight",
+      "summary": "给 AI 智能体用的可学习记忆系统，让 agent 在长期任务中沉淀经验、复用知识，而不是每次从零开始。",
+      "content": "Hindsight: Agent Memory That Learns (+1,573 stars today) Language: Python.",
+      "stars": "68333"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "ruvnet/ruflo",
+      "title_zh": "Ruflo 多智能体编排框架",
+      "url": "https://github.com/ruvnet/ruflo",
+      "summary": "老牌 agent harness：部署多人协作的智能体集群、编排自主工作流、构建对话式 AI 系统，内置自适应记忆、自学习、联邦与向量 RAG，原生适配 Claude Code、Codex、Hermes 等。",
+      "content": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated (+465 stars today) Language: TypeScript.",
+      "stars": "83793"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "mksglu/context-mode",
+      "title_zh": "Context Mode 上下文瘦身插件",
+      "url": "https://github.com/mksglu/context-mode",
+      "summary": "免费的本地插件，把工具输出挡在编码智能体的上下文窗口之外，靠沙箱和 SQLite FTS5 检索，上下文体积最多减少 99%，支持 Claude Code、Codex、OpenCode、Gemini CLI、Copilot CLI 等，零遥测。",
+      "content": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. (+114 stars today) Language: JavaScript.",
+      "stars": "35374"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "PurpleDoubleD/locally-uncensored",
+      "title_zh": "Locally Uncensored 本地 AI 工作室",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "summary": "桌面端一体式本地 AI 工作室：聊天、图像与视频生成、编码智能体合并在一个免费开源应用里，支持 Windows 和 Linux，无需 Docker、终端或云端。",
+      "content": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. (+504 stars today) Language: TypeScript.",
+      "stars": "6301"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "langbot-app/LangBot",
+      "title_zh": "LangBot 多平台智能机器人平台",
+      "url": "https://github.com/langbot-app/LangBot",
+      "summary": "生产级的智能体 IM 机器人开发平台，支持 Discord、Slack、LINE、Telegram、企业微信、公众号、飞书、钉钉、QQ、Matrix，可对接 GPT、DeepSeek、Dify、n8n、Claude、Gemini、GLM、Ollama 等。",
+      "content": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow (+265 stars today) Language: Python.",
+      "stars": "20593"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "ethanplusai/sellbird",
+      "title_zh": "Sellbird 开源外呼获客平台",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "summary": "开源的外呼获客平台，跑在你自己的 Claude 或 ChatGPT 订阅上：自动找公司和决策人、验证邮箱、写个性化冷邮件、发送并处理回复。",
+      "content": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies. (+264 stars today) Language: Python.",
+      "stars": "9777"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "rancher/rancher",
+      "title_zh": "Rancher 容器管理平台",
+      "url": "https://github.com/rancher/rancher",
+      "summary": "完整的容器管理平台，统一管理多云与边缘环境的 Kubernetes 集群，是运维侧的老牌基础设施项目。",
+      "content": "Complete container management platform (+169 stars today) Language: Go.",
+      "stars": "26367"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "title_zh": "互联网需要新锁，但别让 NSA 来挑",
+      "url": "https://news.ycombinator.com/item?id=50826306",
+      "summary": "密码学界呼吁为互联网换上抗量子、可验证的新一代加密锁，同时警告 NSA 主导标准制定可能再次埋下后门。 安全专家 Christopher Soghoian 撰文主张互联网需要全新的加密基础，但不能让 NSA 参与挑选标准，否则后量子迁移可能重演 Dual_EC 后门那样的历史。",
+      "content": "HN Score: 629, Comments: 207"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "title_zh": "HashiCorp 确认 HCP Terraform 遭到未授权访问",
+      "url": "https://news.ycombinator.com/item?id=50825254",
+      "summary": "HashiCorp 发布安全公告，确认其 CI 系统被未授权访问，HCP Terraform 用户需尽快排查令牌与密钥。 HashiCorp 在官方论坛发布 HCSEC-2026-64 安全更新，说明其持续集成系统遭到未授权访问，涉及 HCP Terraform，建议用户轮换凭据并检查审计日志。",
+      "content": "HN Score: 369, Comments: 128"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "title_zh": "欧洲对美国科技警惕上升，LibreOffice 下载与捐款激增",
+      "url": "https://news.ycombinator.com/item?id=50827884",
+      "summary": "随着欧洲对美系科技产品依赖的担忧加剧，LibreOffice 的下载量和捐款出现明显增长，开源办公套件迎来一波\"数字主权\"红利。 The Register 报道称，欧洲用户出于数字主权和数据合规考虑加速迁离美国厂商，LibreOffice 的下载量与捐款同步上涨，成为这轮替代潮的直接受益者。",
+      "content": "HN Score: 322, Comments: 99"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "The 10 Levels of Shader Math",
+      "title_zh": "Shader 数学的十个层级",
+      "url": "https://news.ycombinator.com/item?id=50780575",
+      "summary": "一篇把着色器数学从入门到进阶拆成十个层级的长文，配合可视化示例讲解向量、矩阵、噪声与光线求交。 作者用递进的十个层级讲解 shader 中常用的数学：向量与点积、矩阵变换、SDF 距离场、噪声函数、导数与抗锯齿，以及光线与曲面的求交。适合作为图形编程的数学复习路线图。",
+      "content": "HN Score: 350, Comments: 77"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "title_zh": "奥克兰教室装上空气净化器后，学生缺课变少了",
+      "url": "https://news.ycombinator.com/item?id=50828982",
+      "summary": "奥克兰在教室部署空气净化器后，学生因病缺课率明显下降，一份自然实验式的数据给校园通风改造提供了实证支持。 Oaklandside 报道，奥克兰联合学区在多所学校教室安装空气净化器后，学生缺课天数显著减少。文章给出前后对比数据，并讨论了通风改造相对其他干预措施的成本效益。",
+      "content": "HN Score: 221, Comments: 112"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "title_zh": "Ask HN：提升写作能力最好的资源和范例是什么？",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "summary": "HN 社区讨论\"怎么写好\"的优质资源：从 Strunk & White 到新闻写作手册，再到靠模仿与刻意练习提升的具体方法。 一位开发者发帖求推荐提升写作的资源，评论区汇总了经典写作手册、技术写作指南、优秀博客范例，以及\"多读多改、请人批注、每日写 200 字\"等实操建议。",
+      "content": "HN Score: 234, Comments: 173"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+      "title_zh": "微软修复 1300 个漏洞，警告 Exchange 零日",
+      "url": "https://news.ycombinator.com/item?id=50828392",
+      "summary": "微软本月补丁日修复约 1300 个漏洞，并警告一个已被在野利用的 Exchange 零日，管理员需要优先处理邮件服务器。 Krebs on Security 汇总微软 2026 年 12 月补丁日：约 1300 个漏洞修复，其中包含一个已被利用的 Exchange 零日漏洞，建议优先为对外暴露的邮件服务器打补丁。",
+      "content": "HN Score: 64, Comments: 22"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "title_zh": "Backblaze 用户发现跟踪像素把文件名发给了 LinkedIn",
+      "url": "https://news.ycombinator.com/item?id=50828924",
+      "summary": "一位 Backblaze 用户在其网页中抓到一个跟踪像素，会把用户上传的文件名等敏感信息外泄给 LinkedIn。 Ars Technica 报道，Backblaze 的一位客户审计网络请求时发现页面里的 LinkedIn 跟踪像素携带了文件名等元数据，引发对第三方脚本数据外泄风险的讨论；Backblaze 已回应处理。",
+      "content": "HN Score: 120, Comments: 28"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+      "title_zh": "针对 ECC 的量子攻击可在多数加密货币出块时间内完成",
+      "url": "https://news.ycombinator.com/item?id=50821821",
+      "summary": "一篇论文指出，针对椭圆曲线签名的量子攻击耗时已落在多数加密货币的出块时间之内，链上签名安全面临现实倒计时。 arXiv 论文评估了针对 ECC 的量子攻击在资源与时间上的可行性，指出攻击耗时已接近甚至短于许多加密货币的出块间隔，意味着公钥暴露期内被攻破成为现实风险，呼吁加速向后量子签名迁移。",
+      "content": "HN Score: 138, Comments: 162"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "title_zh": "OpenAI 为 ChatGPT 增加暴力倾向对话干预机制",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "summary": "OpenAI 公布了 ChatGPT 的新安全措施：当对话持续表现出对暴力的\"持续且令人担忧的兴趣\"时自动介入，并向用户提供求助资源。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "title_zh": "美国司法部指控 Megaspeed 涉嫌走私英伟达芯片",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "summary": "美国司法部称一家中国科技公司高管代表 Megaspeed 将英伟达高端 AI 芯片转运至中国，起诉书首次把\"算力走私\"链条摆上台面。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "title_zh": "谷歌发布 Nano Banana 3 图像模型，可复刻自定义风格",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "summary": "谷歌推出 Nano Banana 3 图像生成模型，并同步升级 Gemini 应用里的图像体验，支持匹配用户的自定义风格，直接对标 Photoshop。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+      "title_zh": "OpenAI 的 ChatGPT 文本水印在实用中仍不够可靠",
+      "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+      "summary": "OpenAI 的 textGrain 水印在未改动的 GPT-5.4 样本中约 90% 可检出，但随机删掉 20% 的词就会大幅失效，日常场景下的可靠性存疑。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+      "title_zh": "CIA 首次向美国私营 AI 公司共享绝密情报",
+      "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+      "summary": "据《华盛顿邮报》报道，CIA 正就中国 AI 研究进展与 OpenAI、Anthropic、谷歌等公司共享绝密情报，情报界与 AI 产业边界进一步模糊。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+      "title_zh": "OpenAI 称内部模型的算力跃升解锁\"激动人心的前沿能力\"",
+      "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+      "summary": "OpenAI 训练了一个内部模型，在流体力学、结构力学与机器人仿真中自主优化工程设计，并称这种算力驱动的跃升打开了新的前沿能力空间。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "title_zh": "AI 制药公司 Valkai 估值达 15 亿美元",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "summary": "由 29 岁创始人 Vignesh Rajendran 带领、成立不到两年的 AI 药物发现公司 Valkai 完成 B 轮融资，红杉、Index、a16z 参投，估值升至 15 亿美元。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "title_zh": "参议员 Hawley 提出数据中心暂停令法案，共和党首例",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "summary": "中期选举显示选民对数据中心反感度上升后，共和党参议员 Hawley 提出数据中心暂停审批法案，成为共和党内首个此类提案。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "title_zh": "World Mechanics 融资 3000 万美元，研究机器人 AI 的内部机制",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "summary": "这家\"新实验室\"宣称要深入神经网络内部，弄清生成式 AI 如何理解物理世界，为机器人基础模型提供可解释的机制性认识。",
+      "content": ""
+    }
+  ]
+}
