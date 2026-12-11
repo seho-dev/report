@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-11",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "LangBot",
+      "title_zh": "LangBot 多平台聊天机器人框架",
+      "url": "https://github.com/langbot-app/LangBot",
+      "summary": "让 AI 在对话里干活的智能体平台，内置工作流、Agent 与知识库编排和插件系统，可接入 Discord、Slack、Telegram、微信、飞书、钉钉、QQ 等平台，并兼容 GPT、DeepSeek、Claude、Gemini、Ollama 等模型。",
+      "content": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat / 飞书 / 钉钉 / QQ / Matrix",
+      "stars": "21720"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "magnitude",
+      "title_zh": "Magnitude 跨显卡、内存与固态的开源推理引擎",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "summary": "把大模型拆分到 GPU、内存和 SSD 上协同运行的开源推理引擎，让普通 Mac 与 PC 也能跑本地模型，支持 Apple Silicon、NVIDIA、AMD、Intel 以及纯 CPU 环境。",
+      "content": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "stars": "16429"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "context-mode",
+      "title_zh": "Context Mode 为编码智能体压缩工具输出",
+      "url": "https://github.com/mksglu/context-mode",
+      "summary": "免费的本地插件，把工具输出挡在编码智能体的上下文窗口之外，用沙箱和 SQLite FTS5 检索按需取回，上下文体积可减少约 99%，兼容 Claude Code、Codex、OpenCode、Gemini CLI 等十余种智能体，且零遥测。",
+      "content": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": "35843"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "sf-skills",
+      "title_zh": "Salesforce 官方智能体技能库",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "summary": "Salesforce 官方整理的智能体技能集合，用于构建企业应用，针对 Agentforce Vibes 做了优化，同时兼容各类 AI 编程工具。",
+      "content": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "stars": "1339"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "hermes-agent",
+      "title_zh": "Hermes Agent 与你共同成长的智能体框架",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "summary": "Nous Research 开源的智能体框架，强调记忆、技能与持续成长，可长期陪伴用户完成任务并沉淀经验。",
+      "content": "The agent that grows with you",
+      "stars": "270205"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "hindsight",
+      "title_zh": "Hindsight 会学习的智能体记忆层",
+      "url": "https://github.com/hindsightai/hindsight",
+      "summary": "面向智能体的记忆系统，能在使用过程中自我学习与更新，让 Agent 记住关键上下文并随时间提升表现。",
+      "content": "Hindsight: Agent Memory That Learns",
+      "stars": "69639"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "ai-money-maker-handbook",
+      "title_zh": "AI 副业赚钱手册",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "summary": "汇集用 AI 做副业、增加额外收入的实践合集，涵盖选题、工具链与变现路径，中英文双语整理。",
+      "content": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles.",
+      "stars": "10949"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "gpui",
+      "title_zh": "GPUI 高性能 Rust 界面框架",
+      "url": "https://github.com/zed-industries/gpui",
+      "summary": "Zed 团队开源的 GPU 加速 Rust UI 框架，同时支持即时模式与保留模式，追求极低延迟与高刷新率的桌面界面渲染。",
+      "content": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes.",
+      "stars": "4508"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "worldmonitor",
+      "title_zh": "WorldMonitor 全球实时情报仪表盘",
+      "url": "https://github.com/koala73/worldmonitor",
+      "summary": "开源全球情报看板，提供 REST API 与 MCP 服务，实时追踪地缘政治、冲突、航运要道、市场行情与国家风险。",
+      "content": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars": "92263"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "minimax-code",
+      "title_zh": "MiniMax Code 编程智能体",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "summary": "MiniMax 官方开源的编码智能体项目，主打在成本与注意力约束下交付可用的智能编程能力。",
+      "content": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "stars": "2981"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "title_zh": "GitHub Sponsors 对 1000 美元赞助收取同样金额的手续费",
+      "url": "https://news.ycombinator.com/item?id=50837118",
+      "summary": "开发者发现通过 GitHub Sponsors 打赏 1000 美元后，平台按同等金额扣走手续费，引发对抽成比例和支付通道成本的讨论。",
+      "content": "HN Score: 2858, Comments: 784"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "title_zh": "Cloudflare 被迫在比利时下线 1.1.1.1 服务",
+      "url": "https://news.ycombinator.com/item?id=50836021",
+      "summary": "受当地监管与电信运营商纠纷影响，Cloudflare 在比利时撤出 1.1.1.1 公共 DNS 解析，用户担忧隐私保护与网络中立性受损。",
+      "content": "HN Score: 1069, Comments: 653"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "title_zh": "丹麦非营利社交平台两天完成原定两年的用户目标",
+      "url": "https://news.ycombinator.com/item?id=50836606",
+      "summary": "一个由丹麦非营利组织运营、主打无广告与隐私保护的 Facebook 替代品，原计划两年达成的用户规模在两天内就被突破。",
+      "content": "HN Score: 869, Comments: 377"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "Worst Car Rental Ever",
+      "title_zh": "史上最糟糕的租车经历",
+      "url": "https://news.ycombinator.com/item?id=50843242",
+      "summary": "作者复盘一次荒诞的租车过程：车辆状况糟糕、门店互相推诿、还叠加各种额外扣费，评论区读者也分享了类似遭遇和避坑经验。",
+      "content": "HN Score: 515, Comments: 272"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "Private equity is making pet care worse, vets and owners say",
+      "title_zh": "兽医与宠主认为私募资本让宠物医疗变得更糟",
+      "url": "https://news.ycombinator.com/item?id=50842022",
+      "summary": "报道指出私募基金大量收购宠物诊所后，抬高价格、压缩问诊时间并推销捆绑套餐，兽医流失加剧，宠主负担明显上升。",
+      "content": "HN Score: 342, Comments: 261"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "title_zh": "Vevo 停止运营，但音乐视频仍会保留",
+      "url": "https://news.ycombinator.com/item?id=50817238",
+      "summary": "音乐视频平台 Vevo 宣布结束运营，其内容将迁移至其他渠道继续提供，象征着一个 MV 分发时代的落幕。",
+      "content": "HN Score: 252, Comments: 128"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Raspberry Pi 5 sees suspend to RAM support",
+      "title_zh": "树莓派 5 获得挂起到内存的休眠支持",
+      "url": "https://news.ycombinator.com/item?id=50798046",
+      "summary": "内核补丁为树莓派 5 带来 suspend-to-RAM 支持，待机功耗显著下降，更适合长期在线的家庭服务器与低功耗设备。",
+      "content": "HN Score: 240, Comments: 96"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+      "title_zh": "仿制药通用名从哪来？答案在芝加哥的两位女性",
+      "url": "https://news.ycombinator.com/item?id=50821619",
+      "summary": "长文讲述美国药品通用名命名体系背后的两位芝加哥女性，她们数十年负责为药物起名，兼顾易读性、避免混淆与跨语言歧义。",
+      "content": "HN Score: 231, Comments: 98"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "Unpatched Critical Vulnerabilities in Orjson",
+      "title_zh": "Orjson 存在尚未修复的严重漏洞",
+      "url": "https://news.ycombinator.com/item?id=50837317",
+      "summary": "开发者披露 Python 高性能 JSON 库 orjson 中的多个未修复严重问题，涉及内存安全与拒绝服务，建议关注上游修复或寻找替代方案。",
+      "content": "HN Score: 193, Comments: 44"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "title_zh": "苹果 HomeView 首次大更新：可直接与 ChatGPT、Claude 对话",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "summary": "HomeView Software 27.3 是苹果这款新硬件发布后的首个大版本更新，允许用户通过它直接与 ChatGPT、Gemini、Claude 等第三方 AI 助手对话。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "title_zh": "黄仁勋称英伟达将保留 AI 云系统所有权以打击芯片走私",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "summary": "在美国众议院情报委员会闭门听证的书面发言中，黄仁勋表示公司将采取新的合规政策，对 AI 云系统保留所有权，以防止高端芯片被转卖走私。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+      "title_zh": "Anthropic 在 150 多个国家开放 Claude Duet，取消等待名单",
+      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+      "summary": "Claude Duet 是主打主动执行任务的工作智能体，基于 Claude Opus 5.5，自带云端浏览器并接入 15 种以上外部服务，现已在 150 多个国家无等待名单开放。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+      "title_zh": "Black Forest Labs 发布 Flung 8B：用图像生成技术改造的语言模型",
+      "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+      "summary": "该模型不再逐词预测，而是像图像生成器那样从噪声中塑造文本，最高可达每秒 6.5 个 token，是这家图像模型公司进军语言模型的第一步。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+      "title_zh": "英国法院裁定：用版权照片训练的模型本身不构成侵权",
+      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+      "summary": "Getty Images 针对 Stability AI 的英国版权上诉被驳回，上诉法院一致认为模型权重中不含训练素材的复制件，没有复制便不存在侵权复制品。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
+      "title_zh": "Claude 帮研究者在公开数据中找到一颗矮行星候选体",
+      "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+      "summary": "研究者借助 Claude Fable 5.2，在不到五小时内从公开天文档案中筛出一个直径约 700 至 900 公里的天体候选，约为冥王星的三分之一大小。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "Meta brings the foundation model approach behind modern AI to brain research",
+      "title_zh": "Meta 把基础模型思路带进脑科学研究",
+      "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+      "summary": "Meta FAIR 发布通用大脑模型，用单一基础模型融合五种此前彼此割裂的脑信号记录方式，训练数据约 11.31 万小时，试图打破脑研究的数据孤岛。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "title_zh": "OpenAI：ChatGPT 新增针对暴力倾向对话的干预机制",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "summary": "OpenAI 公布新的安全措施：当对话表现出持续且令人担忧的暴力兴趣时，ChatGPT 会发出会话内警告、主动结束对话，并暂停相关账户。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "title_zh": "谷歌面向办公场景全球推送 Gemini 智能体",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "summary": "Gemini 智能体可在 Google Workspace 以及 Slack 等已连接服务中代用户执行任务，目前已在全球范围推送，并同步公布了新的使用与订阅安排。",
+      "content": ""
+    }
+  ]
+}
