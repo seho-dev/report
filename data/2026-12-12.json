@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-12",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "context-mode",
+      "title_zh": "context-mode：把工具输出挡在上下文之外的本地插件",
+      "url": "https://github.com/mksglu/context-mode",
+      "summary": "免费的本地插件，把工具调用产生的输出移出编码 Agent 的上下文窗口，改由沙箱和 SQLite FTS5 检索按需取用，号称能把上下文里的字节数压低 99%。",
+      "content": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": "36772"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "security-audit-skill",
+      "title_zh": "Cloudflare 安全审计 Agent 技能",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "summary": "Cloudflare 开源的多阶段安全审计技能，每个发现都经过独立验证并输出机器可读的结果，方便直接接进 CI 或告警流程。",
+      "content": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "stars": "85182"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "LangBot",
+      "title_zh": "LangBot：多平台聊天机器人 Agent 框架",
+      "url": "https://github.com/langbot-app/LangBot",
+      "summary": "让 AI 真正在聊天里干活：支持 Discord、Slack、LINE、Telegram、企业微信和公众号，内置工作流、Agent、知识库编排与插件系统。",
+      "content": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "stars": "23017"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "worldmonitor",
+      "title_zh": "worldmonitor：开源全球实时情报面板",
+      "url": "https://github.com/koala73/worldmonitor",
+      "summary": "开源的实时全球情报仪表盘，同时提供 REST API 与 MCP 服务器，覆盖地缘政治、冲突、航运咽喉、金融市场和各国动态。",
+      "content": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars": "92915"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "khazix-skills",
+      "title_zh": "卡兹克开源的 AI Skills 合集",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "summary": "数字生命卡兹克整理的 AI 技能合集，包含多模型协作的 agent-cast、leader、storage-analyzer、aihot、khazix-writer 等，兼容 Claude Code、Codex 及 40 多种 Agent。",
+      "content": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "stars": "23449"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "hindsight",
+      "title_zh": "Hindsight：会学习的 Agent 记忆系统",
+      "url": "https://github.com/hindsightai/hindsight",
+      "summary": "面向 AI Agent 的记忆层，主打从实际交互中持续学习，让 Agent 跨会话积累经验，而不是每次任务都从零开始。",
+      "content": "Hindsight: Agent Memory That Learns",
+      "stars": "70794"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "sf-skills",
+      "title_zh": "Salesforce 官方 sf-skills 技能集",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "summary": "Salesforce 官方精选的应用开发 Agent 技能集合，针对 Agentforce Vibes 做了优化，同时兼容其他 AI 编程工具。",
+      "content": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "stars": "1506"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "minimax-code",
+      "title_zh": "MiniMax Code 编码模型",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "summary": "MiniMax 的编码模型项目，核心主张是在成本与注意力受限的条件下依然交付足够强的智能，面向真实工程场景而非刷榜。",
+      "content": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "stars": "3322"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "PraisonAI",
+      "title_zh": "PraisonAI：可完全本地运行的 Agent 框架",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "summary": "开源 Python Agent 框架，强调私有化部署，适合受强监管的团队或任何想把 AI 跑在自己电脑上的人，支持多 Agent 协作与工作流编排。",
+      "content": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "stars": "10040"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "ponytail",
+      "title_zh": "ponytail：让 AI 像最懒的资深工程师那样思考",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "summary": "给编码 Agent 套一层「懒惰资深工程师」人格：能不写的代码就不写，能复用的就复用，用最小的改动把问题解决掉。",
+      "content": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": "209376"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "title_zh": "攻破全球护照、签证与移民系统",
+      "url": "https://news.ycombinator.com/item?id=50850084",
+      "summary": "安全研究员披露对多国护照、签证和边检系统的渗透过程，展示如何拿到「边境上帝模式」级别的后台访问权限，并讨论这类系统的真实威胁面。",
+      "content": "HN Score: 463, Comments: 160"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "title_zh": "披露 14 个 Windows 零日的研究者 MSNightmare 据报去世",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "summary": "曾一次性公开 14 个 Windows 零日漏洞的研究者 MSNightmare 被证实离世。其团队称警方在死前搜查并没收了他的全部设备、手机和密码，提醒外界近期出现的账号活动并非本人。",
+      "content": "HN Score: 449, Comments: 229"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "IBM banning communications about HashiCorp incident",
+      "title_zh": "IBM 禁止员工对外谈论 HashiCorp 安全事件",
+      "url": "https://news.ycombinator.com/item?id=50858627",
+      "summary": "有消息称 IBM 内部要求员工不得就 HashiCorp 相关安全事件对外沟通，这种封口式处理让外界更难判断事件规模与影响范围。",
+      "content": "HN Score: 265, Comments: 70"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "Jank is being renamed to ClojureNative",
+      "title_zh": "Jank 语言更名为 ClojureNative",
+      "url": "https://news.ycombinator.com/item?id=50857365",
+      "summary": "Clojure 方言 Jank 官方宣布改名为 ClojureNative，强调与 Clojure 生态的原生互操作，把「Clojure 到原生编译」这条路线讲得更直白。",
+      "content": "HN Score: 250, Comments: 51"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "Radius",
+      "title_zh": "Earendil 推出 Radius：Pi 的付费推理层",
+      "url": "https://news.ycombinator.com/item?id=50853931",
+      "summary": "Earendil 把 Pi 编码 Agent 的付费能力独立成 Radius：会员每月 15 到 195 美元，即可在 Pi 内调用一批前沿与开源模型，并直接做虚拟模型、路由规则、分析与预算管理。",
+      "content": "HN Score: 233, Comments: 175"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "What insurance claims say about Waymo safety",
+      "title_zh": "保险理赔数据里的 Waymo 安全表现",
+      "url": "https://news.ycombinator.com/item?id=50857341",
+      "summary": "瑞士再保险基于真实理赔数据评估 Waymo 自动驾驶的事故率，用保险公司的第三方视角给出一份与厂商安全报告互为对照的结论。",
+      "content": "HN Score: 175, Comments: 163"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Crush v1.0",
+      "title_zh": "Charm 的终端编码 Agent Crush 发布 1.0",
+      "url": "https://news.ycombinator.com/item?id=50856699",
+      "summary": "Charmbracelet 的终端 AI 编码工具 Crush 发布 1.0 正式版，主打在命令行里完成多模型会话、工具调用和代码修改，走「终端原生」路线。",
+      "content": "HN Score: 161, Comments: 112"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "title_zh": "Lean 很酷，但你听说过 Dafny 吗？",
+      "url": "https://news.ycombinator.com/item?id=50856392",
+      "summary": "一篇形式化验证工具对比：介绍 Dafny 如何把规格、实现和自动验证揉在一起，以及它在工程可用性上与 Lean 的差异。",
+      "content": "HN Score: 146, Comments: 48"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "Portable Markdown – A PDF Alternative",
+      "title_zh": "Portable Markdown：一个 PDF 的替代方案",
+      "url": "https://news.ycombinator.com/item?id=50859578",
+      "summary": "提出一种可移植 Markdown 格式，试图在保留纯文本可读性与版本控制友好的前提下，提供接近 PDF 的排版和分发能力。",
+      "content": "HN Score: 116, Comments: 53"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+      "title_zh": "OpenAI 发布 GPT-6.3 Astra：直接处理音视频，支持长达一天的持久模式",
+      "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+      "summary": "OpenAI 推出 GPT-6.3 Astra，原生支持音频与视频输入，并引入可维持长达一天的持久会话模式，明显在往「常驻助手」形态走。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+      "title_zh": "Anthropic 新论文：几乎所有情景都指向 2029 年前的 AI 爆发",
+      "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+      "summary": "Anthropic 的情景分析论文显示，在其设定的绝大多数发展路径上，AI 能力都会在 2029 年前出现快速跃升，文章同时讨论这种速度下必须提前准备的治理与安全前提。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+      "title_zh": "内部模型跨越警戒阈值，Anthropic 把自动化 AI 研究风险上调为「不确定」",
+      "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+      "summary": "Anthropic 称内部模型 Model 7 在自动化 AI 研究相关指标上越过预设阈值，因此把该维度的风险评估上调为「不确定」，并启动额外审查。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+      "title_zh": "Anthropic 在 150 多个国家正式上线 Claude Duet，取消候补名单",
+      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+      "summary": "Claude Duet 结束候补阶段，在 150 多个国家直接开放，Anthropic 借此把消费级与企业市场覆盖再往前推一步。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+      "title_zh": "阿里 Qwen 团队发布 Qwen-SVG：用代码生成图像、动画、文字与声音",
+      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+      "summary": "Qwen-SVG 把多模态输出统一成可执行的 SVG／代码，一次生成静态图、动画、文本与音效，方便直接嵌进前端和设计流程。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "Midjourney is back with a major V9 update to its AI image generator",
+      "title_zh": "Midjourney 回归：图像生成器迎来 V9 大版本",
+      "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+      "summary": "Midjourney 发布 V9，对生成质量和可控性做大版本升级，试图在竞争白热化的图像模型市场重新抢回注意力。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+      "title_zh": "英国法院裁定：用版权照片训练的模型权重本身不算侵权复制",
+      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+      "summary": "英国法院认为模型权重并不构成对训练照片的「侵权复制」，为 AI 训练的版权之争提供了一个明显偏向模型开发者的判例。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "title_zh": "Google 的 SynthID 检测器开始校验 C2PA 元数据",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "summary": "Google 的 SynthID Detector 新增读取 C2PA 内容凭证的能力，可同时依据隐水印和元数据判断图像、视频是否由 AI 生成。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "title_zh": "谷歌工程师因「AI 发展节奏过于鲁莽」辞职",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "summary": "一名谷歌工程师公开辞职，批评公司在 AI 推进速度上过于激进、安全与责任机制跟不上，再次点燃业内对 AI 开发节奏的争论。",
+      "content": ""
+    }
+  ]
+}
