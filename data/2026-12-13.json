@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-13",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "mksglu/context-mode",
+      "title_zh": "Context Mode 上下文压缩插件",
+      "url": "https://github.com/mksglu/context-mode",
+      "summary": "一个免费本地插件，把工具输出挡在 AI 编码代理的上下文窗口之外：内置沙箱与 SQLite FTS5 检索，进入上下文的字节数减少约 99%，兼容 Claude Code、Codex、OpenCode、Gemini CLI 等十余种代理，零遥测。",
+      "content": "Free, local plugin that keeps tool output out of your coding agent context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and more. Zero telemetry.",
+      "stars": "37890"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "zed-industries/gpui",
+      "title_zh": "Zed GPUI：Rust 高性能桌面 UI 框架",
+      "url": "https://github.com/zed-industries/gpui",
+      "summary": "Zed 团队开源的 GPU 加速 Rust UI 框架，同时支持即时模式与保留模式两种渲染范式，适合构建低延迟、高帧率的桌面界面。",
+      "content": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained rendering modes.",
+      "stars": "5998"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "langbot-app/LangBot",
+      "title_zh": "LangBot：多平台 AI 机器人与工作流引擎",
+      "url": "https://github.com/langbot-app/LangBot",
+      "summary": "把 AI 代理接进聊天工具的开源框架，覆盖 Discord、Slack、Telegram、企业微信、飞书、钉钉、QQ、WhatsApp 等平台，提供工作流、知识库编排与插件系统，可对接 GPT、DeepSeek、Claude、Gemini、Ollama 等模型。",
+      "content": "AI agents that work in your chats: workflow, agent and knowledge-base orchestration with a plugin system, bots for Discord, Slack, LINE, Telegram, WeChat, Feishu, DingTalk, QQ, WhatsApp and Matrix. Integrated with ChatGPT, DeepSeek, Dify, n8n, Claude, Gemini, GLM, Ollama and more.",
+      "stars": "23895"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "BaaRai/ARTEX",
+      "title_zh": "ARTEX：自主渗透测试 AI 系统",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "summary": "可自托管的 AI 自动化渗透测试系统，模型无关，所有漏洞结论都要求有证据支撑且机器可读，是 Autumn-27/ARTEX 的社区延续版本（AGPL-3.0）。",
+      "content": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "stars": "39185"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "title_zh": "流放之路 2 构筑计算器 Path of Building",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "summary": "Path of Building 社区为《流放之路 2》开发的构筑规划与伤害计算工具，用 Lua 实现，可导入角色数据并模拟装备、天赋与技能搭配。",
+      "content": "Community fork of Path of Building for Path of Exile 2: build planning and damage calculation tool written in Lua.",
+      "stars": "2194"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "cloudflare/security-audit-skill",
+      "title_zh": "Cloudflare 开源安全审计代理技能",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "summary": "Cloudflare 发布的编码代理技能，分阶段执行安全审计，每条结论都必须独立验证并以机器可读格式输出，适合接进自动化代码审计流水线。",
+      "content": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings.",
+      "stars": "86289"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "koala73/worldmonitor",
+      "title_zh": "WorldMonitor：开源全球情报看板",
+      "url": "https://github.com/koala73/worldmonitor",
+      "summary": "开源实时全球情报面板，同时提供 REST API 与 MCP 服务器，覆盖地缘政治、冲突、航运咽喉、市场行情与国家风险等实时数据。",
+      "content": "Open-source real-time global intelligence dashboard, REST API and MCP server: live geopolitics, conflicts, shipping chokepoints, markets and country risk.",
+      "stars": "93514"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "CopilotKit/OpenBot",
+      "title_zh": "OpenBot：可自托管的开源 AI 机器人",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "summary": "面向闭源 AI 机器人产品的开源替代方案，生产可用、完全可定制，可接入任意代理、模型与工具栈。",
+      "content": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "stars": "15525"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "NousResearch/hermes-agent",
+      "title_zh": "Hermes Agent：与你一起成长的 AI 代理",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "summary": "NousResearch 开源的个人 AI 代理框架，具备持久记忆、技能系统、定时任务与多平台接入，能在长期使用中不断积累能力。",
+      "content": "The agent that grows with you.",
+      "stars": "271122"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "DietrichGebert/ponytail",
+      "title_zh": "Ponytail：让 AI 像最懒的资深工程师写代码",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "summary": "给 AI 编码代理注入「懒散资深工程师」思维的工具集，核心理念是最少的代码才最好——能不写的代码就别写。",
+      "content": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": "210586"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "The abc conjecture [pdf]",
+      "title_zh": "abc 猜想证明论文（PDF）",
+      "url": "https://news.ycombinator.com/item?id=50867875",
+      "summary": "OpenAI 数学团队在 GitHub 发布的 abc 猜想预印本，在 HN 上引发 440 多条讨论，争论集中在证明的可检验性以及为何以这种形式发布。",
+      "content": "HN Score: 454, Comments: 443"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "Stop the STOP CSAM Act",
+      "title_zh": "叫停《STOP CSAM 法案》",
+      "url": "https://news.ycombinator.com/item?id=50854703",
+      "summary": "密码学工程博客撰文反对 STOP CSAM 法案，认为强制客户端扫描会破坏端到端加密，并把大规模监控常态化。",
+      "content": "HN Score: 872, Comments: 272"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "How Diplomats See the World",
+      "title_zh": "外交官眼中的世界",
+      "url": "https://news.ycombinator.com/item?id=50861500",
+      "summary": "Asterisk 杂志长文，通过访谈和档案分析职业外交官如何理解国家利益、谈判筹码与国际秩序的日常运作。",
+      "content": "HN Score: 624, Comments: 160"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "title_zh": "联发科无线驱动爆出多个高危漏洞",
+      "url": "https://news.ycombinator.com/item?id=50867581",
+      "summary": "oss-security 披露联发科 AP 驱动的多项漏洞，包括 WPA2/WPA3 认证绕过、SAE 密钥恢复与免认证拒绝服务，影响大量路由器设备。",
+      "content": "HN Score: 258, Comments: 64"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "title_zh": "TableTop-Beamer：给桌游加实时氛围投影",
+      "url": "https://news.ycombinator.com/item?id=50867196",
+      "summary": "开源项目用投影仪给实体桌游做大气投影映射，把光照、爆炸与地形效果直接打在棋盘上，提升沉浸感。",
+      "content": "HN Score: 246, Comments: 53"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "I found re-used images in Alzheimer's papers",
+      "title_zh": "我在阿尔茨海默病论文里发现重复使用的图片",
+      "url": "https://news.ycombinator.com/item?id=50870018",
+      "summary": "研究者用图像比对工具系统检查阿尔茨海默病领域论文，发现多篇存在图片重复使用迹象，并公开了核查方法与数据。",
+      "content": "HN Score: 195, Comments: 93"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Show HN: Building a peer to peer \"internet\"",
+      "title_zh": "Show HN：从零搭建点对点「互联网」",
+      "url": "https://news.ycombinator.com/item?id=50864434",
+      "summary": "作者自己实现了点对点的类互联网系统，包含寻址、路由与内容分发，演示去中心化网络在个人设备上的可行性。",
+      "content": "HN Score: 205, Comments: 120"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "Ask HN: What are your favorite niche books?",
+      "title_zh": "Ask HN：你最喜欢的冷门书是哪一本？",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "summary": "HN 读者分享各自偏爱的冷门书籍，从技术史、数学到小说，评论区逐渐长成一份高质量的「非畅销书」书单。",
+      "content": "HN Score: 200, Comments: 257"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "title_zh": "Home Assistant 发布关键安全更新 2026.12.2",
+      "url": "https://news.ycombinator.com/item?id=50867211",
+      "summary": "Home Assistant 发布紧急安全补丁，修复可被远程利用的漏洞，官方建议所有用户尽快升级到 2026.12.2。",
+      "content": "HN Score: 132, Comments: 117"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "title_zh": "OpenAI 称 GPT-6.3 Astra 原生理解视频与音频",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "summary": "OpenAI 宣布 GPT-6.3 Astra 可以原生处理视频与音频输入，不再依赖外挂转写或抽帧管线，多模态从拼接走向端到端。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "title_zh": "研究者用电子游戏扰乱 AI 网络攻击",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "summary": "研究团队在攻击链的关键环节注入游戏化干扰，让自主攻击 AI 的判断偏离目标，从而在不中断业务的前提下阻断攻击。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "title_zh": "谷歌 SynthID 检测器开始校验 C2PA 元数据",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "summary": "谷歌的 AI 内容检测工具 SynthID Detector 现在会同时读取 C2PA 来源元数据，提高对 AI 生成图像与视频的识别准确率。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "title_zh": "沃伦议员对 AI 行业磨刀霍霍",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "summary": "美国参议员伊丽莎白·沃伦在最新表态中把矛头对准 AI 巨头与芯片厂商，暗示将推动更严格的反垄断与算力监管。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "title_zh": "OpenAI 公布的水电数据没说清关键问题",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "summary": "The Verge 指出 OpenAI 首次披露的用水与用电数据口径过窄，未覆盖训练与供应链环节，难以反映真实的环境成本。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+      "title_zh": "Molmo 3：给小模型加上开源 3D 空间理解",
+      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+      "summary": "Molmo 3 让参数规模较小的开源视觉模型具备 3D 空间理解能力，可判断物体位置、朝向与遮挡关系，便于机器人与具身场景部署。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+      "title_zh": "实测：主流 AI 代理做生意仍然赚不到钱",
+      "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+      "summary": "实验给三个领先模型各 1000 美元去经营真实生意，结果全部亏损，暴露出 AI 代理在长周期决策与成本控制上的短板。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "Midjourney is back with a major V9 update to its AI image generator",
+      "title_zh": "Midjourney 发布 V9 大版本更新",
+      "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+      "summary": "Midjourney 推出 V9 图像生成模型，在细节一致性、文字渲染与风格控制上明显提升，重新加入前沿图像模型的竞争。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+      "title_zh": "阿里 Qwen 团队发布 Qwen-SVG 多模态模型",
+      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+      "summary": "Qwen-SVG 可同时生成图像、动画、文字与声音，把多模态生成统一进单一模型，展示阿里在生成式模型上的整合路线。",
+      "content": ""
+    }
+  ]
+}
