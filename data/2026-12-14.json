@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-14",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "heygen-com/hyperframes",
+      "title_zh": "HeyGen Hyperframes：开源 AI 视频编辑器",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "summary": "HeyGen 开源的 AI 视频编辑器：既能剪辑自己的素材，也能用 Claude Code、Codex 或免费 Studio 应用生成和重制视频；写 HTML 即可渲染成 MP4。",
+      "content": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "stars": "102642"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "mksglu/context-mode",
+      "title_zh": "Context Mode 上下文压缩插件",
+      "url": "https://github.com/mksglu/context-mode",
+      "summary": "一个免费本地插件，把工具输出挡在 AI 编码代理的上下文窗口之外：内置沙箱与 SQLite FTS5 检索，进入上下文的字节数减少约 99%，兼容 Claude Code、Codex、OpenCode、Gemini CLI 等十余种代理，零遥测。",
+      "content": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": "39868"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "abhinavxd/libredesk",
+      "title_zh": "LibreDesk：单二进制自托管客服系统",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "summary": "开源、自托管的一体化客服工单台，单个二进制文件即可部署，是 Intercom、Zendesk、Chatwoot 的轻量替代。",
+      "content": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "stars": "4603"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "horizon-rust/horizon",
+      "title_zh": "Horizon：用 Rust 重写的 Minecraft",
+      "url": "https://github.com/horizon-rust/horizon",
+      "summary": "把《我的世界》26.3 用 Rust 重写的高性能实现项目。",
+      "content": "Minecraft 26.3 rewritten in Rust.",
+      "stars": "12272"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "openai/skills",
+      "title_zh": "OpenAI Skills：Codex 技能目录",
+      "url": "https://github.com/openai/skills",
+      "summary": "OpenAI 官方的 Codex 技能（Skills）目录仓库。",
+      "content": "Skills Catalog for Codex",
+      "stars": "29635"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "Alishahryar1/free-claude-code",
+      "title_zh": "free-claude-code：多代理免费额度聚合工具",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "summary": "在终端、桌面、IDE 或手机上使用 Claude Code、Codex、Antigravity、VSCode、Pi、OpenCode 等十余种代理工具，聚合 13 亿+ 免费 token，支持多代理多模型与浏览器会话。",
+      "content": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "stars": "79619"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "AlexsJones/llmfit",
+      "title_zh": "llmfit：一条命令看本机能跑哪些模型",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "summary": "覆盖数百个模型与提供商，用一条命令评估你的硬件适合跑哪个模型。",
+      "content": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "stars": "40535"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "KeygraphHQ/shannon",
+      "title_zh": "Shannon：面向 Web 应用的 AI 渗透测试代理",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "summary": "对 Web 应用和 API 做渗透测试的 AI 工具，分析源码、定位攻击面并执行真实利用，在漏洞上线前完成验证。",
+      "content": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "stars": "53773"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "NousResearch/hermes-agent",
+      "title_zh": "Hermes Agent：与你一起成长的 AI 代理",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "summary": "Nous Research 开源的 AI 代理，主打随用户一起成长。",
+      "content": "The agent that grows with you",
+      "stars": "271999"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "qbittorrent/qBittorrent",
+      "title_zh": "qBittorrent：开源 BitTorrent 客户端",
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "summary": "经典的开源 BitTorrent 下载客户端。",
+      "content": "qBittorrent BitTorrent client",
+      "stars": "42480"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "Ask HN: What are you optimistic about?",
+      "title_zh": "Ask HN：你对什么感到乐观？",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "summary": "HN 年度式问答：上千条回复分享各自对生活、技术与社会的乐观理由，评论区意外地治愈。",
+      "content": "HN Score: 690, Comments: 1311"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "title_zh": "Gravity Linux：M4 Mac 跑上 Vulkan 1.4，M5 版本将至",
+      "url": "https://news.ycombinator.com/item?id=50880229",
+      "summary": "Gravity Linux 发布面向 M4 Mac 的版本，带来 Vulkan 1.4 支持，并预告 M5 适配即将推出。",
+      "content": "HN Score: 654, Comments: 340"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "First steps on a new server",
+      "title_zh": "新服务器上的第一步",
+      "url": "https://news.ycombinator.com/item?id=50876802",
+      "summary": "作者整理的服务器初始化清单：从 SSH 加固、防火墙到监控告警，把一台新机器收拾到能放心上线的状态。",
+      "content": "HN Score: 621, Comments: 301"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "title_zh": "我离开 Canonical，打算在纳米比亚做开源软件支持",
+      "url": "https://news.ycombinator.com/item?id=50882876",
+      "summary": "长期在 Canonical 任职的开发者宣布离职，讲述为何回纳米比亚用开源软件帮助本地社区。",
+      "content": "HN Score: 596, Comments: 162"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+      "title_zh": "美国医疗账单压垮家庭，医保公司 CEO 却拿走 43 亿美元",
+      "url": "https://news.ycombinator.com/item?id=50875995",
+      "summary": "Ars Technica 报道：美国医保公司 CEO 去年平均薪酬达 1700 万美元、上涨 19%，同期患者医疗债务高企。",
+      "content": "HN Score: 503, Comments: 721"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "Disappearing White Christmas",
+      "title_zh": "消失的白色圣诞",
+      "url": "https://news.ycombinator.com/item?id=50874752",
+      "summary": "气象学者用瑞士等地长期数据说明，气候变暖下「白色圣诞」正变得越来越少见。",
+      "content": "HN Score: 475, Comments: 286"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Ask HN: Best podcasts of 2026?",
+      "title_zh": "Ask HN：2026 年最好的播客是哪档？",
+      "url": "https://news.ycombinator.com/item?id=50876124",
+      "summary": "HN 评论区年度播客推荐帖，技术、历史、商业各有宝藏节目。",
+      "content": "HN Score: 457, Comments: 508"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "title_zh": "我用一台旧 Echo Dot 把家乡做成 144 平方公里的开放世界",
+      "url": "https://news.ycombinator.com/item?id=50876644",
+      "summary": "开发者用旧 Echo Dot 对话式地生成家乡地图数据，做出了可自由漫游的 3D 开放世界游戏。",
+      "content": "HN Score: 416, Comments: 161"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "Apple's password reset was offline with error 503",
+      "title_zh": "苹果密码重置服务离线，报错 503",
+      "url": "https://news.ycombinator.com/item?id=50875702",
+      "summary": "苹果 iforgot.apple.com 一度返回 503 无法访问，引发大量用户无法重置密码的讨论。",
+      "content": "HN Score: 390, Comments: 237"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+      "title_zh": "Anthropic 调查：人们担心自己会忘记如何独立思考",
+      "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+      "summary": "Anthropic 调研 180 个国家近 50 万 Claude 用户，约 21.5 万人主动提到 AI 依赖问题，其中 62% 担心自己变得不愿动脑。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+      "title_zh": "英伟达 Nanolize：用 AI 代理从零重建臃肿代码库",
+      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+      "summary": "英伟达研究院推出 Nanolize，让 AI 代理重建开源项目，代码量平均减少 45%–59%，同时保持行为等价。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+      "title_zh": "GPT-6.3 Astra 用 20 分钟学会操作缩微胶片扫描仪",
+      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+      "summary": "历史学者测试让 GPT-6.3 Astra 通过 Computer Use 自主学会操作微缩胶片扫描仪，从调焦到进片 20 分钟上手。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+      "title_zh": "混乱的开放式任务也许不是 AI 的永久天花板",
+      "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+      "summary": "Benjamin Todd 认为，哲学推理、法律分析这类难评估的任务上 AI 也在快速进步，只是回报曲线滞后。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "title_zh": "数学教授称 OpenAI 扩展黎曼猜想证明是「超人类 AI 造出的迷幻梦境」",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "summary": "OpenAI 发布 12 篇新数学手稿，其中包括约 150 页的扩展黎曼猜想证明草案，数学界评价两极。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "How decades of human management research could guide the design of AI agent teams",
+      "title_zh": "几十年的管理学研究，或许能指导 AI 代理团队设计",
+      "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+      "summary": "斯坦福研究者把组织管理理论用于 AI 多代理系统，早期实验显示按经典管理原则设计的代理团队表现更好。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "Claude users’ biggest request is AI safety",
+      "title_zh": "Claude 用户最大的诉求是 AI 安全",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "summary": "TechCrunch 报道：Claude 用户反馈中最集中的呼声不是功能，而是 AI 安全。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "title_zh": "2027 年苹果可能推出智能眼镜和多款 iPhone",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "summary": "TechCrunch 前瞻苹果 2027 年产品线：智能眼镜有望登场，iPhone 机型将进一步扩充。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
+      "title_zh": "刷屏的 AI 维京人烂梗背后还有更多故事",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
+      "summary": "TechCrunch 深挖网上疯传的 AI 维京人梗图与视频，指出背后是一条成熟的 AI 内容流水线。",
+      "content": ""
+    }
+  ]
+}
