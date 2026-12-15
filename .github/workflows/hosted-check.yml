@@ -1,0 +1,26 @@
+name: Report Repo Hosted Check
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    name: Probe on home runner
+    runs-on: [self-hosted, linux, X64, home]
+    steps:
+      - name: Fingerprint
+        shell: bash
+        run: |
+          echo "RUNNER_NAME=${{ runner.name }}"
+          echo "RUNNER_OS=${{ runner.os }}"
+          echo "REPO=${{ github.repository }}"
+          echo "WORKSPACE=${{ runner.workspace }}"
+          echo "PWD=$(pwd)"
+          echo "date=$(date -Is)"
+
+      - name: Concurrency probe
+        shell: bash
+        run: |
+          echo "start $(date +%s)"
+          sleep 20
+          echo "end $(date +%s)"
