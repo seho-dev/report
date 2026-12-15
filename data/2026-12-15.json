@@ -5,11 +5,11 @@
       "id": "gh-1",
       "type": "github",
       "title": "heygen-com/hyperframes",
-      "title_zh": "HeyGen Hyperframes：开源 AI 视频编辑器",
+      "title_zh": "HeyGen Hyperframes 开源 AI 视频编辑器",
       "url": "https://github.com/heygen-com/hyperframes",
-      "summary": "HeyGen 开源的 AI 视频编辑器：既能剪辑自己的素材，也能用 Claude Code、Codex 或免费 Studio 应用生成和重制视频；写 HTML 即可渲染成 MP4。",
+      "summary": "HeyGen 开源的 AI 视频编辑器：既能剪辑自己的素材，也能用 Claude Code、Codex 或免费的 Studio 应用生成与重制视频，写 HTML 就能渲染出 MP4。",
       "content": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "stars": "104134"
+      "stars": "105612"
     },
     {
       "id": "gh-2",
@@ -17,250 +17,250 @@
       "title": "mksglu/context-mode",
       "title_zh": "Context Mode 上下文压缩插件",
       "url": "https://github.com/mksglu/context-mode",
-      "summary": "一个免费本地插件，把工具输出挡在 AI 编码代理的上下文窗口之外：内置沙箱与 SQLite FTS5 检索，进入上下文的字节数减少约 99%，兼容 Claude Code、Codex、OpenCode、Gemini CLI 等十余种代理，零遥测。",
+      "summary": "免费且完全本地的插件，把工具输出挡在 AI 编码代理的上下文窗口之外：内置沙箱与 SQLite FTS5 检索，进入上下文的字节数减少约 99%，兼容 Claude Code、Codex、OpenCode、Gemini CLI 等十余种代理，零遥测。",
       "content": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "stars": "40310"
+      "stars": "40766"
     },
     {
       "id": "gh-3",
       "type": "github",
       "title": "abhinavxd/libredesk",
-      "title_zh": "LibreDesk：单二进制自托管客服系统",
+      "title_zh": "LibreDesk 开源工单客服系统",
       "url": "https://github.com/abhinavxd/libredesk",
-      "summary": "开源、自托管的一体化客服工单台，单个二进制文件即可部署，是 Intercom、Zendesk、Chatwoot 的轻量替代。",
+      "summary": "开源、可自托管的客户服务工单系统，单文件二进制部署，是 Intercom、Zendesk、Chatwoot 的轻量替代方案。",
       "content": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "stars": "4958"
+      "stars": "5246"
     },
     {
       "id": "gh-4",
       "type": "github",
       "title": "horizon-rust/horizon",
-      "title_zh": "Horizon：用 Rust 重写的 Minecraft",
+      "title_zh": "Horizon 用 Rust 重写的 Minecraft",
       "url": "https://github.com/horizon-rust/horizon",
-      "summary": "把《我的世界》26.3 用 Rust 重写的高性能实现项目。",
+      "summary": "Minecraft 26.3 版本的 Rust 重写实现，主打性能与可维护性。",
       "content": "Minecraft 26.3 rewritten in Rust.",
-      "stars": "12879"
+      "stars": "13400"
     },
     {
       "id": "gh-5",
       "type": "github",
       "title": "openai/skills",
-      "title_zh": "OpenAI Skills：Codex 技能目录",
+      "title_zh": "OpenAI Codex 技能目录",
       "url": "https://github.com/openai/skills",
-      "summary": "OpenAI 官方的 Codex 技能（Skills）目录仓库。",
+      "summary": "OpenAI 官方发布的 Codex 技能目录，集中收录可复用的技能包与官方实践范式。",
       "content": "Skills Catalog for Codex",
-      "stars": "29850"
+      "stars": "30112"
     },
     {
       "id": "gh-6",
       "type": "github",
       "title": "Alishahryar1/free-claude-code",
-      "title_zh": "free-claude-code：多代理免费额度聚合工具",
+      "title_zh": "Free Claude Code 免费额度多端客户端",
       "url": "https://github.com/Alishahryar1/free-claude-code",
-      "summary": "在终端、桌面、IDE 或手机上使用 Claude Code、Codex、Antigravity、VSCode、Pi、OpenCode 等十余种代理工具，聚合 13 亿+ 免费 token，支持多代理多模型与浏览器会话。",
+      "summary": "在终端、应用、IDE 甚至手机和浏览器里免费使用 Claude Code、Codex、OpenCode 等十种编码智能体，提供超过 13 亿免费 token，并支持原生浏览器会话与语音交互。",
       "content": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "stars": "80006"
+      "stars": "80308"
     },
     {
       "id": "gh-7",
       "type": "github",
       "title": "AlexsJones/llmfit",
-      "title_zh": "llmfit：一条命令看本机能跑哪些模型",
+      "title_zh": "LLM Fit 本地模型选型工具",
       "url": "https://github.com/AlexsJones/llmfit",
-      "summary": "覆盖数百个模型与提供商，用一条命令评估你的硬件适合跑哪个模型。",
+      "summary": "一条命令即可在本地硬件上找出跑得动的模型与服务商，覆盖数百个模型和多家供应商。",
       "content": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "stars": "40744"
+      "stars": "41007"
     },
     {
       "id": "gh-8",
       "type": "github",
       "title": "KeygraphHQ/shannon",
-      "title_zh": "Shannon：面向 Web 应用的 AI 渗透测试代理",
+      "title_zh": "Shannon AI 渗透测试智能体",
       "url": "https://github.com/KeygraphHQ/shannon",
-      "summary": "对 Web 应用和 API 做渗透测试的 AI 工具，分析源码、定位攻击面并执行真实利用，在漏洞上线前完成验证。",
+      "summary": "面向 Web 应用与 API 的 AI 渗透测试员：分析源码、识别攻击路径并真实执行漏洞利用，在上线前证明风险。",
       "content": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "stars": "54059"
+      "stars": "54351"
     },
     {
       "id": "gh-9",
       "type": "github",
       "title": "NousResearch/hermes-agent",
-      "title_zh": "Hermes Agent：与你一起成长的 AI 代理",
+      "title_zh": "Hermes Agent 自我成长型智能体",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "summary": "Nous Research 开源的 AI 代理，主打随用户一起成长。",
+      "summary": "Nous Research 推出的开源智能体，主打会随用户一起成长、沉淀长期记忆与技能的可扩展助手框架。",
       "content": "The agent that grows with you",
-      "stars": "272289"
+      "stars": "272542"
     },
     {
       "id": "gh-10",
       "type": "github",
       "title": "qbittorrent/qBittorrent",
-      "title_zh": "qBittorrent：开源 BitTorrent 客户端",
+      "title_zh": "qBittorrent 开源 BT 客户端",
       "url": "https://github.com/qbittorrent/qBittorrent",
-      "summary": "经典的开源 BitTorrent 下载客户端。",
+      "summary": "无广告的轻量开源 BitTorrent 客户端，跨平台且资源占用低。",
       "content": "qBittorrent BitTorrent client",
-      "stars": "42597"
+      "stars": "42729"
     },
     {
       "id": "hn-1",
       "type": "hn",
-      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-      "title_zh": "GitHub Sponsors 仍拖欠开源开发者数千美元",
-      "url": "https://news.ycombinator.com/item?id=50888574",
-      "summary": "开发者发文称，GitHub Sponsors 长期未向部分开源作者支付数千美元赞助款，催问多次仍无结果。",
-      "content": "HN Score: 1664, Comments: 261"
+      "title": "Permission received from Arm to keep running this site",
+      "title_zh": "Arm 授权社区指令集参考站点继续运行",
+      "url": "https://news.ycombinator.com/item?id=50894458",
+      "summary": "Jon Palmisc 收到 Arm 官方许可，其社区维护的 Armv8-A/Armv9-A 指令集参考站点得以在下架通知后继续对外提供完整指令与系统寄存器文档。",
+      "content": "HN Score: 814, Comments: 92"
     },
     {
       "id": "hn-2",
       "type": "hn",
-      "title": "Permission received from Arm to keep running this site",
-      "title_zh": "已获 Arm 许可，这个网站可以继续运行",
-      "url": "https://news.ycombinator.com/item?id=50894458",
-      "summary": "此前收到 Arm 律师函的小网站主更新：已拿到 Arm 的许可继续把网站开下去。",
-      "content": "HN Score: 696, Comments: 80"
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "title_zh": "HashiCorp HCP Terraform 周末后仍未恢复",
+      "url": "https://news.ycombinator.com/item?id=50889233",
+      "summary": "HashiCorp 官方状态页显示，托管的 Terraform Cloud 服务自周末故障以来仍处于不可用状态，企业侧的 IaC 协作流程被大面积拖住。",
+      "content": "HN Score: 645, Comments: 396"
     },
     {
       "id": "hn-3",
       "type": "hn",
-      "title": "HashiCorp HCP Terraform is still down after the weekend",
-      "title_zh": "HashiCorp HCP Terraform 周末后仍然宕机",
-      "url": "https://news.ycombinator.com/item?id=50889233",
-      "summary": "HashiCorp 状态页显示 HCP Terraform 故障持续整个周末仍未恢复，大量团队的基础设施流水线受影响。",
-      "content": "HN Score: 561, Comments: 342"
+      "title": "No home",
+      "title_zh": "《No home》：网页上的麦克风图标让人不安",
+      "url": "https://news.ycombinator.com/item?id=50894248",
+      "summary": "Ethan Marcotte 记录了一次设计评审中遇到的细节：浏览器窗口里一个亮着蓝光的麦克风图标让他瞬间警觉，由此展开对界面中隐形监控信号的思考。",
+      "content": "HN Score: 456, Comments: 172"
     },
     {
       "id": "hn-4",
       "type": "hn",
-      "title": "No home",
-      "title_zh": "No home（没有家）",
-      "url": "https://news.ycombinator.com/item?id=50894248",
-      "summary": "Ethan Marcotte 的随笔：设计软件弹出麦克风已激活的窗口，让他意识到工具正在悄悄侵入工作与私人空间的边界。",
-      "content": "HN Score: 326, Comments: 123"
+      "title": "Technical Review at Oxide",
+      "title_zh": "Oxide 的技术评审流程（RFD 801）",
+      "url": "https://news.ycombinator.com/item?id=50895419",
+      "summary": "Oxide 公司发布 RFD 801 技术评审文档，公开其从早期想法讨论到架构图、原理图逐行评审的完整协作与审查机制。",
+      "content": "HN Score: 379, Comments: 116"
     },
     {
       "id": "hn-5",
       "type": "hn",
-      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-      "title_zh": "CVE-2026-146431：Dropbear SSH 时序泄漏可提取 ECDSA 私钥",
-      "url": "https://news.ycombinator.com/item?id=50883369",
-      "summary": "Dropbear SSH 被披露时序侧信道漏洞，攻击者可借此恢复 ECDSA 私钥，建议尽快升级。",
-      "content": "HN Score: 323, Comments: 113"
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "title_zh": "我把 GTA Online 的加载时间缩短了 70%",
+      "url": "https://news.ycombinator.com/item?id=50893962",
+      "summary": "作者复盘 2021 年的优化经历：通过自定义加载流程与资源打包手段，把游戏加载时间减少了七成，成为经典的老技术文章重温。",
+      "content": "HN Score: 358, Comments: 146"
     },
     {
       "id": "hn-6",
       "type": "hn",
-      "title": "I cut GTA Online loading times by 70% (2021)",
-      "title_zh": "我把 GTA Online 的加载时间缩短了 70%（2021）",
-      "url": "https://news.ycombinator.com/item?id=50893962",
-      "summary": "经典性能排查文章回顾：作者逆向启动流程，找出一个 10 秒级的等待元凶，把 GTA Online 加载时间砍掉七成。",
-      "content": "HN Score: 266, Comments: 108"
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "title_zh": "MacBook 能“感觉”到你敲了什么",
+      "url": "https://news.ycombinator.com/item?id=50896804",
+      "summary": "开源项目 keytremor 利用 MacBook 内置加速度计与陀螺仪读取击键节奏，在浏览器小游戏和完整评估中展示侧信道攻击，并给出防御方案。",
+      "content": "HN Score: 344, Comments: 102"
     },
     {
       "id": "hn-7",
       "type": "hn",
-      "title": "Service Degradation on Microsoft 365",
-      "title_zh": "Microsoft 365 出现服务降级",
-      "url": "https://news.ycombinator.com/item?id=50891222",
-      "summary": "微软云状态页通报 Microsoft 365 发生服务降级，影响部分用户登录与使用。",
-      "content": "HN Score: 257, Comments: 107"
+      "title": "I got hacked and now treat local security with more care",
+      "title_zh": "我被黑了之后，对本地安全更上心",
+      "url": "https://news.ycombinator.com/item?id=50895210",
+      "summary": "作者的 OpenAI API 密钥从本机被窃，随后全面加固本地环境：不落盘保存密钥、给智能体加缰绳、管好供应链并设置防护栏。",
+      "content": "HN Score: 315, Comments: 121"
     },
     {
       "id": "hn-8",
       "type": "hn",
-      "title": "GPUI Kit 1.0",
-      "title_zh": "GPUI Kit 1.0 发布",
-      "url": "https://news.ycombinator.com/item?id=50890140",
-      "summary": "Longbridge 开源团队发布 GPUI Kit 1.0，为 GPUI（Zed 的 Rust UI 框架）提供一套现成组件。",
-      "content": "HN Score: 194, Comments: 50"
+      "title": "Service Degradation on Microsoft 365",
+      "title_zh": "Microsoft 365 服务降级",
+      "url": "https://news.ycombinator.com/item?id=50891222",
+      "summary": "微软官方状态页记录了 Microsoft 365 云服务的一次降级事件，影响部分租户的云端服务可用性。",
+      "content": "HN Score: 298, Comments: 122"
     },
     {
       "id": "hn-9",
       "type": "hn",
-      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-      "title_zh": "MacBook 能「感觉」到你在打字：从内置运动传感器还原按键",
-      "url": "https://news.ycombinator.com/item?id=50896804",
-      "summary": "研究者用 MacBook 内置运动传感器数据还原键盘输入，展示了新的侧信道隐私风险。",
-      "content": "HN Score: 181, Comments: 64"
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "title_zh": "Kryptos Logic 代码被用于 Predator 间谍软件",
+      "url": "https://news.ycombinator.com/item?id=50893491",
+      "summary": "Lighthouse Reports 调查披露，美国网络安全公司 Kryptos Logic 提供的代码被用于驱动 Predator 间谍软件，引发对供应商责任的追问。",
+      "content": "HN Score: 260, Comments: 29"
     },
     {
       "id": "ai-1",
       "type": "ai",
       "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "title_zh": "OpenAI 称用 Skydive，ChatGPT 操作电脑比你还快",
+      "title_zh": "OpenAI 称 Skydive 能让 ChatGPT 操作电脑比你手还快",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "summary": "OpenAI 为 ChatGPT macOS 桌面应用推送大升级，称它能以「你完成之前的一小部分时间」替你操控电脑。",
+      "summary": "OpenAI 升级 macOS 桌面端，推出的高速界面 Skydive 基于 GPT-6.1 Terra 模型，可直接点击操作电脑，宣称完成任务的耗时只有人工的一小部分。",
       "content": ""
     },
     {
       "id": "ai-2",
       "type": "ai",
       "title": "Gemini AI is getting a Muse-like agentic makeover",
-      "title_zh": "Gemini 迎来类 Muse 的代理化改造",
+      "title_zh": "谷歌给 Gemini AI 做类 Muse 的智能体化改造",
       "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-      "summary": "谷歌给 Gemini 做了大改版，界面和工作方式都更接近 Meta Muse 这类代理产品，被认为是追赶之举。",
+      "summary": "谷歌重新包装 Gemini，让它在外观与交互上更像 Meta 的 Muse 这类热门智能体；此前 Gemini Spark 虽抢先，但长期被付费墙挡在门外。",
       "content": ""
     },
     {
       "id": "ai-3",
       "type": "ai",
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "title_zh": "苹果 iOS 27.3 更新扩展 Siri AI 能力",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "summary": "苹果发布 iOS 27.3，扩充 Siri AI 能力，并同步更新 Safari、健康、Apple TV 等应用。",
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "title_zh": "出版商称 Meta 曾计划大规模扫描书籍用于 AI 训练",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "summary": "据 Politico 报道，Meta 为规避盗版争议，曾计划采购数百万册实体书并用工业扫描仪逐本扫描，过程中可能直接毁掉书页，相关内部文件在版权诉讼中曝光。",
       "content": ""
     },
     {
       "id": "ai-4",
       "type": "ai",
-      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-      "title_zh": "出版商称 Meta 计划扫描数百万册图书用于训练 AI",
-      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-      "summary": "据称 Meta 曾通过购买大量纸质书并送进工业扫描仪来训练模型，以规避盗版争议。",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "title_zh": "OpenAI 公布的用水用电数据缺了大背景",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "summary": "OpenAI 的新报告用芝麻和电视时长来衡量环境影响，却回避了数据中心对当地社区的真实负担；数据显示单次 ChatGPT 查询中位数耗电约 0.33 瓦时。",
       "content": ""
     },
     {
       "id": "ai-5",
       "type": "ai",
-      "title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
-      "title_zh": "字节 Seed3D 3.0：生成 4K 几何、8K 贴图的 3D 物体",
-      "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
-      "summary": "字节跳动发布 Seed3D 3.0，可生成几何精度 4K、纹理 8K 的 3D 物体，并提供五档精度适配不同场景。",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "title_zh": "Perplexity 以 350 亿美元估值完成新一轮融资，英伟达参投",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Perplexity 的企业级 AI 转型见效，新一轮融资由英伟达等参与，公司估值达到 350 亿美元。",
       "content": ""
     },
     {
       "id": "ai-6",
       "type": "ai",
-      "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
-      "title_zh": "DeepSeek V4.1-Flash-1214 更新：并行工具调用与更强电脑操控",
-      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
-      "summary": "DeepSeek 发布 V4.1-Flash-1214 更新，支持并行工具调用并扩展电脑操控能力，提升代理任务速度。",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "title_zh": "Kara 融资 820 万美元，用实验室培育钻石给 AI 芯片降温",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "summary": "为 AI 芯片散热是行业最顽固也最昂贵的瓶颈之一，Kara 用培育钻石散热方案切入并完成 820 万美元融资。",
       "content": ""
     },
     {
       "id": "ai-7",
       "type": "ai",
-      "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
-      "title_zh": "韩国推出免费政府背书 AI 服务，对标 ChatGPT",
-      "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
-      "summary": "韩国上线免费的国家支持 AI 服务，作为 ChatGPT 等海外产品的本土替代。",
+      "title": "Claude users’ biggest request is AI safety",
+      "title_zh": "Claude 用户最大的诉求是 AI 安全",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "summary": "Anthropic 调查了 490,074 名 Claude 与 Claude Code 用户，询问 AI 对生活的影响以及用户希望公司做什么，结果显示最大的期待落在安全层面。",
       "content": ""
     },
     {
       "id": "ai-8",
       "type": "ai",
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "title_zh": "Perplexity 以 350 亿美元估值融资，英伟达参投",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "summary": "TechCrunch 报道 Perplexity 新一轮融资估值达 350 亿美元，英伟达参与投资。",
+      "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+      "title_zh": "韩国推出免费政府支持的 AI 服务对标 ChatGPT",
+      "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+      "summary": "韩国启动由政府背书的免费 AI 服务，作为 ChatGPT 等海外产品的替代方案，推动本土主权 AI 能力建设。",
       "content": ""
     },
     {
       "id": "ai-9",
       "type": "ai",
-      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "title_zh": "Kara 融资 820 万美元，用实验室钻石给 AI 芯片散热",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "summary": "Kara 获得 820 万美元融资，主攻用实验室培育钻石为 AI 芯片做散热。",
+      "title": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
+      "title_zh": "上海 AI 产业跑得太快后发生了什么",
+      "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
+      "summary": "当上海 AI 产业扩张速度超出监管节奏时，政治层面的控制优先被摆上台面，向外界表明企业不能无节制自由生长，中国 AI 公司因此人心浮动。",
       "content": ""
     }
   ]
