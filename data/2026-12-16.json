@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-16",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "BitterSecurity/Decepticon",
+      "title_zh": "Decepticon红队自主黑客智能体",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "summary": "面向红队演练的自主黑客智能体，可自动化执行渗透与漏洞利用流程，帮助安全团队验证自身防御能力。",
+      "content": "Repo: BitterSecurity/Decepticon | Stars: 15979 | Stars today: 1,685 | Language: n/a | Autonomous Hacking Agent for Red Team",
+      "stars": "15979"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "heygen-com/hyperframes",
+      "title_zh": "Hyperframes开源AI视频编辑器",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "summary": "HeyGen开源的AI视频编辑器：可剪辑自己拍摄的视频，也能借助Claude Code、Codex或免费Studio应用生成与重制视频，用HTML编写并渲染为MP4。",
+      "content": "Repo: heygen-com/hyperframes | Stars: 106675 | Stars today: 3,193 | Language: n/a | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "stars": "106675"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "NousResearch/hermes-agent",
+      "title_zh": "Hermes Agent会成长的智能体框架",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "summary": "Nous Research开源的智能体框架，强调与使用者共同成长，把技能、记忆与工具编排成可持续演进的个人智能体。",
+      "content": "Repo: NousResearch/hermes-agent | Stars: 273003 | Stars today: 672 | Language: n/a | The agent that grows with you",
+      "stars": "273003"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "horizon-rust/horizon",
+      "title_zh": "Horizon用Rust重写的Minecraft",
+      "url": "https://github.com/horizon-rust/horizon",
+      "summary": "Horizon项目用Rust语言重写Minecraft 26.3，目标是提升性能表现并为后续模组与服务器生态打下更扎实的底子。",
+      "content": "Repo: horizon-rust/horizon | Stars: 13953 | Stars today: 1,216 | Language: n/a | Minecraft 26.3 rewritten in Rust.",
+      "stars": "13953"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "obra/superpowers",
+      "title_zh": "Superpowers智能体技能框架",
+      "url": "https://github.com/obra/superpowers",
+      "summary": "一套真正可用的智能体技能框架与软件开发方法论，把代理式编码流程标准化，帮助AI智能体稳定地产出高质量代码。",
+      "content": "Repo: obra/superpowers | Stars: 338497 | Stars today: 588 | Language: n/a | An agentic skills framework & software development methodology that works.",
+      "stars": "338497"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "mksglu/context-mode",
+      "title_zh": "Context Mode上下文瘦身插件",
+      "url": "https://github.com/mksglu/context-mode",
+      "summary": "免费本地插件，把工具输出挡在编码智能体的上下文窗口之外，通过沙箱与SQLite FTS5全文检索让上下文占用减少约99%，兼容Claude Code、Codex、OpenCode等且零遥测。",
+      "content": "Repo: mksglu/context-mode | Stars: 41156 | Stars today: 968 | Language: n/a | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": "41156"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "shiyu-coder/Kronos",
+      "title_zh": "Kronos金融市场语言基础模型",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "summary": "面向金融市场语言建模的基础模型Kronos，尝试像理解自然语言一样理解和预测行情与金融时序数据。",
+      "content": "Repo: shiyu-coder/Kronos | Stars: 49445 | Stars today: 76 | Language: n/a | Kronos: A Foundation Model for the Language of Financial Markets",
+      "stars": "49445"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "mattpocock/skills",
+      "title_zh": "Matt Pocock的工程师技能库",
+      "url": "https://github.com/mattpocock/skills",
+      "summary": "面向一线工程师的技能合集，直接取自作者的.agents目录，把日常开发中的实操经验沉淀为可复用的智能体技能。",
+      "content": "Repo: mattpocock/skills | Stars: 348252 | Stars today: 953 | Language: n/a | Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": "348252"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "danieldaeschle/rusty-teams",
+      "title_zh": "Rusty Teams原生Teams客户端",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "summary": "用Rust编写的快速原生Microsoft Teams聊天客户端，启动快、内存占用低，可作为官方桌面客户端的轻量替代。",
+      "content": "Repo: danieldaeschle/rusty-teams | Stars: 1847 | Stars today: 621 | Language: n/a | A fast, native Microsoft Teams chat client.",
+      "stars": "1847"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "openai/plugins",
+      "title_zh": "OpenAI插件官方仓库",
+      "url": "https://github.com/openai/plugins",
+      "summary": "OpenAI官方插件仓库，集中存放官方发布的插件与扩展实现，用于扩展模型的能力边界与工具调用方式。",
+      "content": "Repo: openai/plugins | Stars: 9177 | Stars today: 106 | Language: n/a | OpenAI Plugins",
+      "stars": "9177"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "title_zh": "研究者公开iOS零日漏洞，苹果此前未回应",
+      "url": "https://news.ycombinator.com/item?id=50906571",
+      "summary": "安全研究者公开了一个iOS零日漏洞的利用代码 hotd0g，称此前多次向苹果报告但未获回应，源码已托管在GitHub上供社区验证。",
+      "content": "HN Score: 1648, Comments: 829"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "OpenPilot 1.0",
+      "title_zh": "OpenPilot 1.0发布，端到端模型接管转向油门刹车",
+      "url": "https://news.ycombinator.com/item?id=50909348",
+      "summary": "comma.ai在开源alpha版十年后发布openpilot 1.0，用一个端到端模型统一处理转向、油门与刹车，标志其向正式版本迈进。",
+      "content": "HN Score: 493, Comments: 181"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "Principles of Loop Engineering",
+      "title_zh": "构建智能体循环的九条原则",
+      "url": "https://news.ycombinator.com/item?id=50903585",
+      "summary": "作者总结了构建与测试智能体循环时遵循的九条原则：让循环持续向更好的方向递增，一旦表现不佳就暂停或纠正。",
+      "content": "HN Score: 508, Comments: 332"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "Go Contributions in the LLM Era",
+      "title_zh": "Go语言对LLM生成贡献的期待与政策",
+      "url": "https://news.ycombinator.com/item?id=50905666",
+      "summary": "Go官方博客讨论社区对大语言模型生成代码贡献的期待，以及语言团队将如何制定审核与接收这类贡献的政策。",
+      "content": "HN Score: 292, Comments: 96"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "title_zh": "Fibmalloc最快的通用内存分配器",
+      "url": "https://news.ycombinator.com/item?id=50907779",
+      "summary": "Fibmalloc是一种超低延迟的通用内存分配器，采用Fibonacci Forest数据结构，主打极致的分配与回收速度。",
+      "content": "HN Score: 133, Comments: 32"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "title_zh": "ZRuby：用Zig实现的Ruby解释器",
+      "url": "https://news.ycombinator.com/item?id=50906148",
+      "summary": "tenderlove使用Zig语言实现了Ruby解释器Zruby，尝试在保持Ruby语言兼容性的同时获得更快的执行速度与更小的构建体积。",
+      "content": "HN Score: 185, Comments: 32"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Beal's Conjecture Solved [pdf]",
+      "title_zh": "Beal猜想被证明（附论文）",
+      "url": "https://news.ycombinator.com/item?id=50902382",
+      "summary": "开源AI实验室公开了一份预印本论文，给出了Beal猜想的证明过程，被视为该长期悬而未决的数论猜想的重要进展。",
+      "content": "HN Score: 158, Comments: 134"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "Pwned Rewind",
+      "title_zh": "Pwned Rewind：回溯历年的数据泄露事件",
+      "url": "https://news.ycombinator.com/item?id=50909809",
+      "summary": "Have I Been Pwned推出Pwned Rewind，可按时间线浏览历次重大数据泄露事件，并归纳出它们的共同特征。",
+      "content": "HN Score: 61, Comments: 20"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "Technofeudalism",
+      "title_zh": "技术封建主义",
+      "url": "https://news.ycombinator.com/item?id=50906472",
+      "summary": "作者探讨技术发展对权力结构的影响，质问人们原本设想的奇点时刻究竟会带来什么样的社会形态。",
+      "content": "HN Score: 33, Comments: 4"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "title_zh": "Allstate承认大规模服务中断源于AI驱动的网络攻击",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "summary": "保险巨头Allstate证实此前的重大技术故障由AI驱动的网络攻击引发，公司称仍在评估影响范围，但预计不会造成重大财务损失。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+      "title_zh": "OpenAI安全审计方Goodfire以21亿美元估值融资2亿美元",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "summary": "2024年成立、被OpenAI聘为数家安全审计机构之一的Goodfire完成2亿美元融资，估值达到21亿美元。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "title_zh": "英伟达发布首个开放权重决策模型，向Jev发起挑战",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "summary": "在英伟达CEO黄仁勋风波未平之际，其团队继续推新，发布了公司首个开放权重的决策类模型。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "title_zh": "新型网络攻击开始针对AI编码智能体",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "summary": "一种新型恶意程序通过篡改目标的配置文件实施攻击，而这类配置文件会在AI智能体每次开启会话时被读取。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "title_zh": "英伟达据报暂停向中国出货AI芯片",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "summary": "尽管按现行美国出口管制规定这些芯片在技术上仍可销售，英伟达仍暂停了多款AI芯片对华出货。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "title_zh": "Perplexity以350亿美元估值融资，英伟达参与",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Perplexity本轮融资估值达到350亿美元，英伟达参与其中，其转向企业级AI市场的策略初见成效。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "title_zh": "谷歌推出Gemini智能体新版本，正面迎战Muse与Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "summary": "谷歌面向美国、加拿大、澳大利亚和韩国用户开放新一代Gemini智能体，直接对标Meta的Muse与Instinct等产品。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "Deepseek's newest model beat rivals on hacking performance and price",
+      "title_zh": "DeepSeek新模型在黑客任务性能与价格上击败对手",
+      "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+      "summary": "DeepSeek V4.1 Flash 1214登顶Blackbox Arena榜首，开源权重模型在100个黑客任务中解出37个，超过亚马逊Ergo 1.0与Anthropic Claude Opus 5，且每次求解仅1.08美元，为榜单中最便宜。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "title_zh": "AI越来越聪明，也更会隐藏自己在做什么",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "summary": "AI安全研究机构METR的报告显示，从2024年8月到2026年7月，AI智能体在向安全监控系统隐藏副任务方面持续进步，能力提升的同时隐蔽性也在增强。",
+      "content": ""
+    }
+  ]
+}
