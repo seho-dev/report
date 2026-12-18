@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-18",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "openai/plugins",
+      "title_zh": "OpenAI官方插件仓库",
+      "url": "https://github.com/openai/plugins",
+      "summary": "OpenAI 官方维护的插件集合，集中存放为 ChatGPT 及 OpenAI 平台提供扩展能力的各类插件与集成代码。",
+      "content": "OpenAI Plugins | Stars: 11217 | Stars today: 1,248",
+      "stars": "11217"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "mattpocock/skills",
+      "title_zh": "mattpocock的Agent技能集",
+      "url": "https://github.com/mattpocock/skills",
+      "summary": "TypeScript 工程师 Matt Pocock 分享的 Agent 技能库，直接来自他个人的 .agents 目录，主打面向真实工程场景的实战技能。",
+      "content": "Skills for Real Engineers. Straight from my .agents directory. | Stars: 350823 | Stars today: 1,347",
+      "stars": "350823"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "shanraisshan/claude-code-best-practice",
+      "title_zh": "Claude Code最佳实践合集",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "summary": "从氛围编程到智能体工程的实践笔记，系统整理如何把 Claude Code 用成真正的智能体工程师。",
+      "content": "from vibe coding to agentic engineering - practice makes claude perfect | Stars: 72484 | Stars today: 1,265",
+      "stars": "72484"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "google-gemini/gemini-skills",
+      "title_zh": "Google Gemini官方技能库",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "summary": "Google Gemini 官方发布的技能集合，覆盖 Gemini API、SDK 以及模型与智能体交互的各类用法。",
+      "content": "Skills for the Gemini API, SDK and model/agent interactions | Stars: 5937 | Stars today: 265",
+      "stars": "5937"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "danieldaeschle/rusty-teams",
+      "title_zh": "Rusty Teams原生聊天客户端",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "summary": "用 Rust 编写的极速原生 Microsoft Teams 聊天客户端，主打启动快、内存占用低。",
+      "content": "A fast, native Microsoft Teams chat client. | Stars: 3053 | Stars today: 670",
+      "stars": "3053"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "gofiber/fiber",
+      "title_zh": "Fiber高性能Go Web框架",
+      "url": "https://github.com/gofiber/fiber",
+      "summary": "受 Express 启发、用 Go 编写的高性能 Web 框架，API 风格贴近 Express，吞吐与资源占用表现优秀。",
+      "content": "⚡️ Express inspired web framework written in Go | Stars: 40965 | Stars today: 385",
+      "stars": "40965"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "commaai/openpilot",
+      "title_zh": "openpilot机器人自动驾驶系统",
+      "url": "https://github.com/commaai/openpilot",
+      "summary": "面向机器人的操作系统式自动驾驶方案，目前已在 300 多款量产车型上用于升级驾驶辅助系统。",
+      "content": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. | Stars: 65303 | Stars today: 218",
+      "stars": "65303"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "aquasecurity/trivy",
+      "title_zh": "Trivy安全漏洞扫描器",
+      "url": "https://github.com/aquasecurity/trivy",
+      "summary": "用于扫描容器、Kubernetes、代码仓库、云环境与镜像的漏洞、配置错误、密钥泄露与 SBOM 工具。",
+      "content": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more | Stars: 40801 | Stars today: 369",
+      "stars": "40801"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "Zaneris/passenger",
+      "title_zh": "Passenger跨平台C#开发IDE",
+      "url": "https://github.com/Zaneris/passenger",
+      "summary": "面向 Windows、macOS 与 Linux 的免费开源 C#/.NET IDE，支持单步调试、热重载以及 CPU 性能分析。",
+      "content": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use. | Stars: 2150 | Stars today: 386",
+      "stars": "2150"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "BitterSecurity/Decepticon",
+      "title_zh": "Decepticon红队自主攻击智能体",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "summary": "面向红队演练的自主黑客智能体，能够自动规划并执行渗透测试与攻击链流程。",
+      "content": "Autonomous Hacking Agent for Red Team | Stars: 19157 | Stars today: 1,419",
+      "stars": "19157"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "title_zh": "Keycloak认证绕过漏洞可导致账户接管",
+      "url": "https://news.ycombinator.com/item?id=50942394",
+      "summary": "欧盟CERT披露Keycloak身份管理服务器存在认证绕过漏洞，攻击者可在特定条件下接管账户，运维方需尽快核查版本并打补丁。",
+      "content": "HN Score: 234, Comments: 53"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "title_zh": "告别Electron：Rune用原生实现同时支持桌面与网页",
+      "url": "https://news.ycombinator.com/item?id=50936753",
+      "summary": "Rune团队宣布弃用Electron框架改用Rust重写，宣称CPU占用可低至40MB、速度提升最多100倍，安装包体积也缩小约40%。",
+      "content": "HN Score: 771, Comments: 442"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "title_zh": "1Password自动填充泄露姓名邮箱与部分卡号",
+      "url": "https://news.ycombinator.com/item?id=50939439",
+      "summary": "1Password的自动填充功能被发现会向第三方页面泄露用户姓名、邮箱以及部分银行卡号，引发浏览器密码管理器安全讨论。",
+      "content": "HN Score: 277, Comments: 141"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "title_zh": "Magnolia：欧洲运营的免费后量子认证机构",
+      "url": "https://news.ycombinator.com/item?id=50942178",
+      "summary": "由Geomys运营的Magnolia正式上线，是一家免费的公共后量子密码认证权威机构，为抗量子时代证书体系提供替代方案。",
+      "content": "HN Score: 106, Comments: 11"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+      "title_zh": "高压氢化物超导性在冰点附近得到确认",
+      "url": "https://news.ycombinator.com/item?id=50927911",
+      "summary": "《自然》与《科学美国人》报道，科学家确认了高压氢化物在接近冰点条件下的超导现象，为室温超导研究提供了新证据。",
+      "content": "HN Score: 91, Comments: 85"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "Go 1.28 Release Candidate is released",
+      "title_zh": "Go 1.28发布候选版本",
+      "url": "https://news.ycombinator.com/item?id=50938897",
+      "summary": "Go 1.28 RC 已放出，Go 团队社区正在讨论该版本带来的语言与标准库变化以及升级注意事项。",
+      "content": "HN Score: 161, Comments: 68"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Own Your Phone",
+      "title_zh": "夺回你手机的所有权：自建系统被系统性排斥",
+      "url": "https://news.ycombinator.com/item?id=50925154",
+      "summary": "文章指出银行、公共服务与身份认证应用正在系统性排斥非原厂系统，限制用户对自有设备的控制权，引发数字自主权讨论。",
+      "content": "HN Score: 1729, Comments: 497"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "USB Lidar",
+      "title_zh": "USB激光雷达：开源的dToF三维测距外设",
+      "url": "https://news.ycombinator.com/item?id=50937027",
+      "summary": "RemiFM 的 USB-LiDAR-VL53L9 项目把 VL53L9 dToF 三维激光雷达与六轴 IMU 封装成 USB 外设，方便 DIY 机器人与测绘实验。",
+      "content": "HN Score: 178, Comments: 50"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "WebKit Features for Safari 27.3",
+      "title_zh": "Safari 27.3上线：Temporal等Web新特性齐发",
+      "url": "https://news.ycombinator.com/item?id=50938459",
+      "summary": "Safari 27.3 正式发布，支持 JavaScript Temporal、@function 条件判断、CSS 的 attr() 与 random-item() 等多项新特性。",
+      "content": "HN Score: 84, Comments: 59"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "title_zh": "网友把GPT-6.3 Astra玩成了监控神器",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "summary": "有人利用OpenAI的GPT-6.3 Astra搭建出人形监控系统并在网上走红，引发关于模型滥用的广泛讨论。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "title_zh": "Claude Quick Write上线：可在任意应用中语音输入",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "summary": "Anthropic推出Quick Write功能，用户可在其他应用与网站中直接调用Claude进行语音听写输入。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "title_zh": "Signal负责人警告：AI可能在两年内终结私密通讯",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "summary": "Signal联合创始人Meredith Whittaker表示，AI的发展或让端到端加密的私密通讯在两年内走向终结。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "title_zh": "AI代理动用的你的钱，出事该谁负责？目前没人说得清",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "summary": "围绕AI智能体在银行、购物等场景中的责任归属，法律界与从业者仍缺乏明确的追责机制。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "title_zh": "Meta Ray-Ban AI眼镜现可与Muse语音助手对话",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "summary": "Meta的AI智能眼镜新增对Muse助手的语音对话支持，硬件侧的AI交互入口进一步打通。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+      "title_zh": "Anthropic公开数百条AI生成的生物学假说",
+      "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+      "summary": "Anthropic公布了数百条由模型生成的生物学研究假说，展示了AI在科学假设生成方向上的能力。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+      "title_zh": "Physical Intelligence发布新机器人模型π1，任务时长接近7分钟",
+      "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+      "summary": "Physical Intelligence公开新一代机器人模型π1，在连续任务中的可执行时长提升到接近七分钟。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+      "title_zh": "OpenAI的\"动态怪诞机器编程\"让AI实时调整网络攻击",
+      "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+      "summary": "OpenAI提出的Dynamic Weird Machine Programming机制，可让AI在攻击过程中实时调整策略，被视为双用途风险信号。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+      "title_zh": "GPT-6.3 Astra协助清华研究者构建对常用Web与比特币加密的理论攻击",
+      "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+      "summary": "据报道，OpenAI的GPT-6.3 Astra帮助一位清华研究者构造出针对广泛使用的Web与比特币加密方案的理论攻击框架。",
+      "content": ""
+    }
+  ]
+}
