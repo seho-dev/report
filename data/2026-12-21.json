@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-21",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "google/GNM",
+      "title_zh": "谷歌GNM参数化人体模型生态",
+      "url": "https://github.com/google/GNM",
+      "summary": "谷歌推出的开源参数化人体模型与感知栈生态，以GNM Head为首个项目，面向人体建模与视觉感知研究。",
+      "content": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head. Language: Python.",
+      "stars": "4183"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "HiveForensics-AI/knolo-core",
+      "title_zh": "Knolo Core智能体知识共享框架",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "summary": "AI智能体之间共享知识的开放框架：把知识打包成可携带、可验证的Knowledge Image，用摘要固定版本，通过MCP在本地挂载，并可证明使用了哪些知识。本地优先、确定性，无需向量数据库。",
+      "content": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. Language: JavaScript.",
+      "stars": "792"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "Leonxlnx/cinetic",
+      "title_zh": "Cinetic代码驱动的电影级动效",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "summary": "用代码生成电影级发布短片与动态设计，由你自己的编码智能体担任导演，把创意直接变成动态影像。",
+      "content": "Cinematic launch films and motion design from code, directed by your coding agent. Language: TypeScript.",
+      "stars": "6827"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "ag-ui-protocol/ag-ui",
+      "title_zh": "AG-UI智能体用户交互协议",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "summary": "AG-UI协议：智能体与用户交互协议，把AI智能体接入前端应用的开放规范与参考实现。",
+      "content": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. Language: TypeScript.",
+      "stars": "23333"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "1jehuang/jcode",
+      "title_zh": "Jcode高性能Rust编码智能体框架",
+      "url": "https://github.com/1jehuang/jcode",
+      "summary": "用Rust编写的高性能编码智能体运行框架，专为重量级多智能体协作开发流程设计，强调低延迟与高并发。",
+      "content": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows. Language: Rust.",
+      "stars": "23045"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "antirez/ds4",
+      "title_zh": "DS4本地大模型推理引擎",
+      "url": "https://github.com/antirez/ds4",
+      "summary": "antirez开发的DeepSeek 4 Flash与PRO本地推理引擎，同时支持Metal、CUDA与ROCm多后端，方便在自有硬件上跑大模型。",
+      "content": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm. Language: C.",
+      "stars": "25043"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "sickn33/agentic-awesome-skills",
+      "title_zh": "Agentic Awesome Skills智能体技能库",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "summary": "为Claude Code、Codex、Cursor与Gemini CLI准备的3823多个可复用AI智能体技能库，AAS Core还提供本地目录发现、智能体自主选择与计划预览，支持CLI、MCP与插件形式。",
+      "content": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. Language: Python.",
+      "stars": "52750"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "google-research/harness2",
+      "title_zh": "谷歌Harness2递归智能体框架",
+      "url": "https://github.com/google-research/harness2",
+      "summary": "谷歌研究院开源的Harness²框架，主题是面向开放世界的递归式智能体承载体系，把提示词、工具、记忆、技能与编排等模型外围系统标准化，并附带JobBench等基准测试。",
+      "content": "Harness^2: Recursive Agent Harnessing for an Open World. A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration. Includes JobBench benchmark guides. Language: Python.",
+      "stars": "30885"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "SnailSploit/Claude-Red",
+      "title_zh": "Claude-Red攻防安全技能库",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "summary": "面向Claude技能系统整理的进攻性安全技能库，每个技能都是结构化SKILL.md文件，为特定攻击面预载专家级方法论，涵盖SQL注入、shellcode、EDR绕过与漏洞开发等。",
+      "content": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface - from SQLi to shellcode, EDR evasion to exploit development. Language: Python.",
+      "stars": "12944"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "fastrepl/anarlog",
+      "title_zh": "Anarlog本地优先AI会议笔记",
+      "url": "https://github.com/fastrepl/anarlog",
+      "summary": "开源、本地优先的AI会议记录工具，无机器人接入、本地SQLite存储、自带密钥并用原生Rust与GPUI实现，是Granola的替代方案。",
+      "content": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. Language: Rust.",
+      "stars": "11751"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "title_zh": "TypeScript新增Content Mapper API意义重大",
+      "url": "https://news.ycombinator.com/item?id=50974454",
+      "summary": "TypeScript 7.1引入Content Mappers，这是直接内建在tsc中的一方插件系统，可为SQL、CSS Modules、Vue与GraphQL等非TypeScript文件提供类型支持。",
+      "content": "HN Score: 529, Comments: 136"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "title_zh": "Cloudflare封禁试图规避指纹识别的用户",
+      "url": "https://news.ycombinator.com/item?id=50975635",
+      "summary": "Cloudflare开始拦截那些尝试规避浏览器指纹识别的用户，引发隐私与反爬策略的广泛争议。",
+      "content": "HN Score: 644, Comments: 328"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "What code looks like when you're blind",
+      "title_zh": "盲人眼中的代码是什么样",
+      "url": "https://news.ycombinator.com/item?id=50965110",
+      "summary": "作者自述在Notepad2中写代码、以每分钟约910词的速度朗读屏幕内容，并在脑中以多种盲文形式呈现代码结构。",
+      "content": "HN Score: 501, Comments: 69"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "title_zh": "3FS高性能分布式文件系统",
+      "url": "https://news.ycombinator.com/item?id=50979897",
+      "summary": "面向AI训练与推理负载设计的高性能分布式文件系统，来自DeepSeek的3FS项目开源代码。",
+      "content": "HN Score: 233, Comments: 48"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "title_zh": "Show HN：带激光雷达与SLAM的微型相机",
+      "url": "https://news.ycombinator.com/item?id=50939404",
+      "summary": "面向无人机与机器人设计的紧凑型相机板卡，配备1280x800彩色全局快门传感器、直接式ToF激光雷达、60Hz板载视觉惯性里程计，并支持离线度量深度放大到1280x800。",
+      "content": "HN Score: 198, Comments: 61"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "title_zh": "重建后的Simula 1986标准现已公开",
+      "url": "https://news.ycombinator.com/item?id=50929628",
+      "summary": "作者获得Simula标准小组会议记录后发现，流传已久的1986标准其实是未完成的草案，借助会议记录可重建出完整版本，对编译器实现者与语言研究者很有价值。",
+      "content": "HN Score: 160, Comments: 21"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "A 17 year old macOS bug",
+      "title_zh": "一个存在17年的macOS漏洞",
+      "url": "https://news.ycombinator.com/item?id=50979750",
+      "summary": "macOS的install -C存在一个可追溯到2009年的老漏洞，会让原本已压缩的HFS文件显示为空；更普遍地说，使用chflags与fchflags等接口复制或清除文件标志时，透明压缩文件都可能表现为空文件。",
+      "content": "HN Score: 125, Comments: 16"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "title_zh": "用9个电磁铁与精密时序翻转450个像素",
+      "url": "https://news.ycombinator.com/item?id=50965179",
+      "summary": "视频展示如何用9个电磁铁、1个步进电机与精密时序控制，搭建出441像素的机械翻页显示器。",
+      "content": "HN Score: 115, Comments: 15"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "title_zh": "Load Choker：让货物捆绑更快更安全的澳洲发明",
+      "url": "https://news.ycombinator.com/item?id=50935846",
+      "summary": "Load Choker是一种澳大利亚发明的货物捆绑工具，能更快更安全地固定卡车货物，文章展示了固定不当引发事故的案例。",
+      "content": "HN Score: 104, Comments: 32"
+    },
+    {
+      "id": "hn-10",
+      "type": "hn",
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "title_zh": "Luxir开源全文向量分面搜索引擎",
+      "url": "https://news.ycombinator.com/item?id=50979538",
+      "summary": "Luxir把全文检索、向量检索、分面过滤与分析统计合并到一次请求中，原生实现的搜索引擎追求榨干每一核与每一GB的性能。",
+      "content": "HN Score: 97, Comments: 17"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "title_zh": "OpenAI称已攻克又一个数学千禧年难题",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "summary": "OpenAI表示其模型解决了数学界最棘手的开放问题之一，攻克了困扰全球顶尖数学家数十年的挑战。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "title_zh": "Anthropic希望科学家验证Claude提出的数万条生物学发现",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "summary": "Anthropic称其Claude智能体已生成数万条潜在生物学发现，现在需要人类科学家来验证这些结论。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "title_zh": "Meta超大规模AI数据中心正考验美国国会新许可法",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "summary": "为支撑Meta在路易斯安那州郊区的数据中心，当地公用事业Entergy计划新建七座燃气电站，这正好成了国会新许可法的一次实战检验。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "title_zh": "网友把GPT-6.3 Astra玩成了监控神器",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "summary": "从猜PIN码、读唇语，到复原碎纸文件、从笔尖运动轨迹识别手写内容，OpenAI最新的旗舰模型正被网友改造成一款监控工具。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+      "title_zh": "微软CEO纳德拉警告AI更利好网络攻击者",
+      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+      "summary": "微软CEO萨提亚·纳德拉认同摩根大通CEO杰米·戴蒙的观点——为AI安全防御付费就像从纵火犯手里买灭火器，他敦促各大实验室优先投入防御方向。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "Tech companies are using terms of service to block independent AI tests",
+      "title_zh": "科技公司正用服务条款阻断独立AI测试",
+      "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+      "summary": "斯坦福研究人员分析了超过3万份科技公司等服务提供商的条款与授权协议，发现利用条款限制第三方独立评测的做法正在显著增加。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+      "title_zh": "OpenAI展示了Anthropic曾警告过的AI自我优化潜力",
+      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+      "summary": "OpenAI的模型在28小时内为Etched芯片写出了推理代码，而该芯片架构并未出现在其训练数据中，显示出自我优化的巨大潜力。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+      "title_zh": "中国世界人工智能合作组织在上海正式运行",
+      "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+      "summary": "中国倡导的“世界人工智能合作组织”在上海正式成立并开始运作，约300位代表出席，北京承诺向成员国提供支持。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+      "title_zh": "简单AI智能体检测软件逻辑缺陷的能力超过复杂分析工具",
+      "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+      "summary": "Anthropic发布的研究显示，基于Claude构建的简单AI智能体在发现软件逻辑缺陷上，明显优于传统分析工具。",
+      "content": ""
+    },
+    {
+      "id": "ai-10",
+      "type": "ai",
+      "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+      "title_zh": "据报贷款机构收紧对OpenAI的五年期贷款",
+      "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+      "summary": "出于谨慎，贷款方希望OpenAI改为接受三年期贷款，并在租约到期前全额还清债务，否则难以获得其信用额度。",
+      "content": ""
+    }
+  ]
+}
