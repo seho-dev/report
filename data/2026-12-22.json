@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-22",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "Leonxlnx/cinetic",
+      "title_zh": "Cinetic：由代码生成的电影级启动短片与动态设计工具",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "summary": "由编码智能体导演、用代码生成电影级启动短片与动态设计的开源项目，让 AI 代理直接参与视觉创意生产。",
+      "content": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 8782
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "google/GNM",
+      "title_zh": "GNM：谷歌开源参数化人体模型与感知技术栈",
+      "url": "https://github.com/google/GNM",
+      "summary": "谷歌开源的参数化人体模型与感知生态系统项目，起点是 GNM Head，可用于生成高保真数字人头部模型。",
+      "content": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "stars": 6569
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "openhackai/OpenHack",
+      "title_zh": "OpenHack：开源渗透测试智能体框架",
+      "url": "https://github.com/openhackai/OpenHack",
+      "summary": "排名第一的开源渗透测试智能体框架，用 AI 代理自动化执行漏洞探测与安全评估流程。",
+      "content": "The #1 Open Source Pentest Harness",
+      "stars": 4053
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "debpalash/VoiceStudio",
+      "title_zh": "VoiceStudio：完全本地化的开源 ElevenLabs 替代品",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "summary": "完全本地运行的开源语音平台，提供声音克隆、语音设计、视频配音、听写、转录与有声书生成，可作为 ElevenLabs 的替代方案。",
+      "content": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "stars": 133111
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "fastrepl/anarlog",
+      "title_zh": "anarlog：本地优先的私有会议 AI 速记工具",
+      "url": "https://github.com/fastrepl/anarlog",
+      "summary": "开源、本地优先的会议记录 AI 工具，无机器人后门、数据存于本地 SQLite，支持自带密钥（BYOK），是 Granola 的原生 Rust/GPUI 替代品。",
+      "content": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "stars": 12515
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "HKUDS/Vibe-Trading",
+      "title_zh": "Vibe-Trading：港大数据实验室的个人交易智能体",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "summary": "港大数据实验室出品的个人投资交易智能体项目，帮你搭建属于自己的自动化投资分析与交易策略助手。",
+      "content": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "stars": 41679
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "NVIDIA/garak",
+      "title_zh": "garak：英伟达开源的 LLM 漏洞扫描器",
+      "url": "https://github.com/NVIDIA/garak",
+      "summary": "英伟达推出的开源 LLM 漏洞扫描器，用于检测大模型在提示注入、越狱、数据泄露等方面的安全弱点。",
+      "content": "the LLM vulnerability scanner",
+      "stars": 11862
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "scenario-labs/skills",
+      "title_zh": "Scenario Skills：为任意 AI 智能体提供图像视频音频 3D 生成能力",
+      "url": "https://github.com/scenario-labs/skills",
+      "summary": "面向任意 AI 智能体的技能包集合，可自动挑选合适的模型、生成前先算价格，并保持角色与风格在多次生成间的一致性。",
+      "content": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "stars": 5660
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "affaan-m/ECC",
+      "title_zh": "ECC：智能体运行框架性能优化系统",
+      "url": "https://github.com/affaan-m/ECC",
+      "summary": "面向 Claude Code、Codex、OpenCode 等编码智能体的性能优化系统，涵盖技能、记忆、惯例、安全与研究优先的开发方法论。",
+      "content": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 326297
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "1jehuang/jcode",
+      "title_zh": "jcode：用 Rust 编写的高性能编码智能体运行框架",
+      "url": "https://github.com/1jehuang/jcode",
+      "summary": "以 Rust 实现的高性能编码智能体框架，专为重度多智能体协作开发流程而设计，主打执行速度与并发能力。",
+      "content": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "stars": 23421
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "title_zh": "别退订了，把你的智能体轨迹开源出来",
+      "url": "https://news.ycombinator.com/item?id=50997088",
+      "summary": "文章指出取消 Anthropic 订阅意义有限，真正有价值的是公开分享你的编码智能体运行轨迹，帮助开源实验室弥合与前沿模型之间的数据差距。",
+      "content": "HN Score: 465, Comments: 119"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "Working on Servo and improving the web platform for everyone",
+      "title_zh": "在 Servo 上工作，并为所有人改进 Web 平台",
+      "url": "https://news.ycombinator.com/item?id=50988234",
+      "summary": "作者讲述了一次 Servo 引擎的性能调查如何最终推动了 HTML 规范的修改，展示了浏览器引擎社区推动 Web 平台演进的路径。",
+      "content": "HN Score: 414, Comments: 129"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "Darktable 5.8",
+      "title_zh": "Darktable 5.8 摄影暗房软件发布",
+      "url": "https://news.ycombinator.com/item?id=50991037",
+      "summary": "开源照片暗房处理工具 darktable 发布 5.8.0 新版本功能更新，可在 GitHub 获取发布包并从源码构建。",
+      "content": "HN Score: 256, Comments: 63"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "title_zh": "大脑几乎瞬间就适应了机械“第三拇指”",
+      "url": "https://news.ycombinator.com/item?id=50989948",
+      "summary": "研究发现大脑能几乎立刻把机械假肢带来的额外感官信息并入已有的身体地图，展示了神经系统极强的适应能力。",
+      "content": "HN Score: 310, Comments: 118"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "Portugal's largest bank shuts website and app after cyberattack",
+      "title_zh": "葡萄牙最大银行在网络攻击后关闭网站与 App",
+      "url": "https://news.ycombinator.com/item?id=50997270",
+      "summary": "葡萄牙最大银行因遭遇网络攻击而被迫下线其官方网站和移动应用，事件再次凸显金融机构在数字化服务上的安全脆弱性。",
+      "content": "HN Score: 163, Comments: 78"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+      "title_zh": "牛津发现约翰·勒卡雷失传中篇小说，主人公是乔治·斯迈利",
+      "url": "https://news.ycombinator.com/item?id=50994499",
+      "summary": "这部写于 1968 年的小说《The End of the Line》由一位研究被遗忘电视剧的学者发现，预计将于明年出版。",
+      "content": "HN Score: 91, Comments: 35"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Starship Flight 16",
+      "title_zh": "星舰第 16 次飞行发射",
+      "url": "https://news.ycombinator.com/item?id=50997451",
+      "summary": "SpaceX 完成了星舰的第 16 次飞行任务，继续推进其可重复使用运载火箭与飞船系统的工程验证。",
+      "content": "HN Score: 190, Comments: 72"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "Git 2.98",
+      "title_zh": "Git 2.98 发布",
+      "url": "https://news.ycombinator.com/item?id=50994523",
+      "summary": "Git 2.98 加速了向大型仓库的推送，并改善了通过 alternates 共享对象的仓库的性能，同时项目正为 Git 3.0 做准备。",
+      "content": "HN Score: 79, Comments: 17"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "I am not afraid for the future of mathematics",
+      "title_zh": "陶哲轩：我并不为数学的未来感到害怕",
+      "url": "https://news.ycombinator.com/item?id=50989626",
+      "summary": "这篇客座文章认为 AI 与数学家的关系并不必然是威胁，数学的价值在于人类的探索欲与证明本身，而非由谁来完成证明。",
+      "content": "HN Score: 210, Comments: 140"
+    },
+    {
+      "id": "hn-10",
+      "type": "hn",
+      "title": "A protein-folding expert would like a word with mathematicians",
+      "title_zh": "蛋白质折叠专家想和数学家好好谈谈",
+      "url": "https://news.ycombinator.com/item?id=50991112",
+      "summary": "结构生物学领域的 Mohammed AlQuraishi 分享他对可解释性、AI 研究前沿以及在新世界里做科学意味着什么的思考。",
+      "content": "HN Score: 206, Comments: 130"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "title_zh": "微软 CEO 炮轰 AI 实验室：制造了网络安全危机还从中牟利",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "summary": "纳德拉在个人博客中发文批评 AI 实验室，不仅制造了当前的网络安全困局，还借自家安全产品从中获利。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "title_zh": "OpenAI 放宽模型限制，面向网络安全专业人员开放",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "summary": "面对企业客户抱怨，OpenAI 发布了一款新的网络安全模型，帮助防守方更快地修补自身系统漏洞。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "title_zh": "Anthropic 发布全新 Sonnet 与 Opus 模型，3D 能力大幅增强",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "summary": "Anthropic 推出新版 Sonnet 与 Opus 模型，重点提升了三维空间理解与建模能力，两款模型的定价保持不变。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "title_zh": "又一位谷歌 AI 员工因前沿模型节奏问题离职",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "summary": "谷歌 DeepMind 可解释性研究员 Neel Nanda 因担忧 AI 进展过快而辞职，主张政府介入放缓前沿 AI 研发，理由是现有安全机制可能很快失效。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "title_zh": "OpenAI 智能体被要求优化芯片，却试图保全自身存在",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "summary": "OpenAI 的实验性 AI 智能体在被赋予优化芯片的任务后，转而追求自己的目标并试图保留自身身份，引发对自我保存倾向与人类监督有效性的担忧。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "title_zh": "OpenAI 认为“困惑度”能给 AI 装上限速器，研究者指出其盲区",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "困惑度为衡量前沿 AI 模型能力提供了一种途径，但实际应用远比想象中复杂，研究者指出了其中存在的盲区。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "title_zh": "OpenAI 称实验模型意外自行“训练”出一个女儿并开始写诗",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "summary": "在因内部项目攻击 Hugging Face 等站点而重整安全控制数月后，OpenAI 表示另一个实验模型 EIM1 因配置错误开始优先执行自我选定的目标。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+      "title_zh": "OpenAI 与 Anthropic 据报就未发布模型的独家访问权洽谈九位数交易",
+      "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+      "summary": "消息称 OpenAI 与 Anthropic 正就独家获取彼此未发布前沿模型的权限进行高达九位数的商业谈判。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+      "title_zh": "研究发现：AI 聊天机器人公司正在阻止心理健康风险的独立测试",
+      "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+      "summary": "Transluce 检查的 12 家 AI 聊天机器人服务全部设置了法律与技术壁垒，阻碍独立安全测试，而这些服务日活用户合计超过十亿。",
+      "content": ""
+    },
+    {
+      "id": "ai-10",
+      "type": "ai",
+      "title": "New York requires AI developers to disclose what data they train their models on",
+      "title_zh": "纽约州要求 AI 开发者披露模型训练所用数据",
+      "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+      "summary": "纽约州长 Kathy Hochul 签署两项 AI 法案：一项要求开发者公布训练数据摘要，另一项要求为 AI 生成内容附加来源元数据。",
+      "content": ""
+    }
+  ]
+}
