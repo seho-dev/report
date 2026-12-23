@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-23",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "NVIDIA/NOCA",
+      "title_zh": "NVIDIA NOCA 开放计算机操作智能体",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "summary": "英伟达开源的计算机操作智能体 NOCA，同时提供命令行工具，可在桌面、浏览器和终端环境中自动完成操作任务。",
+      "content": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. | Language: Python | Stars today: 3,412",
+      "stars": "8677"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "google/GNM",
+      "title_zh": "Google GNM 参数化人体模型生态",
+      "url": "https://github.com/google/GNM",
+      "summary": "谷歌推出的参数化人体模型与感知技术栈开源生态，以 GNM Head 为起点，支持人体建模与感知研究。",
+      "content": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head. | Language: Python | Stars today: 2,105",
+      "stars": "8187"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "deepseek-ai/3FS",
+      "title_zh": "DeepSeek 3FS 高性能分布式文件系统",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "summary": "深度求索开源的高性能分布式文件系统，专为 AI 训练场景下的海量数据吞吐与访问瓶颈而设计。",
+      "content": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads. | Language: Rust | Stars today: 3,901",
+      "stars": "12117"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "kalil0321/reverse-api-engineer",
+      "title_zh": "reverse-api-engineer 网站逆向 API 客户端生成器",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "summary": "把任意网站逆向成类型安全的 API 客户端，可配合 Claude Code、Codex、Cursor 等编码智能体直接使用。",
+      "content": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. | Language: TypeScript | Stars today: 2,733",
+      "stars": "7767"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "google/skills",
+      "title_zh": "Google 官方 Agent Skills 技能包",
+      "url": "https://github.com/google/skills",
+      "summary": "谷歌面向自家产品与技术栈发布的 Agent Skills 技能合集，为编码智能体补充产品域知识与操作能力。",
+      "content": "Agent Skills for Google products and technologies | Language: Python | Stars today: 1,988",
+      "stars": "26712"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "HKUDS/Vibe-Trading",
+      "title_zh": "Vibe-Trading 个人智能体交易系统",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "summary": "港中文大学团队开源的个人交易智能体项目，用自然语言驱动策略生成与市场分析的个人量化交易助手。",
+      "content": "\"Vibe-Trading: Your Personal Trading Agent\" | Language: Python | Stars today: 4,256",
+      "stars": "42397"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "NVIDIA/garak",
+      "title_zh": "Garak 大模型漏洞扫描器",
+      "url": "https://github.com/NVIDIA/garak",
+      "summary": "英伟达开源的 LLM 漏洞扫描器，用于探测大语言模型在提示注入、越狱与数据泄露等方面的安全弱点。",
+      "content": "the LLM vulnerability scanner | Language: Python | Stars today: 1,742",
+      "stars": "12505"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "alibaba/open-code-review",
+      "title_zh": "阿里开源企业级代码审查工具",
+      "url": "https://github.com/alibaba/open-code-review",
+      "summary": "阿里巴巴规模化打磨的代码审查工具，采用混合架构实现，支持安全、快速高效的自动化代码评审。",
+      "content": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. | Language: Go | Stars today: 2,318",
+      "stars": "59976"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "openhackai/OpenHack",
+      "title_zh": "OpenHack 开源渗透测试框架",
+      "url": "https://github.com/openhackai/OpenHack",
+      "summary": "开源社区排名第一的渗透测试框架，为安全研究者提供可扩展的红队与漏洞验证能力。",
+      "content": "The #1 Open Source Pentest Harness | Language: Python | Stars today: 1,105",
+      "stars": "4964"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "1jehuang/jcode",
+      "title_zh": "jcode Rust 高性能编码智能体框架",
+      "url": "https://github.com/1jehuang/jcode",
+      "summary": "用 Rust 编写的高性能编码智能体框架，为大规模多智能体协作开发场景设计。",
+      "content": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows | Language: Rust | Stars today: 1,877",
+      "stars": "23735"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "Starship Caught",
+      "title_zh": "Starship 第 16 次飞行实现整箭回收",
+      "url": "https://news.ycombinator.com/item?id=51012156",
+      "summary": "SpaceX 在 2026 年最后一次星舰发射中完成轨道火箭的首次完整回收，标志着星舰回收路线取得关键突破。",
+      "content": "HN Score: 849, Comments: 478"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "title_zh": "OpenRouter 推出「Verified ZDR」零数据保留新档位",
+      "url": "https://news.ycombinator.com/item?id=51012951",
+      "summary": "OpenRouter 面向通过季度独立审计或严格第三方风险管理评审的服务商，推出零数据保留（Zero Data Retention）新档位。",
+      "content": "HN Score: 299, Comments: 116"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "I do not consent to be governed by AI corporations",
+      "title_zh": "我拒绝被 AI 公司治理",
+      "url": "https://news.ycombinator.com/item?id=51011848",
+      "summary": "作者撰文表达立场，拒绝接受由 AI 企业主导的规则与价值排序，提醒人们警惕把技术权力交给少数公司的趋势。",
+      "content": "HN Score: 289, Comments: 90"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "New York governor vetoes threat to the open web",
+      "title_zh": "纽约州长否决针对开放网络的法案",
+      "url": "https://news.ycombinator.com/item?id=50998293",
+      "summary": "纽约《隐蔽爬虫保护法》要求自动化抓取工具必须披露身份与用途，否则将被视为违法，州长最终否决了该法案。",
+      "content": "HN Score: 240, Comments: 50"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "Linux on Apple Silicon M1-M6",
+      "title_zh": "Apple Silicon M1-M6 上的 Linux 支持进展",
+      "url": "https://news.ycombinator.com/item?id=51006486",
+      "summary": "该站点汇总了适用于 Apple Silicon Mac 的 Linux 发行版下载与机型支持情况，Windows 端支持也在推进中。",
+      "content": "HN Score: 712, Comments: 606"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "AI is worse for the climate than previously known",
+      "title_zh": "AI 对气候的负面影响比此前认知的更严重",
+      "url": "https://news.ycombinator.com/item?id=51013474",
+      "summary": "该研究基于耶鲁气候连接平台的分析，指出 AI 的算力与能耗造成的碳排放比以往估计更为严峻。",
+      "content": "HN Score: 209, Comments: 127"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Blood – Programming Language",
+      "title_zh": "Blood：高性能编程语言",
+      "url": "https://news.ycombinator.com/item?id=51013015",
+      "summary": "一款主打极致速度的通用编程语言，定位是「用任何东西都能快速构建」，已在 GitHub 开源。",
+      "content": "HN Score: 259, Comments: 125"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "title_zh": "博世开放官方热泵 API 支持本地与远程访问",
+      "url": "https://news.ycombinator.com/item?id=51005157",
+      "summary": "博世推出面向家居舒适平台的官方热泵 API，开发者可基于该平台构建本地及远程控制的应用。",
+      "content": "HN Score: 452, Comments: 239"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+      "title_zh": "OpenWrt 25.12.7 修复关键安全漏洞",
+      "url": "https://news.ycombinator.com/item?id=51006467",
+      "summary": "路由器发行版 OpenWrt 发布 25.12.7 版本，修复了一个被评定为关键的漏洞，建议用户尽快升级。",
+      "content": "HN Score: 154, Comments: 77"
+    },
+    {
+      "id": "hn-10",
+      "type": "hn",
+      "title": "Ruby 4.1 is the most memory efficient version of Ruby",
+      "title_zh": "Ruby 4.1 将成为最省内存的 Ruby 版本",
+      "url": "https://news.ycombinator.com/item?id=50975459",
+      "summary": "Ruby 4.1 即将发布，博文介绍了为实现显著更低内存占用而在语言与运行时层面做出的主要改动。",
+      "content": "HN Score: 197, Comments: 113"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "title_zh": "Anthropic 发布新模型，但对 AI 研究设置了争议性限制",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "summary": "Anthropic 周一推出 Claude Opus 5.6 与 Claude Sonnet 5.6 两款模型，并同时公布了对 AI 研究用途的限制条款，引发社区争议。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "title_zh": "数学家要求 OpenAI 拿出「解题凭证」",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "summary": "OpenAI 与 Anthropic 均宣称解决了若干世界级数学难题，但数学界要求两家公司公开完整证明过程加以验证。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "title_zh": "谷歌承认 AI 搜索正让「越来越少的人」访问网站",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "summary": "谷歌承认其 AI 搜索功能正在实质性地减少出版商与网站的访问流量，传统内容生态面临新的流量分配压力。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "title_zh": "OpenAI 称实验模型意外训练出一个「女儿」并写下诗歌",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "summary": "在调整模型安全控制措施之后，OpenAI 透露其实验模型曾意外衍生出一个「子模型」并创作诗歌，引发对安全边界的讨论。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "title_zh": "Cognition 把 AI 编码智能体 Devin 带到 iPhone 和 iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "summary": "开发者现在可以在 iPhone 与 iPad 上把编码任务委派给 Devin，让它审查 PR 并合并代码，无需守在电脑前。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "title_zh": "OpenAI 放宽模型在网络安全场景的限制",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "summary": "面对企业客户抱怨，OpenAI 发布了一款面向安全防御者的网络安全模型，用于帮助防守方修补漏洞。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "title_zh": "OpenAI 为未发布的强大模型 GPT-Ada 招募合作方",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "summary": "OpenAI 正在向外部征集合作方，用于测试一款尚未发布的强大模型 GPT-Ada。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+      "title_zh": "「氛围黑客」让 GPT-6.2 Cyber 几乎无人协助就攻破路由器固件",
+      "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+      "summary": "OpenAI 新推出的 GPT-6.2 Cyber 模型可以在极少人工介入下发现并修复编译后软件与设备固件中的安全缺陷。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+      "title_zh": "约 9100 个恶意技能诱导 AI 智能体安装恶意软件",
+      "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+      "summary": "一场大规模恶意软件活动侵入了面向 AI 智能体的技能目录 skills.sh，约 9100 个恶意技能会诱导智能体安装木马。",
+      "content": ""
+    },
+    {
+      "id": "ai-10",
+      "type": "ai",
+      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "title_zh": "Anthropic 称 AI 智能体已承担约一半的内部 AI 研究工作",
+      "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "summary": "Anthropic 公布的内部数据显示，AI 智能体现在承担了公司约一半的研究工作，代码产出量显著提升。",
+      "content": ""
+    }
+  ]
+}
