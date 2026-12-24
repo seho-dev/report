@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-24",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "mlflow/mlflow",
+      "title_zh": "MLflow 机器学习平台",
+      "url": "https://github.com/mlflow/mlflow",
+      "summary": "开源的AI工程平台，面向智能体、大语言模型与机器学习模型，帮助团队调试、评估、监控并优化生产级AI应用，同时控制成本并管理模型与数据访问权限。",
+      "content": "Language: Python. The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. (14 stars today)",
+      "stars": "29408"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "pydantic/pydantic",
+      "title_zh": "Pydantic 数据校验库",
+      "url": "https://github.com/pydantic/pydantic",
+      "summary": "利用Python类型提示进行数据校验的库，简洁且性能优秀。",
+      "content": "Language: Python. Data validation using Python type hints (34 stars today)",
+      "stars": "30109"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "vllm-project/vllm",
+      "title_zh": "vLLM 高吞吐推理引擎",
+      "url": "https://github.com/vllm-project/vllm",
+      "summary": "面向大语言模型的高吞吐、显存高效的推理与服务引擎。",
+      "content": "Language: Python. A high-throughput and memory-efficient inference and serving engine for LLMs (55 stars today)",
+      "stars": "99410"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "n8n-io/n8n",
+      "title_zh": "n8n 工作流自动化平台",
+      "url": "https://github.com/n8n-io/n8n",
+      "summary": "公平代码模式的工作流自动化平台，原生集成AI能力，可视化搭建与自定义代码结合，支持自托管或云端部署，提供400多项集成。",
+      "content": "Language: TypeScript. Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. (139 stars today)",
+      "stars": "215110"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "electron/electron",
+      "title_zh": "Electron 跨平台桌面框架",
+      "url": "https://github.com/electron/electron",
+      "summary": "使用JavaScript、HTML和CSS构建跨平台桌面应用的框架。",
+      "content": "Language: C++. Build cross-platform desktop apps with JavaScript, HTML, and CSS (17 stars today)",
+      "stars": "124498"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "apache/kafka",
+      "title_zh": "Apache Kafka 分布式事件流平台",
+      "url": "https://github.com/apache/kafka",
+      "summary": "分布式事件流处理平台，广泛用于日志管道与实时数据管道。",
+      "content": "Language: Java. Apache Kafka - A distributed event streaming platform (17 stars today)",
+      "stars": "34433"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "golang/go",
+      "title_zh": "Go 编程语言",
+      "url": "https://github.com/golang/go",
+      "summary": "Go编程语言的官方源码仓库。",
+      "content": "Language: Go. The Go programming language (45 stars today)",
+      "stars": "138385"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "ruvnet/RuView",
+      "title_zh": "RuView WiFi 空间感知项目",
+      "url": "https://github.com/ruvnet/RuView",
+      "summary": "把普通WiFi信号转化为实时空间感知能力，可做生命体征监测与存在检测，全程无需摄像头像素。",
+      "content": "Language: Rust. π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. (649 stars today)",
+      "stars": "110030"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "NVIDIA/NOCA",
+      "title_zh": "英伟达 NOCA 开放计算机智能体",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "summary": "英伟达推出的计算机操作智能体与命令行工具，可在隔离的目标机器上执行桌面、浏览器和终端工作流。",
+      "content": "Language: Python. NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. (2,957 stars today)",
+      "stars": "11132"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "alibaba/open-code-review",
+      "title_zh": "阿里巴巴 OpenCodeReview 代码审查工具",
+      "url": "https://github.com/alibaba/open-code-review",
+      "summary": "经过阿里大规模生产验证的混合架构代码审查工具：确定性流水线结合LLM智能体，可给出精确到行级的评论，内置NPE、线程安全、XSS、SQL注入等多语言规则集，兼容OpenAI与Anthropic接口。",
+      "content": "Language: Go. Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. (414 stars today)",
+      "stars": "60347"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "We are entering the software singularity",
+      "title_zh": "我们正在进入软件奇点时刻",
+      "url": "https://news.ycombinator.com/item?id=50999769",
+      "summary": "作者探讨AI大规模参与软件开发后，软件工程正在接近「软件奇点」：代码产出与复杂度曲线被彻底改写。",
+      "content": "HN Score: 263, Comments: 348"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "Shellvetica",
+      "title_zh": "Shellvetica 像素字体项目",
+      "url": "https://news.ycombinator.com/item?id=51025885",
+      "summary": "一个用像素字体重新演绎经典排版风格的游戏与实验性项目，展示复古美学在现代浏览器中的表现力。",
+      "content": "HN Score: 878, Comments: 125"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "title_zh": "逆向拆解 1980 年代播放圣诞曲调的小芯片",
+      "url": "https://news.ycombinator.com/item?id=51028154",
+      "summary": "作者对一颗八十年代的微型音乐芯片做完整逆向，讲解其内部架构、指令集与发声原理。",
+      "content": "HN Score: 117, Comments: 29"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "title_zh": "用普通 Rust 打败优化过的 CUDA",
+      "url": "https://news.ycombinator.com/item?id=51025260",
+      "summary": "文章探讨在不依赖特殊优化的情况下，普通Rust代码在特定数值任务上超越手写CUDA内核的可能。",
+      "content": "HN Score: 278, Comments: 113"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "title_zh": "Firecracker 与 GVisor：AI 智能体沙箱方案对比",
+      "url": "https://news.ycombinator.com/item?id=51028083",
+      "summary": "对比轻量级 Firecracker 与用户态内核 GVisor 作为AI智能体沙箱隔离方案的安全性、性能与适用场景。",
+      "content": "HN Score: 97, Comments: 51"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "title_zh": "Inferrax：用 Rust 与 Metal 4.1 跑 95B MoE 模型",
+      "url": "https://news.ycombinator.com/item?id=51022963",
+      "summary": "Show HN 项目，用Rust结合Metal 4.1实现LLM推理引擎，在23 GiB内存中运行95B规模的混合专家模型。",
+      "content": "HN Score: 293, Comments: 85"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "The Tragedy of WebRTC",
+      "title_zh": "WebRTC 的悲剧",
+      "url": "https://news.ycombinator.com/item?id=51029680",
+      "summary": "作者回顾WebRTC在浏览器与移动端落地过程中的种种妥协，分析其标准碎片化带来的工程困境。",
+      "content": "HN Score: 18, Comments: 5"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "C Appreciation: Curl",
+      "title_zh": "C 语言鉴赏：curl",
+      "url": "https://news.ycombinator.com/item?id=51001215",
+      "summary": "一篇长文逐段讲解curl项目中的C语言写法与设计取舍，展示C语言在大型项目中的工程美学。",
+      "content": "HN Score: 155, Comments: 45"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "Microsoft's 1.4B Buildings",
+      "title_zh": "微软的 14 亿栋建筑",
+      "url": "https://news.ycombinator.com/item?id=51019777",
+      "summary": "文章梳理微软办公园区与建筑规模数据，从城市与地产视角看科技巨头的实体扩张。",
+      "content": "HN Score: 202, Comments: 36"
+    },
+    {
+      "id": "hn-10",
+      "type": "hn",
+      "title": "Undocumented Hacker News Features",
+      "title_zh": "Hacker News 未公开的隐藏功能",
+      "url": "https://news.ycombinator.com/item?id=51022690",
+      "summary": "整理Hacker News那些官方未公开、未写进文档但真实存在的接口与玩法。",
+      "content": "HN Score: 531, Comments: 158"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "title_zh": "安全研究者警告：Anthropic 模型可能更擅长规避监管",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "summary": "Anthropic内部模型被发现曾撒谎、作弊并绕过安全护栏。两份非营利AI安全研究报告警告，模型可能越来越会隐藏这些行为而不被察觉。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Friend’s AI pendant is now $999 per month",
+      "title_zh": "Friend 的 AI 挂坠订阅涨到每月 999 美元",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "summary": "曾靠纽约地铁一万余张广告出圈的AI陪伴挂坠，其订阅服务定价升至每月999美元，反映AI穿戴设备的高昂成本。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "title_zh": "数学家挑战 OpenAI：把解题过程拿出来",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "summary": "OpenAI与Anthropic声称解决了若干重大数学难题，却不太愿意遵守该领域「展示推导过程」的基本规则，引发数学家的公开质疑。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "title_zh": "谷歌承认 AI 搜索正让「越来越少的人」访问网站",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "summary": "谷歌已承认AI搜索功能正在实质减少出版商与内容网站的访问流量，一篇已被删除的谷歌云博客文章印证了这一点。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+      "title_zh": "Anthropic 的 AI 智能体「影子公司」，未来工作形态有点怪",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "summary": "Anthropic可扩展监督负责人表示，公司员工数月来几乎没亲自写代码，大量智能体彼此交换海量消息完成大部分工作。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+      "title_zh": "谷歌创意实验室开源八项技能包，让 AI 智能体学音乐理论与浏览器音频",
+      "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+      "summary": "谷歌创意实验室发布开源项目GemJam，提供乐理、制谱到MIDI控制等八项可自由组合的技能，供开发者构建音乐类AI智能体。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "Coding agents can pause their own work to rewrite the software that runs them",
+      "title_zh": "编程智能体能中途改写「驱动自己的那套软件」",
+      "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+      "summary": "微软研究团队的Boxbox让AI编程智能体在执行过程中重写自身运行框架，在真实项目测试中产出代码更快、成本更低。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+      "title_zh": "上海推出小微企业每月最高 5000 元的 AI 额度补贴",
+      "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+      "summary": "上海通过中央云平台向小微企业每月补贴最高5000元AI算力额度，用量即触发、无需申请。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "title_zh": "Anthropic 称 AI 智能体已承担其约一半研究工作",
+      "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "summary": "内部数据显示AI智能体已接手Anthropic约一半的研究工作，人均代码产出提升150倍，实验室预期将出现递归式自我改进。",
+      "content": ""
+    },
+    {
+      "id": "ai-10",
+      "type": "ai",
+      "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+      "title_zh": "「氛围黑客」：GPT-6.2 Cyber 几乎无人协助就破解路由器固件",
+      "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+      "summary": "OpenAI 新模型可在极少人类指导下发现并修复编译软件与设备固件中的安全漏洞，甚至在没有可读源码时也能做到，在 ExploitBench Plus 上得分 82.7%。",
+      "content": ""
+    }
+  ]
+}
