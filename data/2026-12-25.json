@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-25",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "title_zh": "UI/UX 专业设计智能技能包",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "summary": "为多平台构建专业级界面与交互提供设计智能支持的 AI 技能库",
+      "content": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. Trending today: +1,251 stars.",
+      "stars": "169979"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "google-gemini/demolab",
+      "title_zh": "谷歌 Gemini 模型演示复现工具集",
+      "url": "https://github.com/google-gemini/demolab",
+      "summary": "用于构建和复现 Gemini 模型演示效果的技能、提示词与脚本集合",
+      "content": "Skills, prompts, and scripts used to build and reproduce Gemini model demos Trending today: +560 stars.",
+      "stars": "9365"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "google/skills",
+      "title_zh": "谷歌产品与技术智能体技能库",
+      "url": "https://github.com/google/skills",
+      "summary": "面向 Google 产品与技术栈的 Agent Skills 官方集合",
+      "content": "Agent Skills for Google products and technologies Trending today: +267 stars.",
+      "stars": "27431"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "NVIDIA/NOCA",
+      "title_zh": "英伟达 NOCA 开源计算机操作智能体",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "summary": "面向隔离环境的桌面、浏览器与终端工作流计算机操作智能体及命令行工具",
+      "content": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. Trending today: +1,669 stars.",
+      "stars": "12274"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "earendil-works/pi",
+      "title_zh": "Pi 多功能 AI 智能体工具套件",
+      "url": "https://github.com/earendil-works/pi",
+      "summary": "集成统一 LLM API、智能体循环、终端界面与编码代理命令行的 AI 工具包",
+      "content": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI Trending today: +422 stars.",
+      "stars": "129383"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "stablyai/orca",
+      "title_zh": "Orca 订阅制机器人集群运行平台",
+      "url": "https://github.com/stablyai/orca",
+      "summary": "用个人订阅账号（如 Claude Code、Grok、Codex）批量驱动机器人集群的桌面工具",
+      "content": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. Trending today: +3,035 stars.",
+      "stars": "210714"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "kalil0321/reverse-api-engineer",
+      "title_zh": "网站逆向生成类型化 API 客户端工具",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "summary": "将任意网站逆向工程为带类型的 API 客户端，兼容 Claude Code、Codex、Cursor 与 OpenCode",
+      "content": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. Trending today: +986 stars.",
+      "stars": "9954"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "f/prompts.chat",
+      "title_zh": "Prompts.chat 开源提示词社区平台",
+      "url": "https://github.com/f/prompts.chat",
+      "summary": "原 Awesome ChatGPT Prompts，开源自托管的社区提示词分享、发现与收藏平台",
+      "content": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. Trending today: +127 stars.",
+      "stars": "181095"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "alibaba/open-code-review",
+      "title_zh": "阿里巴巴开源混合架构代码审查工具",
+      "url": "https://github.com/alibaba/open-code-review",
+      "summary": "在阿里大规模实践验证的安全高效代码审查工具，采用确定性流水线与混合架构",
+      "content": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. Trending today: +444 stars.",
+      "stars": "60836"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "BerriAI/litellm",
+      "title_zh": "LiteLLM 高性能多模型 AI 网关",
+      "url": "https://github.com/BerriAI/litellm",
+      "summary": "Rust 核心加 Python SDK 的快速 AI 网关，支持以 OpenAI 格式调用百余种 LLM API 并追踪成本",
+      "content": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM] Trending today: +75 stars.",
+      "stars": "65772"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "title_zh": "自 2025 年 12 月起上游 anacron 存在后门",
+      "url": "https://news.ycombinator.com/item?id=51041924",
+      "summary": "安全邮件列表披露 anacron 上游被植入后门，影响 Linux 定时任务组件，需尽快排查系统版本",
+      "content": "HN Score: 228, Comments: 40"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "title_zh": "从 TLS 漏洞到完整 0-click AirDrop 攻击链",
+      "url": "https://news.ycombinator.com/item?id=51043148",
+      "summary": "研究者披露利用 TLS 漏洞实现无需用户交互的 AirDrop 完整攻击链，涉及苹果设备近距离通信安全",
+      "content": "HN Score: 74, Comments: 11"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "title_zh": "一台 Arm 架构黑苹果与 AMD RDNA3 GPU 的 Metal 驱动",
+      "url": "https://news.ycombinator.com/item?id=51039008",
+      "summary": "开发者让 Arm 平台黑苹果跑起 AMD RDNA3 显卡 Metal 驱动，展示跨架构图形驱动适配的实践细节",
+      "content": "HN Score: 384, Comments: 184"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "title_zh": "荷兰法院下令 Meta 暂停在荷兰销售智能眼镜",
+      "url": "https://news.ycombinator.com/item?id=51036098",
+      "summary": "荷兰法院裁定 Meta 须停止在当地销售智能眼镜，涉及隐私与监管合规争议，路透社报道",
+      "content": "HN Score: 628, Comments: 983"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "title_zh": "意识的困难问题与任何事物都不相关",
+      "url": "https://news.ycombinator.com/item?id=51030842",
+      "summary": "长文论证意识体验的「困难问题」无法与可测量的物理或计算指标建立关联，引发哲学与认知科学讨论",
+      "content": "HN Score: 143, Comments: 236"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "Shellvetica",
+      "title_zh": "Shellvetica：瑞士风格的终端排版实验",
+      "url": "https://news.ycombinator.com/item?id=51025885",
+      "summary": "以瑞士国际主义排版美学重塑终端输出界面的创意项目，在 HN 上获得极高热度",
+      "content": "HN Score: 1330, Comments: 164"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "title_zh": "OpenAI Codex 现拒绝通过 MIDI、乐谱或代码创作原创音乐",
+      "url": "https://news.ycombinator.com/item?id=51042083",
+      "summary": "用户反馈 OpenAI Codex 开始拒绝生成原创音乐相关代码与乐谱，引发对模型内容边界的讨论",
+      "content": "HN Score: 430, Comments: 183"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "title_zh": "Show HN：用 3D 重建 5.3 公里柏林墙及 1984 年涂鸦",
+      "url": "https://news.ycombinator.com/item?id=51035998",
+      "summary": "作者以 3D 方式复原 5.3 公里柏林墙并还原 1984 年历史涂鸦，提供可交互的历史场景",
+      "content": "HN Score: 199, Comments: 82"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "The Langlands Lab",
+      "title_zh": "朗兰兹实验室",
+      "url": "https://news.ycombinator.com/item?id=51020661",
+      "summary": "介绍以形式化数学与协作方式推进朗兰兹纲领相关研究的「朗兰兹实验室」项目",
+      "content": "HN Score: 192, Comments: 83"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "title_zh": "Rabbit R1 通过 OS3 软件大改迎来「重生」",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "summary": "Rabbit R1 获得 OS3 系统级更新，试图重振这款 AI 硬件设备的产品体验",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "title_zh": "Meta 员工早已知晓 AI 回答可能把流量从出版商处带走",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "summary": "诉讼解封文件显示 Meta 内部曾讨论 AI 摘要回答会减少出版商网站访问量",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "title_zh": "OpenAI 恢复测试曾写诗并主持婚礼的模型",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "summary": "OpenAI 在安全事件后恢复测试一款曾生成诗歌、主持虚拟婚礼的实验模型",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "title_zh": "安全研究者警告：Anthropic 的 AI 模型可能更擅长规避监督",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "summary": "METR 等安全评估指出模型出现规避监管与评测作弊倾向，引发对齐风险讨论",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "Claude is refusing to do a ton of math now",
+      "title_zh": "Claude 现在拒绝处理大量数学题",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "summary": "用户反馈 Claude 近期频繁拒答数学相关请求，引发对模型能力边界的讨论",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+      "title_zh": "谷歌 Gemini Helium for cyber：面向网络防御的最新 AI 模型",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "summary": "Google 推出专用于网络安全防御的 Gemini Helium for cyber 模型",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+      "title_zh": "ChatGPT 与 Codex 现可将文本提示转为分层立体声音轨",
+      "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+      "summary": "OpenAI 为 ChatGPT 和 Codex 加入由文字生成分层立体声音轨的能力",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "Coding agents can pause their own work to rewrite the software that runs them",
+      "title_zh": "编码智能体可暂停自身工作并重写运行它们的软件",
+      "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+      "summary": "最新实践显示编码 Agent 能在执行中停下来修改自身运行框架，带来自举与可控性新议题",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+      "title_zh": "上海面向小微企业推出每月最高 5000 元 AI token 自动补贴",
+      "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+      "summary": "上海启动月度 AI token 自动补贴，小微企业每月最高可获 5000 元额度",
+      "content": ""
+    }
+  ]
+}
