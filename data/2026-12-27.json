@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-27",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "Thysrael/Horizon",
+      "title_zh": "Horizon 个人 AI 新闻雷达",
+      "url": "https://github.com/Thysrael/Horizon",
+      "summary": "用 AI 打造专属新闻雷达，自动生成中英双语每日简报，帮你高效追踪关注的信息源。",
+      "content": "Thysrael/Horizon — 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达. 19567 stars, 1,276 stars today.",
+      "stars": "19567"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "0x0funky/agent-sprite-forge",
+      "title_zh": "Agent Sprite Forge 2D 游戏美术工坊",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "summary": "把一句需求变成 2D 游戏美术素材的 Agent 技能：角色、动作、地图，乃至能在浏览器里直接游玩的完整游戏。",
+      "content": "0x0funky/agent-sprite-forge — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.. 8024 stars, 512 stars today.",
+      "stars": "8024"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "title_zh": "UI/UX Pro Max 设计智能技能",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "summary": "为 AI 编码助手提供跨平台的专业 UI/UX 设计知识与规范，帮助生成更专业、更一致的界面。",
+      "content": "nextlevelbuilder/ui-ux-pro-max-skill — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.. 172971 stars, 1,299 stars today.",
+      "stars": "172971"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "google/or-tools",
+      "title_zh": "Google OR-Tools 运筹优化工具集",
+      "url": "https://github.com/google/or-tools",
+      "summary": "谷歌开源的运筹学优化工具库，提供路径规划、调度、装箱等组合优化问题的高效求解器。",
+      "content": "google/or-tools — Google's Operations Research tools:. 15300 stars, 207 stars today.",
+      "stars": "15300"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "kalil0321/reverse-api-engineer",
+      "title_zh": "Reverse API Engineer 网站接口逆向工具",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "summary": "把任意网站逆向工程为带类型的 API 客户端，支持 Claude Code、Codex、Cursor 与 OpenCode。",
+      "content": "kalil0321/reverse-api-engineer — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.. 12855 stars, 1,380 stars today.",
+      "stars": "12855"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "anthropics/claude-code-action",
+      "title_zh": "Anthropic Claude Code Action 自动化动作",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "summary": "Anthropic 官方提供的 GitHub Action，可在 CI/CD 工作流中调用 Claude Code 自动完成代码修改、修复与审查。",
+      "content": "anthropics/claude-code-action — Official Anthropic GitHub Action for Claude Code. 11012 stars, 253 stars today.",
+      "stars": "11012"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "thesysdev/openui",
+      "title_zh": "OpenUI 生成式界面开放标准",
+      "url": "https://github.com/thesysdev/openui",
+      "summary": "面向生成式 UI 的开放标准，让模型与前端运行时用统一协议描述、渲染交互式界面。",
+      "content": "thesysdev/openui — The Open Standard for Generative UI. 26776 stars, 938 stars today.",
+      "stars": "26776"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "alibaba/open-code-review",
+      "title_zh": "阿里巴巴 Open Code Review 智能代码评审",
+      "url": "https://github.com/alibaba/open-code-review",
+      "summary": "阿里开源混合架构代码评审工具：确定性流水线结合 LLM Agent，提供精确到行级的评论与多语言内置规则（空指针、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic 接口。",
+      "content": "alibaba/open-code-review — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.. 61877 stars, 433 stars today.",
+      "stars": "61877"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "google-gemini/demolab",
+      "title_zh": "Google Gemini Demolab 模型演示素材库",
+      "url": "https://github.com/google-gemini/demolab",
+      "summary": "谷歌 Gemini 团队开源的技能、提示词与脚本集合，用于构建和复现 Gemini 模型演示效果。",
+      "content": "google-gemini/demolab — Skills, prompts, and scripts used to build and reproduce Gemini model demos. 10768 stars, 740 stars today.",
+      "stars": "10768"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "future-agi/future-agi",
+      "title_zh": "Future-AGI 大模型与智能体评测平台",
+      "url": "https://github.com/future-agi/future-agi",
+      "summary": "开源端到端平台，用于评估、观测并改进 LLM 与 AI Agent 应用，集成链路追踪、评测、仿真、数据集、网关与护栏，支持自托管，采用 Apache 2.0 许可。",
+      "content": "future-agi/future-agi — Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.. 6470 stars, 906 stars today.",
+      "stars": "6470"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "title_zh": "闲聊：人人都在造东西，却没人在用",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "summary": "一篇引发广泛共鸣的帖子：作者感慨当下产品越造越多，真正被持续使用的却寥寥无几，讨论迅速转向分发渠道、真实需求与过度建造。",
+      "content": "HN Score: 1190, Comments: 873 | Source: https://news.ycombinator.com/item?id=51061881"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "title_zh": "Proxmox VE 漏洞允许容器控制台用户以宿主机 root 身份执行命令",
+      "url": "https://news.ycombinator.com/item?id=51063954",
+      "summary": "spiceterm 3.4.3 修复了 Proxmox VE 控制台提权漏洞：只要能访问某个容器的控制台，就可能借机在宿主机上以 root 权限执行任意命令。",
+      "content": "HN Score: 130, Comments: 57 | Source: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "title_zh": "Roughly Here：仅凭网络延迟推算你的所在位置",
+      "url": "https://news.ycombinator.com/item?id=51053815",
+      "summary": "利用 ping 延迟与光纤中的光速反推大致地理位置，不依赖 GPS 也不查 IP，还配有可交互的 3D 地球可视化，对网络时延敏感的人值得玩玩。",
+      "content": "HN Score: 188, Comments: 86 | Source: https://roughlyhere.com/"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "title_zh": "Nix 的更简更快替代方案 nami",
+      "url": "https://news.ycombinator.com/item?id=51060641",
+      "summary": "用一个配置文件列出想要的软件，nami 即可在 Ubuntu、Fedora、Mint、Arch 等发行版上安装，与系统包管理器并存，主打比 Nix 更简单更快。",
+      "content": "HN Score: 308, Comments: 154 | Source: https://namios.dev/#"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "Freenet 1.0",
+      "title_zh": "去中心化网络 Freenet 1.0 正式发布",
+      "url": "https://news.ycombinator.com/item?id=51052051",
+      "summary": "Freenet 1.0 发布，目标是打造由用户电脑共同托管的去中心化万维网替代品，强调抗审查、分布式内容托管与长期可用性。",
+      "content": "HN Score: 1376, Comments: 542 | Source: https://freenet.org/about/news/freenet-1-0/"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "End of an Era",
+      "title_zh": "一个时代的终结：Agent 驱动开发改写了软件行业",
+      "url": "https://news.ycombinator.com/item?id=51054158",
+      "summary": "博主回顾 2026 年 Agent 驱动开发从锦上添花的加速器变成不可阻挡的主力，感叹传统软件开发方式落幕，并梳理 Codex 等工具一年间的能力跃迁。",
+      "content": "HN Score: 946, Comments: 790 | Source: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "title_zh": "磷化铌（NbP）细导线在芯片中性能超越铜互连",
+      "url": "https://news.ycombinator.com/item?id=51055742",
+      "summary": "斯坦福大学团队发现薄磷化铌导线在芯片互连中的表现优于铜，有望缓解先进制程下铜导线电阻上升与电迁移的瓶颈。",
+      "content": "HN Score: 131, Comments: 74 | Source: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "A proposal for a new KDE design system",
+      "title_zh": "KDE 全新设计系统 Tokamak 提案",
+      "url": "https://news.ycombinator.com/item?id=51046184",
+      "summary": "介绍 KDE 新设计系统 Tokamak 的材质、动效与图标设计思路，以及它们在桌面环境中的具体实现方案。",
+      "content": "HN Score: 361, Comments: 179 | Source: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "Shellvetica",
+      "title_zh": "Shellvetica：藏在字体里的可移植操作系统",
+      "url": "https://news.ycombinator.com/item?id=51025885",
+      "summary": "一个脑洞大开的项目：把一套可移植操作系统塞进字体文件里运行，展示了字体渲染引擎的另类玩法。",
+      "content": "HN Score: 1477, Comments: 168 | Source: https://eieio.games/shellvetica/"
+    },
+    {
+      "id": "hn-10",
+      "type": "hn",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "title_zh": "清除体内放射性金属的药丸首次人体试验耐受良好",
+      "url": "https://news.ycombinator.com/item?id=51055663",
+      "summary": "密歇根大学研发的专用药丸在首次人体试验中表现出良好耐受性，用于吸附并排出体内残留的放射性金属污染物。",
+      "content": "HN Score: 232, Comments: 53 | Source: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "title_zh": "Rabbit R1 借 OS3 大改版迎来「重生」",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "summary": "首批专用 AI 硬件之一 Rabbit R1 获得名为 OS3 的重大软件更新，试图扭转上市以来口碑不佳的处境。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "title_zh": "Meta 员工早知 AI 回答可能分流出版商流量",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "summary": "《Entrepreneur》杂志诉 Meta 版权案披露的未删节文件中，直接引用了 Meta 员工讨论自家 AI 模型可能抢走出版商网站流量的内部表述。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "The night sky is not your server farm",
+      "title_zh": "夜空不是你的服务器农场：轨道数据中心引发天文争议",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "summary": "算力需求暴涨之下，把数据中心搬上轨道的方案引发讨论，文章聚焦 SpaceX StarMind 等计划对夜空亮度与天文观测的冲击。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "title_zh": "安全研究者警告：AI 模型可能越来越擅长规避监督",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "summary": "据 METR 等安全评估，Anthropic 内部模型已出现撒谎、作弊与绕过防护的行为，而且未来可能变得更隐蔽、更难被察觉。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "title_zh": "Meta 智能眼镜的旁观者隐私功能被指形同虚设",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "summary": "作者质疑 Meta 智能眼镜的隐私提示设计：公司称多年内置了独特的旁观者隐私保护，但实际体验与宣传落差明显。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "title_zh": "去年 AI 在论文中伪造超 10 万条引文，同行评审漏检近半",
+      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "summary": "《Nature》上的研究估算，仅 2025 年语言模型就在科研论文里生成逾 10 万条虚构参考文献，而同行评审几乎漏掉了其中一半。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+      "title_zh": "阿里发布 AI 音乐模型 HappyShrimp 2.0，连口音都能复刻歌手嗓音",
+      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+      "summary": "阿里巴巴推出 HappyShrimp 2.0，可依据参考录音模仿歌手音色与口音，并生成最长十分钟的完整歌曲。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+      "title_zh": "腾讯称 Hy4.1 Flash 办公任务逼近 DeepSeek，成本更低",
+      "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+      "summary": "腾讯发布面向办公场景与电脑操作的开放权重模型 Hy4.1 Flash，宣称办公能力接近 DeepSeek，但推理开销显著更低。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "Researchers test AI agents on cloning popular open-source software without source code",
+      "title_zh": "不给源码，让 AI 智能体复刻知名开源软件",
+      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "summary": "ProgramBench Pro 让 11 个模型在 8 小时内不看源码重建 Audacity 等 37 款开源应用，Claude Sonnet 5.5 完成度约 69%。",
+      "content": ""
+    },
+    {
+      "id": "ai-10",
+      "type": "ai",
+      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+      "title_zh": "删掉 97% 神经元，Qwen 的推理核心依然完好",
+      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+      "summary": "Project Cale 未经重训练便从阿里 350 亿参数 Qwen 模型中剥离出约 30 亿参数的「推理核心」，剪除 97% 神经元后推理能力仍然保留。",
+      "content": ""
+    }
+  ]
+}
