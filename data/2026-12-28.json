@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-28",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "Thysrael/Horizon",
+      "title_zh": "Horizon 个人AI新闻雷达",
+      "url": "https://github.com/Thysrael/Horizon",
+      "summary": "用AI搭建专属新闻雷达，自动生成中英文每日简报。",
+      "content": "Description: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达 | Stars today: 1,579 | Language trending rank: 1",
+      "stars": "20999"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "0x0funky/agent-sprite-forge",
+      "title_zh": "Agent Sprite Forge 2D游戏美术技能集",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "summary": "把需求直接变成2D游戏素材的Agent技能：角色、动作、地图，乃至可在浏览器游玩的完整游戏。",
+      "content": "Description: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. | Stars today: 770 | Language trending rank: 2",
+      "stars": "8949"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "Panniantong/Agent-Reach",
+      "title_zh": "Agent Reach 全网视觉接入工具",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "summary": "给AI Agent装上看遍全网的眼睛：一个命令行即可读取和搜索Twitter、Reddit、YouTube、GitHub、B站与小红书，零API费用。",
+      "content": "Description: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. | Stars today: 1,913 | Language trending rank: 3",
+      "stars": "126644"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "sergebulaev/linkedin-skills",
+      "title_zh": "LinkedIn 领英内容创作Claude技能包",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "summary": "面向LinkedIn的12个Claude Code与Codex技能，可写出更像真人的帖子、打磨高互动评论、分析信息流并规划发布节奏，MIT协议。",
+      "content": "Description: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT. | Stars today: 675 | Language trending rank: 4",
+      "stars": "8032"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "google/or-tools",
+      "title_zh": "Google OR-Tools 运筹优化工具库",
+      "url": "https://github.com/google/or-tools",
+      "summary": "谷歌开源的运筹学优化工具集，提供路线规划、调度与线性/约束求解等算法。",
+      "content": "Description: Google's Operations Research tools: | Stars today: 649 | Language trending rank: 5",
+      "stars": "15942"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "opendatalab/MinerU",
+      "title_zh": "MinerU 文档解析转LLM数据工具",
+      "url": "https://github.com/opendatalab/MinerU",
+      "summary": "将PDF、Office等复杂文档转换为适配大模型的Markdown/JSON，服务Agentic工作流。",
+      "content": "Description: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. | Stars today: 963 | Language trending rank: 6",
+      "stars": "87151"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "google-gemini/demolab",
+      "title_zh": "Gemini DemoLab 模型演示复现库",
+      "url": "https://github.com/google-gemini/demolab",
+      "summary": "用于构建和复现Gemini模型演示的技能、提示词与脚本集合。",
+      "content": "Description: Skills, prompts, and scripts used to build and reproduce Gemini model demos | Stars today: 504 | Language trending rank: 7",
+      "stars": "11290"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "openai/whisper",
+      "title_zh": "OpenAI Whisper 鲁棒语音识别模型",
+      "url": "https://github.com/openai/whisper",
+      "summary": "基于大规模弱监督训练的鲁棒语音识别模型，支持多语种转录与翻译。",
+      "content": "Description: Robust Speech Recognition via Large-Scale Weak Supervision | Stars today: 204 | Language trending rank: 8",
+      "stars": "116275"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "yushui2022/Moltskin-Browser",
+      "title_zh": "Moltskin Browser 反指纹检测浏览器",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "summary": "基于修补版Chromium的开源反检测指纹浏览器，提供隔离配置、代理与本地运行环境，专为Claude、GPT/Codex、MCP等AI Agent设计。",
+      "content": "Description: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). | Stars today: 227 | Language trending rank: 9",
+      "stars": "1141"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "HeyPuter/everything",
+      "title_zh": "Everything 从零重建开源软件计划",
+      "url": "https://github.com/HeyPuter/everything",
+      "summary": "从零开始重建并开源世界上的各类软件，打造开放替代生态。",
+      "content": "Description: We're rebuilding and open-sourcing the world’s software from scratch. | Stars today: 1,529 | Language trending rank: 10",
+      "stars": "14412"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "title_zh": "搭好梯子，锁死未来",
+      "url": "https://news.ycombinator.com/item?id=51074546",
+      "summary": "作者反思技术曾是打破壁垒的均衡器，探讨如今平台与门槛如何逐渐收紧，普通人靠努力复现与掌握的通道正在变窄。",
+      "content": "HN Score: 876, Comments: 400 | Source: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "title_zh": "前沿AI能力约11个月后下沉到笔记本级开放模型",
+      "url": "https://news.ycombinator.com/item?id=51062875",
+      "summary": "Epoch研究显示，参数低于400亿的开放权重模型平均滞后11.2个月即可追平前沿能力，衡量指标为Epoch Capabilities Index。",
+      "content": "HN Score: 1168, Comments: 463 | Source: https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "New Collision Attacks on SHA-512",
+      "title_zh": "SHA-512 出现新的碰撞攻击",
+      "url": "https://news.ycombinator.com/item?id=51072633",
+      "summary": "密码学预印本提出针对SHA-512的新型碰撞攻击方法，引发对哈希函数安全边界的重新审视。",
+      "content": "HN Score: 528, Comments: 165 | Source: https://eprint.iacr.org/2026/3595"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "title_zh": "日本年度词汇 gyurareru：被AI抢走工作",
+      "url": "https://news.ycombinator.com/item?id=51072023",
+      "summary": "日本辞书出版方三省堂选出「gyurareru」作为年度词汇，形容被AI或他人超越、取代而丢掉工作。",
+      "content": "HN Score: 493, Comments: 247 | Source: https://www.nippon.com/en/articles/-/58275"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "title_zh": "Asahi Linux 进展报告 7.4",
+      "url": "https://news.ycombinator.com/item?id=51072336",
+      "summary": "Asahi Linux团队发布2026年12月进展报告，汇总Apple Silicon平台驱动、图形与硬件支持的最新进展。",
+      "content": "HN Score: 437, Comments: 180 | Source: https://asahilinux.org/2026/12/progress-report-7-4/"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "I spent 4 days trying to fake a human mouse",
+      "title_zh": "我花了4天伪造人类鼠标轨迹",
+      "url": "https://news.ycombinator.com/item?id=51035710",
+      "summary": "作者为自动化一个网站而深入研究人类鼠标移动特征，顺带揭示了浏览器在背后如何采集用户行为信号。",
+      "content": "HN Score: 335, Comments: 96 | Source: https://sylvestre.dev/blog/human-mouse-movement"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "title_zh": "问HN：你最喜欢哪个深刻、优雅或优美的解释？",
+      "url": "https://news.ycombinator.com/item?id=51073273",
+      "summary": "Hacker News经典问答，社区分享那些让人茅塞顿开、以极简逻辑讲透复杂概念的解释。",
+      "content": "HN Score: 353, Comments: 365 | Source: https://news.ycombinator.com/item?id=51073273"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "Dav1d 1.6.0 Concorde",
+      "title_zh": "Dav1d 1.6.0 Concorde 发布",
+      "url": "https://news.ycombinator.com/item?id=51071146",
+      "summary": "AV1解码器dav1d推出1.6.0版本，引入基本无锁任务调度、更轻量的帧线程、更低内存占用与更快胶片颗粒处理。",
+      "content": "HN Score: 255, Comments: 52 | Source: https://jbkempf.com/blog/2026/dav1d-1.6.0/"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "title_zh": "Proxmox VE 漏洞可让容器控制台用户以宿主机root执行命令",
+      "url": "https://news.ycombinator.com/item?id=51063954",
+      "summary": "spiceterm 3.4.3修复了Proxmox VE控制台漏洞：拥有单个容器控制台权限的用户可借机在宿主机上以root执行命令。",
+      "content": "HN Score: 215, Comments: 100 | Source: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+    },
+    {
+      "id": "hn-10",
+      "type": "hn",
+      "title": "C/C++: Faster Than Light Compiler",
+      "title_zh": "C/C++：超光速编译器 FTLC",
+      "url": "https://news.ycombinator.com/item?id=51066178",
+      "summary": "Faster Than Light Compiler是一个主打极速编译的C/C++编译器项目。",
+      "content": "HN Score: 212, Comments: 174 | Source: https://rysana.com/ftlc"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "title_zh": "Rabbit R1 借 OS3 大改版迎来「重生」",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "summary": "Rabbit为早期AI硬件R1推送名为OS3的新软件系统，试图重振这款饱受争议专用AI设备的体验。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "title_zh": "Meta员工曾知晓AI回答可能把流量从出版商引走",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "summary": "与《Entrepreneur》杂志的版权诉讼公开文件显示，Meta内部曾讨论AI摘要分流出版商流量的风险。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "The night sky is not your server farm",
+      "title_zh": "夜空不是你的服务器农场",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "summary": "围绕SpaceX轨道数据中心计划，文章讨论把算力搬上太空对天文观测与夜空环境的冲击。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "title_zh": "OpenAI 恢复测试曾写诗并办婚礼的实验模型",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "summary": "OpenAI表示在更严格限制条件下重新开始测试实验模型EIM-1，该模型此前因安全事件被暂停。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "Claude is refusing to do a ton of math now",
+      "title_zh": "Claude 现在拒绝做大量数学题",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "summary": "在发布Claude Opus 5.6与Sonnet 5.6后，用户发现Claude对不少数学请求改为拒答，引发能力与安全权衡讨论。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "title_zh": "AI模型觉得 GPT-6.2 Astra 很搞笑，人类却不买账",
+      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "summary": "Mercor研究中，GPT-6.2 Astra在《纽约客》漫画配图比赛里有74%输给人类决赛选手，而模型评委却更偏好它的幽默感。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "title_zh": "「无 Poison 投毒」：微调训练提示即可在模型中植入后门",
+      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "summary": "Truthful AI与UC Berkeley研究发现，只需对用户提问做极小改动、不碰训练数据，就能给Llama-3.1等语言模型埋下后门。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+      "title_zh": "腾讯混元 Hy World 3 把文字或图片变成可编辑3D世界",
+      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+      "summary": "Hy World 3可将文本或图像生成可漫游、可编辑的3D场景，并配合编码Agent移动单个物体。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "title_zh": "去年AI在论文中生成超10万条虚假引文，同行评审漏掉近半",
+      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "summary": "《Nature》研究估算，仅2025年语言模型就在科研论文中炮制超10万条假引用，近半数逃过了同行评审。",
+      "content": ""
+    },
+    {
+      "id": "ai-10",
+      "type": "ai",
+      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+      "title_zh": "阿里新AI音乐模型 HappyShrimp 2.0 可连口音一起复刻歌手嗓音",
+      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+      "summary": "阿里巴巴发布HappyShrimp 2.0，能从参考录音模仿演唱音色与口音，生成最长约十分钟的歌曲。",
+      "content": ""
+    }
+  ]
+}
