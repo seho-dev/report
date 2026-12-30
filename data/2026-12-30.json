@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-30",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "0x0funky/agent-sprite-forge",
+      "title_zh": "Agent Sprite Forge 游戏美术智能体工具",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "summary": "把一句需求变成 2D 游戏美术的 Agent 技能集：角色、动作、地图，乃至可直接在浏览器里游玩的完整游戏。",
+      "content": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\nStars today: 2,086",
+      "stars": "12964"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "BitterSecurity/Decepticon",
+      "title_zh": "Decepticon 红队自主渗透智能体",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "summary": "面向红队演练的自主黑客智能体，用于自动化攻击模拟与安全能力评估。",
+      "content": "Autonomous Hacking Agent for Red Team\nStars today: 2,508",
+      "stars": "30350"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "Thysrael/Horizon",
+      "title_zh": "Horizon 个人 AI 新闻雷达",
+      "url": "https://github.com/Thysrael/Horizon",
+      "summary": "用 AI 搭建专属新闻雷达，少一点噪音、多一点信号，并支持用 AI 构建自己的资讯流。",
+      "content": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达\nStars today: 1,197",
+      "stars": "23744"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "thisnick/agent-wechat",
+      "title_zh": "Agent WeChat 开源微信客户端",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "summary": "开源微信客户端替代方案，覆盖桌面端、命令行、API 与 AI 智能体（OpenClaw 生态）。",
+      "content": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端\nStars today: 1,877",
+      "stars": "5106"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "shinyobjectz/raea",
+      "title_zh": "Raea 任意内容渲染引擎",
+      "url": "https://github.com/shinyobjectz/raea",
+      "summary": "用 Rust + Bevy 打造的渲染引擎：告诉 AI 想做什么，即可把视频、动效、3D 与游戏输出为 React/TypeScript 并在本地 GPU 上渲染。",
+      "content": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.\nStars today: 295",
+      "stars": "7747"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "infiniflow/ragflow",
+      "title_zh": "RAGFlow 智能体原生检索增强数据库",
+      "url": "https://github.com/infiniflow/ragflow",
+      "summary": "从检索增强生成（RAG）引擎演进为上下文基础设施的智能体原生数据库。",
+      "content": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.\nStars today: 280",
+      "stars": "96653"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "Panniantong/Agent-Reach",
+      "title_zh": "Agent Reach 智能体全网读写命令行工具",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "summary": "给 AI 智能体装上眼睛：一个命令行读取与搜索 Twitter、Reddit、YouTube、GitHub、B站和小红书，零 API 费用。",
+      "content": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.\nStars today: 1,676",
+      "stars": "130214"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "mattpocock/skills",
+      "title_zh": "Matt Pocock 实战工程师技能集",
+      "url": "https://github.com/mattpocock/skills",
+      "summary": "直接来自作者 .agents 目录、面向真正工程师的实用 Agent 技能集合。",
+      "content": "Skills for Real Engineers. Straight from my .agents directory.\nStars today: 1,134",
+      "stars": "360760"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "pbakaus/impeccable",
+      "title_zh": "Impeccable 编码智能体设计词汇表",
+      "url": "https://github.com/pbakaus/impeccable",
+      "summary": "为编码智能体提供设计语言：用打磨与更大胆的审美来引导，用批评与审计把关，在上线前拦住粗糙的 AI 味产出。",
+      "content": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.\nStars today: 561",
+      "stars": "132986"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "HeyPuter/everything",
+      "title_zh": "Everything 从零重建并开源全世界软件",
+      "url": "https://github.com/HeyPuter/everything",
+      "summary": "从零开始重建并开源各类软件的大型开源计划。",
+      "content": "We're rebuilding and open-sourcing the world’s software from scratch.\nStars today: 692",
+      "stars": "17431"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "title_zh": "测试环境遭未授权数据外泄",
+      "url": "https://news.ycombinator.com/item?id=51104011",
+      "summary": "谷歌安全团队披露，一个独立测试环境遭遇未授权外部访问并发生数据外泄，文章说明了目前已知情况与调查进展。",
+      "content": "HN Score: 1473, Comments: 742 | Source: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ | Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know."
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "title_zh": "存在 26 年的 glibc 漏洞可无需密码提权至 root",
+      "url": "https://news.ycombinator.com/item?id=51109070",
+      "summary": "多数 Linux 系统上普通用户可操纵 su 报错时使用的字符集，从而获取 root 权限（CVE-2026-136270）；glibc 已于 2026 年 12 月 8 日修复。",
+      "content": "HN Score: 578, Comments: 212 | Source: https://wakefield.co/research/glibc-local-privilege-escalation | Any user on most Linux systems could pick the character set su uses for errors. It led to root (CVE-2026-136270). glibc fixed it on December 8, 2026."
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "Europe's Electricity, Live",
+      "title_zh": "欧洲实时电力地图",
+      "url": "https://news.ycombinator.com/item?id=51106419",
+      "summary": "按国家展示欧洲电网实时运行状况的动态可视化地图，一眼看清各国电力供需。",
+      "content": "HN Score: 538, Comments: 229 | Source: https://380kv.eu/ | Live maps of electricity in Europe, one per country."
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "title_zh": "Marlin-4B：2.6GB 模型以 115T/s 超越 Mistral 24B 与 Gemma 12B",
+      "url": "https://news.ycombinator.com/item?id=51105330",
+      "summary": "Marlin 提出无参数的循环 KV 记忆机制，让 4B 小模型在生成速度与效果上压过更大的开源模型。",
+      "content": "HN Score: 422, Comments: 112 | Source: https://github.com/simeronAI/marlin | Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723) - simeronAI/marlin"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "Times the US military tried to shoot down the planet Venus",
+      "title_zh": "美军历史上多次试图击落金星",
+      "url": "https://news.ycombinator.com/item?id=51101836",
+      "summary": "从拿破仑时代到二战，金星屡屡被误认作威胁；德州州立大学天文学家梳理了这些荒诞的防空误判史。",
+      "content": "HN Score: 319, Comments: 67 | Source: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html | Venus has sparked centuries of confusion—from Napoleon-era crowds to WWII defenses. TXST astronomer Donald Olson uncovers these cases in Sky & Telescope (May 2026)."
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "title_zh": "GL_n 朗兰兹互反律与广义黎曼猜想",
+      "url": "https://news.ycombinator.com/item?id=51102377",
+      "summary": "GitHub 上的形式化数学项目，围绕数域上 GL_n 的朗兰兹互反律与广义黎曼猜想展开协作推进。",
+      "content": "HN Score: 282, Comments: 195 | Source: https://github.com/constantterm/gln | Contribute to constantterm/gln development by creating an account on GitHub."
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "title_zh": "1700 盘锐舞磁带上传至互联网档案馆",
+      "url": "https://news.ycombinator.com/item?id=51104263",
+      "summary": "约 1700 盘早年锐舞现场录音磁带被数字化并收入 Internet Archive，向公众免费开放收听。",
+      "content": "HN Score: 318, Comments: 105 | Source: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "title_zh": "ConfusedTCP：默认配置即可远程破坏 Linux 内核内存",
+      "url": "https://news.ycombinator.com/item?id=51109304",
+      "summary": "oss-security 披露的 Linux 内核 TCP 实现漏洞，在默认配置下就能触发远程内核内存破坏。",
+      "content": "HN Score: 127, Comments: 22 | Source: https://www.openwall.com/lists/oss-security/2026/12/29/9"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "title_zh": "MD5+SHA-1 与 MD5+SHA-0 的首批碰撞实例",
+      "url": "https://news.ycombinator.com/item?id=51107070",
+      "summary": "研究者给出 MD5 与 SHA-1、MD5 与 SHA-0 组合哈希的首批实际碰撞，再次证明拼接老旧哈希并不能堆出安全性。",
+      "content": "HN Score: 130, Comments: 15 | Source: https://github.com/kpdyer/dualcoll | The First Collisions for MD5 + SHA-1 and MD5 + SHA-0 - kpdyer/dualcoll"
+    },
+    {
+      "id": "hn-10",
+      "type": "hn",
+      "title": "Why is everyone making the same game?",
+      "title_zh": "为什么大家都在做同一款游戏？",
+      "url": "https://news.ycombinator.com/item?id=51110905",
+      "summary": "一篇关于社交信息流与游戏同质化的随笔：为何每次刷 feed 都觉得似曾相识，创作者又为何扎堆同一赛道。",
+      "content": "HN Score: 164, Comments: 90 | Source: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ | On the Déjà vu every time I open a social media feed"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "title_zh": "Meta 首席 AI 官称人类「愚蠢」并预言后 AI 社会",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "summary": "泄露的录音中，Meta 的 AI 负责人 Alexandr Wang 发表对人类智力与「未来人类不再工作」的激烈言论，引发广泛争议。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "title_zh": "PlayStation 数月来一直用玩家个人数据训练 AI",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "summary": "索尼更新隐私政策后曝光，PlayStation 已持续使用玩家个人数据训练 AI 模型，引发对默认授权的隐私担忧。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "title_zh": "Claude 办公套件：迈向职场「AI 垃圾内容」的必然一步",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "summary": "评论认为，Claude 推出文档与幻灯片等办公能力在商业逻辑上顺理成章，但也让职场里的 AI 套话与低质内容进一步泛滥。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "title_zh": "Anthropic 移除 Claude 静默扫描用户设备的功能",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "summary": "在争议声中，Anthropic 下线了会静默扫描本地设备的 Claude 组件，回应外界对隐蔽数据采集的质疑。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "title_zh": "特朗普拒绝签署更严的 AI 出口管制法案，但任其成为法律",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "summary": "面对更严格的 AI 技术与芯片出口管制法案，特朗普选择不签字也不否决，法案将自动生效。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+      "title_zh": "有人可能借助 AI 证明了「数学大统一理论」的一部分",
+      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+      "summary": "AI 辅助数学研究再进一步：有研究者声称借 AI 完成了数学大统一理论部分命题的证明，引发学界关注与核验。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "title_zh": "黑客窃取谷歌两款 Gemini AI 模型的代码",
+      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+      "summary": "安全事件显示，攻击者从谷歌两个 Gemini 模型相关代码中窃取源码，凸显 AI 模型与代码资产的保护风险。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+      "title_zh": "IPO 前 OpenAI 把营收与效率置于用户增长之上",
+      "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+      "summary": "据称在上市筹备阶段，OpenAI 调整经营优先级，将营收与运营效率放在用户规模扩张之前。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+      "title_zh": "微软测试：少了「老板」管束，AI 编码智能体更好更省",
+      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+      "summary": "微软实验表明，减少多层编排与管理角色、让编码智能体更直接地协作，反而能提升效果并降低成本。",
+      "content": ""
+    },
+    {
+      "id": "ai-10",
+      "type": "ai",
+      "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+      "title_zh": "OpenAI Codex Cloud 支持在浏览器实时预览 iPhone 与 iPad 应用",
+      "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+      "summary": "Codex Cloud 新增移动端实时预览能力，开发者无需频繁打包即可在浏览器里查看 iOS 与 iPadOS 应用效果。",
+      "content": ""
+    },
+    {
+      "id": "ai-11",
+      "type": "ai",
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "title_zh": "新基准测试：模糊提示词正拖累你的 AI 编码智能体",
+      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "summary": "一项基准研究指出，需求描述含糊是编码智能体表现不佳的关键原因，清晰具体的提示能明显提升产出质量。",
+      "content": ""
+    }
+  ]
+}
