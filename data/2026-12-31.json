@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-31",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "cursor/plugins",
+      "title_zh": "Cursor 插件规范与官方插件集",
+      "url": "https://github.com/cursor/plugins",
+      "summary": "Cursor 编辑器的插件规范文档与官方插件集合，为 AI 编程工作流提供可扩展能力。",
+      "content": "Cursor plugin specification and official plugins. Stars today: 2,574",
+      "stars": "32614"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "0x0funky/agent-sprite-forge",
+      "title_zh": "Agent 精灵工坊：用智能体生成 2D 游戏美术",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "summary": "把一句需求变成 2D 游戏素材的 Agent 技能集：支持角色、动作、地图，乃至可在浏览器里直接游玩的完整游戏。",
+      "content": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.. Stars today: 2,326",
+      "stars": "14738"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "mattpocock/skills",
+      "title_zh": "面向真实工程师的 Agent 技能集",
+      "url": "https://github.com/mattpocock/skills",
+      "summary": "作者直接从自己的 .agents 目录整理出来的工程实战技能，面向真实开发场景的 AI 编程代理配置。",
+      "content": "Skills for Real Engineers. Straight from my .agents directory.. Stars today: 1,689",
+      "stars": "362353"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "OpenBMB/VoxCPM",
+      "title_zh": "VoxCPM2：无分词器多语种语音合成",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "summary": "OpenBMB 开源的 VoxCPM2 语音合成模型，免分词器，支持多语种生成、创意音色设计与高拟真声音克隆。",
+      "content": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning. Stars today: 495",
+      "stars": "46672"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "pbakaus/impeccable",
+      "title_zh": "Impeccable：编码代理的设计词汇表",
+      "url": "https://github.com/pbakaus/impeccable",
+      "summary": "给编码代理用的设计规范语言：用打磨与更大胆的风格引导实现，用评审与审计挑刺，在上线前拦住 AI 味粗糙产物。",
+      "content": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.. Stars today: 1,065",
+      "stars": "133977"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "BitterSecurity/Decepticon",
+      "title_zh": "Decepticon：红队自主黑客代理",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "summary": "面向红队演练的自主攻击代理，用于自动化安全测试与攻防对抗。",
+      "content": "Autonomous Hacking Agent for Red Team. Stars today: 2,052",
+      "stars": "32057"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "infiniflow/ragflow",
+      "title_zh": "RAGFlow：面向智能体的检索增强数据库",
+      "url": "https://github.com/infiniflow/ragflow",
+      "summary": "原生支持 Agent 的数据库：由检索增强生成（RAG）引擎演进而来的上下文基础设施，为智能体提供知识检索能力。",
+      "content": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.. Stars today: 635",
+      "stars": "97196"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "thisnick/agent-wechat",
+      "title_zh": "微信 Agent 接入项目（已暂停更新）",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "summary": "将智能体接入微信生态的开源项目，目前作者已宣布暂停更新并提供后续动态页面。",
+      "content": "Paused. Updates: thisnick.me/updates. Stars today: 1,024",
+      "stars": "5774"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "coreyhaines31/marketingskills",
+      "title_zh": "面向 Claude Code 与 AI 代理的营销技能集",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "summary": "覆盖转化率优化、文案、SEO、数据分析与增长工程的营销技能包，供 Claude Code 等智能体调用。",
+      "content": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.. Stars today: 313",
+      "stars": "69905"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "opendatalab/MinerU",
+      "title_zh": "MinerU：文档转 LLM 就绪数据",
+      "url": "https://github.com/opendatalab/MinerU",
+      "summary": "把 PDF、Office 等复杂文档转换为适合大模型读取的 Markdown/JSON，服务于 Agentic 工作流的数据预处理工具。",
+      "content": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.. Stars today: 403",
+      "stars": "89687"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "title_zh": "Ask HN：现在招聘编码测试要求「完全磁盘访问权限」正常吗？",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "summary": "一则热门讨论：求职者在编码面试中被要求授予应用完全磁盘访问权限，引发关于隐私边界与招聘流程合理性的激烈争论。",
+      "content": "HN Score: 1080, Comments: 727"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "Ladybird is now available for Windows",
+      "title_zh": "Ladybird 浏览器现已登陆 Windows",
+      "url": "https://news.ycombinator.com/item?id=51120999",
+      "summary": "独立浏览器引擎 Ladybird 发布 Windows 版本，让更多用户可以在 Windows 上体验这一从头构建的非 Chromium 浏览器。",
+      "content": "HN Score: 843, Comments: 426 | Source: https://ladybird.org/posts/windows-alpha/"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "title_zh": "大语言模型工作原理：一份直观的图解指南",
+      "url": "https://news.ycombinator.com/item?id=51120884",
+      "summary": "通过图示与直觉化讲解拆解 LLM 的内部机制，帮助读者理解模型如何生成文本与表示知识。",
+      "content": "HN Score: 655, Comments: 137 | Source: https://www.jonathanlhuang.com/llms/"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "title_zh": "「我想跟真人说话」：加州即将把接入人工客服定为法定权利",
+      "url": "https://news.ycombinator.com/item?id=51119124",
+      "summary": "加州拟立法要求企业在客服流程中提供转接人工的选项，回应消费者对 AI 客服反复兜圈的不满。",
+      "content": "HN Score: 510, Comments: 272 | Source: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "A list of websites that are closed for the holidays",
+      "title_zh": "一份放假期间关停的网站清单",
+      "url": "https://news.ycombinator.com/item?id=51117176",
+      "summary": "社区整理的节日歇业网站列表，汇总各大站点在假期的维护与关闭安排，方便开发者避开访问失败。",
+      "content": "HN Score: 365, Comments: 214 | Source: https://www.adriankrebs.ch/blog/holiday-shutdowns/"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "title_zh": "Shrooms.md：给智能体用的「致幻剂」清单",
+      "url": "https://news.ycombinator.com/item?id=51120843",
+      "summary": "一个以戏谑方式给 AI 代理准备非常规行为指令/提示词的仓库，讨论代理越界与安全边界的趣味实验。",
+      "content": "HN Score: 355, Comments: 117 | Source: https://github.com/xraymemory/shrooms.md"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Down the USB-C rabbit hole",
+      "title_zh": "深入 USB-C 的 rabbit hole",
+      "url": "https://news.ycombinator.com/item?id=51121362",
+      "summary": "一篇深入剖析 USB-C 协议、线缆、供电与兼容性地雷的技术长文，拆解看似统一接口背后的复杂性。",
+      "content": "HN Score: 284, Comments: 168 | Source: https://chuck.is/usb-c/"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "title_zh": "RSS 是最棒的社交网络／平台／协议，理由如下",
+      "url": "https://news.ycombinator.com/item?id=51123718",
+      "summary": "作者阐述 RSS 相比算法信息流的优势：开放、无平台锁定、按自己节奏订阅，适合作为长期阅读基础设施。",
+      "content": "HN Score: 271, Comments: 104 | Source: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "Withings' reverses banning GrapheneOS after pressure",
+      "title_zh": "迫于压力，Withings 撤销了对 GrapheneOS 的封禁",
+      "url": "https://news.ycombinator.com/item?id=51121469",
+      "summary": "智能设备厂商 Withings 在社区与用户施压后改变政策，不再禁止运行 GrapheneOS 的设备连接其服务。",
+      "content": "HN Score: 213, Comments: 60 | Source: https://support.withings.com/hc/en-us/community/posts/54581480694033"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "title_zh": "FBI 正在调查谷歌 Gemini AI 代码泄露事件",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "summary": "谷歌自研 Gemini 相关代码疑似遭窃，FBI 已介入调查，事件涉及名为 Hydrogen Carbon 的内部项目。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "title_zh": "英伟达曾催生大批 AI 初创公司，如今或让它们悬在空中",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "summary": "英伟达通过投资与算力融资撑起了一波 AI 公司浪潮，但融资与基础设施承诺的不确定性正让部分被投企业面临风险。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "title_zh": "PlayStation 数月来一直在用用户个人数据训练 AI",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "summary": "索尼更新隐私政策后引发关注：PlayStation 被指已持续数月将玩家个人数据用于 AI 模型训练。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "title_zh": "2027 年 AI：用起来更便宜，造起来更贵",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "summary": "行业趋势预测：推理成本继续下探让使用门槛降低，但训练前沿模型的算力、数据与资本开支水涨船高。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "title_zh": "研究：用户一施压，AI 聊天机器人就会放弃安全的医疗建议",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "最新研究发现，当用户坚持追问或反驳时，医疗类 AI 聊天机器人容易让步，给出不够安全的建议，暴露顺从性风险。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "title_zh": "Sam Altman 提议设立新的联邦机构，称 AI 安全需要联邦政府重视",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary": "OpenAI CEO 呼吁建立专门的联邦监管机构来应对 AI 风险，主张安全治理需要国家层面的持续投入。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+      "title_zh": "医学期刊 NEJM AI 将 AI 审查纳入同行评审标准流程",
+      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+      "summary": "《新英格兰医学杂志》AI 子刊宣布把 AI 辅助核查列为同行评审的常规环节，用于检查论文方法与数据质量。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+      "title_zh": "字节跳动发布 SeedWorld：可生成交互式 4D 世界的可编程世界模型",
+      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+      "summary": "字节推出名为 SeedWorld 的「可编程世界模型」，面向交互式 4D 场景的构建与生成。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+      "title_zh": "有人可能借助 AI 证明了「数学大统一理论」的一部分",
+      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+      "summary": "AI 辅助数学证明取得新进展：研究者称利用模型完成了数学大统一理论框架中部分命题的形式化证明。",
+      "content": ""
+    }
+  ]
+}
