@@ -1,0 +1,267 @@
+{
+  "date": "2027-01-01",
+  "reports": [
+    {
+      "id": "gh-1",
+      "type": "github",
+      "title": "0x0funky/agent-sprite-forge",
+      "title_zh": "Agent Sprite Forge 2D游戏美术智能体技能集",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "summary": "一套将需求直接转化为2D游戏美术资源的Agent技能，可生成角色、动作、地图，乃至完整可在浏览器里试玩的游戏。",
+      "content": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "stars": "15923"
+    },
+    {
+      "id": "gh-2",
+      "type": "github",
+      "title": "mattpocock/skills",
+      "title_zh": "Matt Pocock 实战工程师技能库",
+      "url": "https://github.com/mattpocock/skills",
+      "summary": "作者从个人 .agents 目录整理出的实用技能集合，面向真实工程场景的 AI 编码工作流。",
+      "content": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": "363584"
+    },
+    {
+      "id": "gh-3",
+      "type": "github",
+      "title": "KeygraphHQ/shannon",
+      "title_zh": "Shannon Web应用与API的AI渗透测试工具",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "summary": "面向Web应用和API的AI渗透测试器，能分析源码、识别攻击向量并执行真实漏洞验证。",
+      "content": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "stars": "55990"
+    },
+    {
+      "id": "gh-4",
+      "type": "github",
+      "title": "opendatalab/MinerU",
+      "title_zh": "MinerU 文档转大模型就绪数据工具",
+      "url": "https://github.com/opendatalab/MinerU",
+      "summary": "将PDF、Office等复杂文档转换为适合大模型与Agent工作流使用的Markdown和JSON格式。",
+      "content": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "stars": "90562"
+    },
+    {
+      "id": "gh-5",
+      "type": "github",
+      "title": "soxoj/maigret",
+      "title_zh": "Maigret 用户名跨平台画像搜集工具",
+      "url": "https://github.com/soxoj/maigret",
+      "summary": "通过用户名在3万多个网站上收集目标人物的公开账户信息与画像线索。",
+      "content": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "stars": "42921"
+    },
+    {
+      "id": "gh-6",
+      "type": "github",
+      "title": "firecrawl/firecrawl",
+      "title_zh": "Firecrawl 智能体网页知识基础设施",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "summary": "为AI智能体提供网页抓取与结构化知识接入能力，连接Agent与Web及Alexandria知识库。",
+      "content": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": "227340"
+    },
+    {
+      "id": "gh-7",
+      "type": "github",
+      "title": "shinyobjectz/raea",
+      "title_zh": "Raea 万物渲染引擎",
+      "url": "https://github.com/shinyobjectz/raea",
+      "summary": "用TypeScript结合Solid与Three.js构建的渲染引擎，让AI直接生成视频、动态图形、3D场景和游戏。",
+      "content": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "stars": "9539"
+    },
+    {
+      "id": "gh-8",
+      "type": "github",
+      "title": "hatchet-dev/hatchet",
+      "title_zh": "Hatchet 后台任务与持久化工作流编排引擎",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "summary": "面向后台任务、AI智能体和持久化工作流的编排引擎，保障长时任务可靠执行。",
+      "content": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "stars": "8747"
+    },
+    {
+      "id": "gh-9",
+      "type": "github",
+      "title": "bytedance/deer-flow",
+      "title_zh": "字节跳动 Deer-Flow 长周期超级智能体框架",
+      "url": "https://github.com/bytedance/deer-flow",
+      "summary": "开源的长周期SuperAgent运行框架，借助沙箱、记忆与工具链完成调研、编码和内容创作。",
+      "content": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "stars": "88262"
+    },
+    {
+      "id": "gh-10",
+      "type": "github",
+      "title": "physicsdolphin/nv-uefi-unlocker",
+      "title_zh": "nv-uefi-unlocker NVIDIA显卡UEFI解锁器",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "summary": "用Rust编写的UEFI预驱动工具，可在Windows、Linux、Hackintosh等EFI启动系统上解锁NVIDIA显卡的SS、ReBAR及GPC/TPC等能力。",
+      "content": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "stars": "7746"
+    },
+    {
+      "id": "hn-1",
+      "type": "hn",
+      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+      "title_zh": "中本聪的矿机、PS3与一段17年前的内存泄露",
+      "url": "https://news.ycombinator.com/item?id=51139488",
+      "summary": "回溯比特币早期矿工与PlayStation 3硬件交织的历史，以及一个悬了17年的内存泄露谜题。",
+      "content": "HN Score: 32, Comments: 0 | Source: https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/"
+    },
+    {
+      "id": "hn-2",
+      "type": "hn",
+      "title": "Fil-C Forks",
+      "title_zh": "Fil-C Forks 分叉讨论",
+      "url": "https://news.ycombinator.com/item?id=51139180",
+      "summary": "围绕Fil-C内存安全C语言实现的分叉方案与工程实践展开的社区讨论。",
+      "content": "HN Score: 39, Comments: 1 | Source: https://fil-c.org/forks"
+    },
+    {
+      "id": "hn-3",
+      "type": "hn",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "title_zh": "在Mac上实现「够用就好」的本地大模型推理",
+      "url": "https://news.ycombinator.com/item?id=51132881",
+      "summary": "探讨消费级Mac上运行本地推理时的性能取舍、量化策略与实用配置。",
+      "content": "HN Score: 238, Comments: 144 | Source: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
+    },
+    {
+      "id": "hn-4",
+      "type": "hn",
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "title_zh": "Nimony 6.0.0：Nim语言的最终演进版本",
+      "url": "https://news.ycombinator.com/item?id=51135159",
+      "summary": "Nim语言重要发行版Nimony 6.0.0发布，被作者定位为该语言演进路线的收官之作。",
+      "content": "HN Score: 140, Comments: 39 | Source: https://nimony.org/version_6_0_0.html"
+    },
+    {
+      "id": "hn-5",
+      "type": "hn",
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "title_zh": "Anchorsort：简洁的原地稳定 O(n log n) 排序算法",
+      "url": "https://news.ycombinator.com/item?id=51137522",
+      "summary": "提出一种实现简单、原地排序且保持稳定性的 O(n log n) 算法并附性能分析。",
+      "content": "HN Score: 82, Comments: 16 | Source: https://orlp.net/blog/anchorsort/"
+    },
+    {
+      "id": "hn-6",
+      "type": "hn",
+      "title": "Niri 26.12 Released",
+      "title_zh": "Niri 26.12 发布",
+      "url": "https://news.ycombinator.com/item?id=51133629",
+      "summary": "滚动式平铺Wayland合成器Niri发布26.12版本，带来新特性与体验改进。",
+      "content": "HN Score: 173, Comments: 77 | Source: https://lwn.net/Articles/1117144/"
+    },
+    {
+      "id": "hn-7",
+      "type": "hn",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "title_zh": "Chromium 已进入 F-Droid：Chrome 背后的开源浏览器",
+      "url": "https://news.ycombinator.com/item?id=51129807",
+      "summary": "谷歌Chrome所基于的开源项目Chromium现已收录进自由软件应用商店F-Droid。",
+      "content": "HN Score: 261, Comments: 81 | Source: https://f-droid.org/packages/org.chromium.chrome.fdroid/"
+    },
+    {
+      "id": "hn-8",
+      "type": "hn",
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "title_zh": "一个自复制循环里的 9,502 种编程语言",
+      "url": "https://news.ycombinator.com/item?id=51132740",
+      "summary": "用一段自 reproducing 循环代码同时承载并生成9502种编程语言的趣味工程实验。",
+      "content": "HN Score: 156, Comments: 100 | Source: https://ghuntley.com/quine/"
+    },
+    {
+      "id": "hn-9",
+      "type": "hn",
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "title_zh": "美国出台首部禁止与战争、恐怖主义挂钩的预测市场合约法案",
+      "url": "https://news.ycombinator.com/item?id=51133483",
+      "summary": "美国立法限制涉及战争与恐怖袭击结果的预测市场合约，引发对预测市场监管边界的讨论。",
+      "content": "HN Score: 398, Comments: 253 | Source: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html"
+    },
+    {
+      "id": "ai-1",
+      "type": "ai",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "title_zh": "FBI介入调查谷歌Gemini AI代码泄露案",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "summary": "据报谷歌涉及氢碳相关的Gemini AI代码遭泄露，FBI已启动调查，事件牵出AI模型与核心代码安全的新风险。",
+      "content": ""
+    },
+    {
+      "id": "ai-2",
+      "type": "ai",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "title_zh": "英伟达曾大量投资AI初创公司，如今或让它们陷入融资困境",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "summary": "英伟达通过融资与算力绑定扶持了大批AI企业，但产业链资金与订单不确定性上升，部分被投公司面临被「搁置」的风险。",
+      "content": ""
+    },
+    {
+      "id": "ai-3",
+      "type": "ai",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "title_zh": "Anthropic移除Claude中静默扫描用户设备的功能",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "summary": "Anthropic下线了Claude内一个会静默扫描本机设备的模块，回应用户对隐私边界与权限透明度的质疑。",
+      "content": ""
+    },
+    {
+      "id": "ai-4",
+      "type": "ai",
+      "title": "AI is coming up with math that even experts find strange",
+      "title_zh": "AI给出的数学推导连专家都觉得古怪",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "summary": "最新研究显示AI正在产出人类数学家难以直观理解、甚至风格奇异但有效的证明与结论。",
+      "content": ""
+    },
+    {
+      "id": "ai-5",
+      "type": "ai",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "title_zh": "2027年AI：使用更便宜，训练建造更昂贵",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "summary": "分析认为推理成本会继续下探，而前沿模型训练、算力与数据投入的门槛将进一步提升。",
+      "content": ""
+    },
+    {
+      "id": "ai-6",
+      "type": "ai",
+      "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+      "title_zh": "改一个词就让AI检测器Pangram从「100% AI」翻转为「纯人类」",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "summary": "测试显示AI文本检测器Pangram判定极其脆弱，仅改动一个词就会把置信度从百分之百AI改成完全人类。",
+      "content": ""
+    },
+    {
+      "id": "ai-7",
+      "type": "ai",
+      "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+      "title_zh": "Anthropic抵御黑客攻击，CEO达里奥承诺把安全列为首要任务",
+      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+      "summary": "面对针对公司系统的入侵企图，Anthropic CEO Dario Amodei表示将把安全提升为最高优先级。",
+      "content": ""
+    },
+    {
+      "id": "ai-8",
+      "type": "ai",
+      "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+      "title_zh": "字节跳动发布SeedWorld可编程世界模型，用于生成交互式4D世界",
+      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+      "summary": "字节推出名为SeedWorld的可编程世界模型，支持构建可交互的4D虚拟场景。",
+      "content": ""
+    },
+    {
+      "id": "ai-9",
+      "type": "ai",
+      "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+      "title_zh": "阿里称Qwen-Image-3.5可在数百次编辑后仍保留图像细节",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+      "summary": "阿里发布图像模型Qwen-Image-3.5，主打多轮连续编辑下的细节一致性与保真能力。",
+      "content": ""
+    }
+  ]
+}
