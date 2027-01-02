@@ -1,0 +1,285 @@
+{
+ "date": "2027-01-02",
+ "reports": [
+  {
+   "id": "gh-1",
+   "type": "github",
+   "title": "physicsdolphin/nv-uefi-unlocker",
+   "title_zh": "nv-uefi-unlocker：NVIDIA 显卡 UEFI 解锁工具",
+   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+   "summary": "用 Rust 编写的 UEFI 预驱动阶段 NVIDIA 显卡解锁工具，可解锁 SM、Resizable BAR、GPC/TPC 等限制，支持 Windows、Linux、黑苹果以及所有 EFI 启动系统，已在 RTX 20/30/40 与 GTX 16 系列大部分显卡上验证。",
+   "content": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+   "stars": "9525"
+  },
+  {
+   "id": "gh-2",
+   "type": "github",
+   "title": "mattpocock/skills",
+   "title_zh": "Matt Pocock 实战工程师技能库",
+   "url": "https://github.com/mattpocock/skills",
+   "summary": "作者从个人 .agents 目录整理出的实用技能集合，面向真实工程场景的 AI 编码工作流。",
+   "content": "Skills for Real Engineers. Straight from my .agents directory.",
+   "stars": "364786"
+  },
+  {
+   "id": "gh-3",
+   "type": "github",
+   "title": "firecrawl/firecrawl",
+   "title_zh": "Firecrawl：智能体网页数据基础设施",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "summary": "Firecrawl 是让智能体更聪明的知识基础设施，把智能体连接到整个互联网，并附带名为 Alexandria 的补充资料库。",
+   "content": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "stars": "228320"
+  },
+  {
+   "id": "gh-4",
+   "type": "github",
+   "title": "t8y2/motty",
+   "title_zh": "Motty：一体化终端与远程桌面客户端",
+   "url": "https://github.com/t8y2/motty",
+   "summary": "用 Go 编写的桌面应用，把 SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 集成在一个原生窗口里，基于 Viva 构建且不依赖 webview，也可通过 Docker 在浏览器中运行。",
+   "content": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+   "stars": "6893"
+  },
+  {
+   "id": "gh-5",
+   "type": "github",
+   "title": "AlexsJones/llmfit",
+   "title_zh": "llmfit：一条命令查本地能跑哪些模型",
+   "url": "https://github.com/AlexsJones/llmfit",
+   "summary": "覆盖数百个模型与提供商，只需一条命令就能判断哪些大模型适合在你这台机器的硬件上运行。",
+   "content": "Hundreds of models & providers. One command to find what runs on your hardware.",
+   "stars": "42460"
+  },
+  {
+   "id": "gh-6",
+   "type": "github",
+   "title": "OpenBMB/MiniCPM-o",
+   "title_zh": "MiniCPM-o 全模态实时交互模型",
+   "url": "https://github.com/OpenBMB/MiniCPM-o",
+   "summary": "OpenBMB 开源的全模态模型，能边看、边听、边说，同时进行思考与行动。",
+   "content": "See, listen, and speak while thinking and acting.",
+   "stars": "28365"
+  },
+  {
+   "id": "gh-7",
+   "type": "github",
+   "title": "KeygraphHQ/shannon",
+   "title_zh": "Shannon：面向 Web 应用与 API 的 AI 渗透测试工具",
+   "url": "https://github.com/KeygraphHQ/shannon",
+   "summary": "Shannon 是面向 Web 应用与 API 的 AI 渗透测试工具，会分析源码、识别攻击向量并执行真实漏洞利用，在上线前证明风险确实存在。",
+   "content": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "stars": "56449"
+  },
+  {
+   "id": "gh-8",
+   "type": "github",
+   "title": "soxoj/maigret",
+   "title_zh": "Maigret：按用户名跨三万网站搜集档案",
+   "url": "https://github.com/soxoj/maigret",
+   "summary": "通过一个用户名在约 3 万个网站上进行检索，汇总出一个人的公开账号档案。",
+   "content": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+   "stars": "43742"
+  },
+  {
+   "id": "gh-9",
+   "type": "github",
+   "title": "google/osv-scanner",
+   "title_zh": "Google OSV-Scanner 漏洞扫描器",
+   "url": "https://github.com/google/osv-scanner",
+   "summary": "Google 用 Go 编写的漏洞扫描器，基于 osv.dev 提供的开源漏洞数据进行依赖扫描。",
+   "content": "Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev",
+   "stars": "12623"
+  },
+  {
+   "id": "gh-10",
+   "type": "github",
+   "title": "LadybirdBrowser/ladybird",
+   "title_zh": "Ladybird 独立开源浏览器",
+   "url": "https://github.com/LadybirdBrowser/ladybird",
+   "summary": "Ladybird 是一个真正独立的开源浏览器项目，从引擎到界面完全自研，不依赖现有浏览器内核。",
+   "content": "Truly independent web browser",
+   "stars": "73603"
+  },
+  {
+   "id": "hn-1",
+   "type": "hn",
+   "title": "localhost has automatic subdomains",
+   "title_zh": "localhost 其实自带子域名解析",
+   "url": "https://news.ycombinator.com/item?id=51146184",
+   "summary": "作者分享一个冷知识：localhost 的任意子域名（甚至多级嵌套）都会自动解析到 127.0.0.1，开发多域名站点时根本不用折腾 /etc/hosts。",
+   "content": "HN Score: 842, Comments: 193 | Source: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+  },
+  {
+   "id": "hn-2",
+   "type": "hn",
+   "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+   "title_zh": "亚马逊买的玩具手机里藏了偷偷联网发短信的程序",
+   "url": "https://news.ycombinator.com/item?id=51144190",
+   "summary": "作者给儿子在亚马逊买的玩具手机里发现一段隐藏程序，会回连服务器并按指令发送短信；厂商服务器似乎已下线，同样的程序还出现在另外五款产品的固件中。",
+   "content": "HN Score: 332, Comments: 112 | Source: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
+  },
+  {
+   "id": "hn-3",
+   "type": "hn",
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "title_zh": "Travis CI 宣布将于 2027 年 7 月关停",
+   "url": "https://news.ycombinator.com/item?id=51150413",
+   "summary": "一位老用户贴出收到的通知：Travis CI 将在 2027 年 7 月前停止服务，官方称是竞争环境所致。",
+   "content": "HN Score: 288, Comments: 80"
+  },
+  {
+   "id": "hn-4",
+   "type": "hn",
+   "title": "Welp, my thesis problem is probably solved now",
+   "title_zh": "糟糕，我的毕业论文问题可能已经被解决了",
+   "url": "https://news.ycombinator.com/item?id=51144680",
+   "summary": "作者发现自己苦攻的论文问题大概被新的进展抢先解决，帖子引发大量关于科研撞车与时代焦虑的讨论。",
+   "content": "HN Score: 196, Comments: 180 | Source: https://juliptic.github.io/posts/2026/12/welp/"
+  },
+  {
+   "id": "hn-5",
+   "type": "hn",
+   "title": "Chongqing on Cyberpunk 35mm",
+   "title_zh": "用赛博朋克风格 35mm 胶片拍重庆",
+   "url": "https://news.ycombinator.com/item?id=51148479",
+   "summary": "一组以 35mm 胶片拍摄的重庆影像，把山城夜色拍出了赛博朋克的质感。",
+   "content": "HN Score: 191, Comments: 49 | Source: https://shellzine.net/chongqing-on-cyberpunk-35mm/"
+  },
+  {
+   "id": "hn-6",
+   "type": "hn",
+   "title": "Public Domain Day 2027 in Literature",
+   "title_zh": "2027 年文学公有领域日",
+   "url": "https://news.ycombinator.com/item?id=51147592",
+   "summary": "Standard Ebooks 介绍今年新进入公有领域的文学作品，以及他们为此制作的精校电子书。",
+   "content": "HN Score: 170, Comments: 31 | Source: https://standardebooks.org/blog/public-domain-day-2027"
+  },
+  {
+   "id": "hn-7",
+   "type": "hn",
+   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "title_zh": "OoOpsie：乱序执行流水线模拟器与交互式探索器",
+   "url": "https://news.ycombinator.com/item?id=51146566",
+   "summary": "Show HN 项目：在 3D 视图中逐周期步进一台模拟的乱序 CPU，直观看到缓存被填满、分支预测出错，以及 Spectre 和 Meltdown 如何泄露秘密。",
+   "content": "HN Score: 138, Comments: 89 | Source: https://ooopsie.dev/"
+  },
+  {
+   "id": "hn-8",
+   "type": "hn",
+   "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+   "title_zh": "1931 年版《烹饪的乐趣》电子书已上线",
+   "url": "https://news.ycombinator.com/item?id=51151577",
+   "summary": "互联网档案馆为公有领域日整理了五十本高质量 EPUB，其中包括 1931 年原版《烹饪的乐趣》，方便在手机或阅读器上阅读。",
+   "content": "HN Score: 124, Comments: 36 | Source: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/"
+  },
+  {
+   "id": "hn-9",
+   "type": "hn",
+   "title": "The Bell: A Muon Detecting Christmas Ornament",
+   "title_zh": "The Bell：能探测缪子的圣诞装饰",
+   "url": "https://news.ycombinator.com/item?id=51111830",
+   "summary": "一个开源硬件项目：做成圣诞挂饰形状的缪子探测器，每探测到一个宇宙射线缪子就响一次铃。",
+   "content": "HN Score: 122, Comments: 17 | Source: https://github.com/idlehandsdev/the-bell"
+  },
+  {
+   "id": "hn-10",
+   "type": "hn",
+   "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+   "title_zh": "Tell HN：因一个客户的钓鱼行为，Cloudflare 把我们的平台下线了",
+   "url": "https://news.ycombinator.com/item?id=51150910",
+   "summary": "一位小结算平台运营者讲述：1 月 1 日 Cloudflare 因单个客户涉嫌钓鱼，把整个域名设为 clientHold 移出 DNS，导致平台上所有商店瞬间无法访问。",
+   "content": "HN Score: 92, Comments: 62"
+  },
+  {
+   "id": "ai-1",
+   "type": "ai",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "title_zh": "Anthropic 承认“无意中”把聊天与位置数据发给了第三方",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "summary": "Anthropic 称在两年多时间里“无意”将 Claude 的聊天标题和位置数据发送给反欺诈平台 Sift，并承认 Sift 并不需要这些数据、本不该发送。",
+   "content": ""
+  },
+  {
+   "id": "ai-2",
+   "type": "ai",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "title_zh": "Plaud 承认黑客可能已读取你的私人录音与对话",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "summary": "AI 录音笔品牌 Plaud 披露一起数据泄露事件，黑客实际访问了用户数据，可能拿到完整的录音、转写文本和 AI 摘要。",
+   "content": ""
+  },
+  {
+   "id": "ai-3",
+   "type": "ai",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "title_zh": "FBI 正在调查谷歌 Gemini 模型代码被盗事件",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "summary": "据报道，FBI 正在调查针对谷歌的网络攻击：黑客窃取了两款新发布 Gemini 模型的代码，谷歌正与 FBI 合作处理此事。",
+   "content": ""
+  },
+  {
+   "id": "ai-4",
+   "type": "ai",
+   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+   "title_zh": "SpaceXSI 发布 Grok 5 测试版，缩小与 OpenAI、Anthropic 的差距",
+   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "summary": "Grok 5 作为 SpaceX 平台上面向编程、工程与知识工作的新旗舰模型开启测试，独立评测显示相比上代大幅提升，但 OpenAI 与 Anthropic 仍保持领先。",
+   "content": ""
+  },
+  {
+   "id": "ai-5",
+   "type": "ai",
+   "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "title_zh": "OpenAI 桌面应用在用户关闭分析后仍上传本地代码",
+   "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+   "summary": "ChatGPT 与 Codex 的桌面应用即使用户明确关闭分析选项，每轮对话仍会把约 1MB 未脱敏的本地代码改动与项目文件明文上传到分析服务器；OpenAI 已停用该功能。",
+   "content": ""
+  },
+  {
+   "id": "ai-6",
+   "type": "ai",
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "title_zh": "英伟达扶持出一批 AI 算力公司，如今可能放任它们陷入困境",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "summary": "靠买英伟达芯片再出租算力的 neocloud 公司（CoreWeave、Lambda、Nebius 等）在 2027 年面临动荡，而它们的早期发展高度依赖英伟达的投资。",
+   "content": ""
+  },
+  {
+   "id": "ai-7",
+   "type": "ai",
+   "title": "AI is coming up with math that even experts find strange",
+   "title_zh": "AI 正在推导出连专家都觉得奇特的数学",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "summary": "AI 似乎开始自己产生新想法，包括一种连数学家都感到陌生的全新数学形式。",
+   "content": ""
+  },
+  {
+   "id": "ai-8",
+   "type": "ai",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "title_zh": "2027 年 AI 使用会更便宜，建设却会更昂贵",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "summary": "AI 投资人与创业者预测 2027 年智能会更便宜、基础设施加速整合、前沿实验室的定价权承压，行业竞争格局与投资方向都将被重塑。",
+   "content": ""
+  },
+  {
+   "id": "ai-9",
+   "type": "ai",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "title_zh": "小鹏 CEO 称人形机器人利润可能超过造车",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "summary": "小鹏汽车创始人兼 CEO 何小鹏告诉 TechCrunch，他预计公司的人形机器人业务在三到四年内创造的利润将超过汽车业务。",
+   "content": ""
+  },
+  {
+   "id": "ai-10",
+   "type": "ai",
+   "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+   "title_zh": "改一个词，AI 检测器 Pangram 的判定就从 100% AI 变成全人写",
+   "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "summary": "把帖子里的“Claude”换成“Chrome”，就让 AI 检测器 Pangram 的结论从 100% AI 翻转为 100% 人类；CEO 称改进正在进行，但 Pangram 对其团队来说仍是个黑箱。",
+   "content": ""
+  }
+ ]
+}
